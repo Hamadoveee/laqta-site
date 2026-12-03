@@ -93,6 +93,7 @@ h1{font-family:var(--font-display);font-size:30px;line-height:1.35;margin:0}.en{
 .btn{display:block;text-align:center;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:14px;margin:12px 0 6px;font-size:17px}
 .note{font-size:13px;color:var(--muted)}h2{font-family:var(--font-display);font-size:20px;margin:28px 0 10px}
 .rel{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.rel a{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;text-decoration:none;font-size:14px}.rel img{width:100%;aspect-ratio:1;object-fit:contain;display:block;margin-bottom:6px}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden}.vid iframe,.vid video{position:absolute;inset:0;width:100%;height:100%;border:0}
 footer{margin-top:36px;padding:22px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}footer .s{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}"""
 
 def store_key(p):
@@ -113,7 +114,8 @@ for p in LIVE:
     url = f"{BASE}/p/{n}/"
     title = trim(f"{ar}، منتج رقم {n} في لقطة", 60)
     desc = trim(p["d"] + f" السعر وطريقة الطلب من {p['store']}.", 155)
-    img = (BASE + "/" + p["img"]) if p.get("img") else BASE + "/img/laqta-28.jpg"
+    src_of = lambda q: q["img"] if q["img"].startswith("http") else "/" + q["img"]
+    img = (p["img"] if p["img"].startswith("http") else BASE + "/" + p["img"]) if p.get("img") else BASE + "/img/laqta-28.jpg"
     price = f'<div class="price"><small>تقريبا</small>{p["price"]} ر.س</div>' if p.get("price") else ""
     rating = f'<span>تقييمه {p["rating"]:.1f} من 5 على أمازون</span>' if p.get("rating") else ""
     btn = f'<a class="btn" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{STORE_BTN[k]}</a>' if k else ""
@@ -121,13 +123,19 @@ for p in LIVE:
     if len(rel) < 4:
         rel += [q for q in LIVE if q["n"] != n and q not in rel][: 6 - len(rel)]
     rel_html = "".join(
-        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="/{q["img"]}" alt="{E(q["ar"])}" loading="lazy">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
+        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="{src_of(q)}" alt="{E(q["ar"])}" loading="lazy">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
         for q in rel)
+    if p.get("yt"):
+        video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/{p["yt"]}" title="فيديو {E(ar)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">فيديو من يوتيوب يعرض المنتج، والقناة اللي نشرته مو تابعة للقطة.</p></section>'
+    elif p.get("mp4"):
+        video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><video src="{E(p["mp4"])}" controls playsinline preload="metadata"></video></div><p class="note">الفيديو من موقع {E(p["store"])} الرسمي.</p></section>'
+    else:
+        video = ""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "لقطة", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": ar, "item": url}]}
     social = "".join(f'<a href="{u}" target="_blank" rel="noopener">{nm}</a>' for nm, u in SOCIAL)
-    imgtag = f'<img src="/{p["img"]}" alt="{E(ar)}" width="400" height="400">' if p.get("img") else ""
+    imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400">' if p.get("img") else ""
     page = f"""<!doctype html>
 <html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -152,6 +160,7 @@ for p in LIVE:
 <p>{E(p["d"])}</p>
 {price}
 {btn}
+{video}
 <div class="note">{SHIP.get(k, "")}</div>
 <p class="note">شفت هالمنتج في فيديو لقطة؟ رقمه {n}. الرابط رابط عمولة، نكسب نسبة بسيطة من المتجر لو اشتريت وأنت تدفع نفس السعر. السعر والتوفر يحددها المتجر وتتغير بدون إشعار.</p>
 <h2>منتجات قريبة منه</h2>

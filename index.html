@@ -17,7 +17,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Changa:wght@500;600;700;800&display=swap">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://laqtaodd.com/#org", "name": "لقطة", "alternateName": ["Laqta", "laqtaodd"], "url": "https://laqtaodd.com/", "logo": "https://laqtaodd.com/img/laqta-28.jpg", "email": "laqta.odd@gmail.com", "sameAs": ["https://www.tiktok.com/@laqta.store30", "https://www.youtube.com/@laqta.odd1", "https://www.instagram.com/laqta.odd", "https://www.snapchat.com/add/laqta.odd", "https://www.facebook.com/profile.php?id=61597214606297", "https://medium.com/@laqta.odd"]}, {"@type": "WebSite", "@id": "https://laqtaodd.com/#site", "name": "لقطة", "alternateName": "Laqta", "url": "https://laqtaodd.com/", "inLanguage": "ar", "publisher": {"@id": "https://laqtaodd.com/#org"}}]}</script>
 <style>
 /* Layout: premium light storefront. Sticky header with logo, search and socials; horizontal category chips; bold hero with the brand promise and a featured product; a "new this week" strip; the product grid with rating, price, code badge and store button; trust row; footer. Single light theme by request. */
 :root{
@@ -205,6 +204,7 @@ html[lang=en] .code-hint{direction:ltr}
 .title a{color:inherit;text-decoration:none}
 .pindex{padding-block:28px;border-top:1px solid var(--line)}.pindex h2{font-family:var(--font-display);font-size:20px;margin:0 0 12px}.pindex ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.pindex a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);text-decoration:none;font-size:13px}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://laqtaodd.com/#org", "name": "لقطة", "alternateName": ["Laqta", "laqtaodd"], "url": "https://laqtaodd.com/", "logo": "https://laqtaodd.com/img/laqta-28.jpg", "email": "laqta.odd@gmail.com", "sameAs": ["https://www.tiktok.com/@laqta.store30", "https://www.youtube.com/@laqta.odd1", "https://www.instagram.com/laqta.odd", "https://www.snapchat.com/add/laqta.odd", "https://www.facebook.com/profile.php?id=61597214606297", "https://medium.com/@laqta.odd"]}, {"@type": "WebSite", "@id": "https://laqtaodd.com/#site", "name": "لقطة", "alternateName": "Laqta", "url": "https://laqtaodd.com/", "inLanguage": "ar", "publisher": {"@id": "https://laqtaodd.com/#org"}}]}</script>
 <!--/seo-head-->
 </head><body>
 
@@ -367,6 +367,13 @@ const PRODUCTS = [
   {n:60, ar:"مخدة القيلولة الطارئة", en:"Emergency Nap Pillow", cat:"صحة وعناية", store:"getDigital", d:"مخدة قابلة للنفخ في علبة بحجم الجيب، تنفخها بثواني وتاخذ قيلولتك في المكتب أو الطيارة.", de:"An inflatable pillow in a pocket sized tin. Blow it up in seconds and nap at the office or on a plane.", price:61, img:"img/laqta-60.jpg", gd:gd("emergency-power-nap-aufblasbares-notfall-nickerchen-kissen-1"), isNew:true},
   {n:61, ar:"عجينة تنظيف الكيبورد", en:"Cyber Clean", cat:"تقنية وذكية", store:"getDigital", d:"عجينة تضغطها على الكيبورد والريموت وفتحات السيارة وتسحب الغبار والفتات من بين الأزرار.", de:"A gel you press on keyboards, remotes and car vents to pull out dust and crumbs between the keys.", price:45, img:"img/laqta-61.jpg", gd:gd("cyber-clean"), isNew:true}
 ];
+/* ===== فيديوهات المنتجات: yt من يوتيوب، mp4 من موقع المتجر نفسه ===== */
+const VIDEOS = {1:"P02FXF6cJg4",2:"K4xWyBjZoPE",3:"r_WItLHnvjY",5:"SFdaJRstCYw",6:"iGnLFR0d5Ho",7:"wtHla3c-XAg",8:"1baWEOC7QZc",9:"dlg6u9oWGCs",10:"OuquMj9QzDg",11:"dM02U-jciys",12:"bBQV_wjhncY",15:"OtUwXpxDM7Y",27:"EVgSMnXz1JA",32:"-xv9piCBHS4",35:"L5XKUkUOJ20",36:"r7vS_Cmru-M",37:"UM7jxVpN1aY",38:"1yPPmJSJGec",39:"bjP2dYBPfZA",40:"-UCXsansQ9A",41:"UJ5ebsBlviY",42:"MhtlcxVKlPs",43:"ROZObrhYxoA",44:"v9gkF4qP_nc",45:"fOErVTvUcwM",46:"K8UZRx9abeU",47:"GCWp7rBAKzA",48:"QmCD92PT2UQ",49:"F1R7G9imi4k",50:"p2GKEMrwlYc",51:"M2y82eyK2yA",52:"jFBO1zahEM8",53:"jgAGfrR1Hrc",54:"N-IAsnHQ8Ns",55:"q0LXP7i9rhg",56:"qyDj37WwQvI",57:"ZZ18TMQwguI",58:"-LJAkVuTG7I",59:"Y1FNAezLmPQ",61:"aBlhUlVNh2g",
+  28:"https://cdn.shopify.com/videos/c/vp/5bbe6e6d5c004e03aef0deca09359f2f/5bbe6e6d5c004e03aef0deca09359f2f.SD-480p-1.5Mbps-36965244.mp4",
+  29:"https://cdn.shopify.com/videos/c/vp/014b5817321e415d88a0723e37e99054/014b5817321e415d88a0723e37e99054.SD-480p-1.2Mbps-56438611.mp4",
+  31:"https://cdn.shopify.com/videos/c/vp/fecec78f720e429eb37d3c469359624a/fecec78f720e429eb37d3c469359624a.SD-480p-0.9Mbps-48915624.mp4"};
+PRODUCTS.forEach(p => { const v = VIDEOS[p.n]; if (v) { if (v.startsWith("http")) p.mp4 = v; else p.yt = v; } });
+PRODUCTS.forEach(p => { if (p.n === 31 && !p.img) p.img = "https://cdn.shopify.com/s/files/1/0284/4517/9952/files/RK-Charger13-1-_1.webp?v=1782375747&width=400"; });
 /* ============================================================ */
 
 const T = {
@@ -417,7 +424,8 @@ const T = {
   langBtn:{ar:"English", en:"عربي"},
   sitesTitle:{ar:"مواقع غريبة ومفيدة", en:"Weird and useful websites"},
   sitesSub:{ar:"مواقع وأدوات ذكاء اصطناعي تسوي أشياء ما تصدق إنها ممكنة، وأغلبها تجربها ببلاش.", en:"Websites and AI tools that do things you would not believe are possible. Most have a free plan to try."},
-  tryIt:{ar:"جرب الموقع", en:"Try it"}
+  tryIt:{ar:"جرب الموقع", en:"Try it"},
+  watchVid:{ar:"شوف الفيديو", en:"Watch the video"}
 };
 /* ===== مواقع غريبة ومفيدة. لما يتقبل حمد في برنامج العمولة، يتغير الرابط هنا لرابط العمولة ===== */
 const SITES = [
@@ -530,6 +538,7 @@ function render(){
     if (p.kick) { btns.appendChild(mk(p.kick, "kick", t("kickBtn"))); btns.appendChild(mk(p.kick, "alt", t("kickVid"))); }
     if (p.gd) { btns.appendChild(mk(p.gd, "gd", t("buyGd"))); btns.appendChild(el("div", "code-hint", t("gdHint"))); }
     if (p.rhino) { btns.appendChild(mk(p.rhino, "rhino", t("buyRh"))); btns.appendChild(el("div", "code-hint", t("rhHint"))); }
+    if (p.yt || p.mp4) { const va = el("a", "btn alt", t("watchVid")); va.href = "/p/" + p.n + "/#video"; btns.appendChild(va); }
     body.appendChild(btns);
     li.append(media, body);
     list.appendChild(li);
