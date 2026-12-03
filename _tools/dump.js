@@ -1,0 +1,10 @@
+const fs=require('fs');
+const h=fs.readFileSync(process.argv[2],'utf8');
+const s=h.slice(h.indexOf('<script>')+8);
+const end=s.indexOf('/* ============================================================ */');
+const code=s.slice(0,end);
+const P=new Function(code+';return PRODUCTS;')();
+fs.writeFileSync(process.argv[3],JSON.stringify(P,null,0));
+const keys=new Set();P.forEach(p=>Object.keys(p).forEach(k=>keys.add(k)));
+console.log(P.length,[...keys].join(','));
+console.log(JSON.stringify(P.find(p=>p.kick)),'\n',JSON.stringify(P.find(p=>p.gd)),'\n',JSON.stringify(P.find(p=>p.rhino)));
