@@ -153,6 +153,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .empty{text-align:center;color:var(--muted);padding:40px 0}
 
 /* trust + footer */
+.sites{background:var(--brand-soft);border-top:1px solid var(--line)}
+.sites .inner{padding-block:28px}
+.sites h2{font-family:var(--font-display);font-size:26px;margin:0 0 4px;color:var(--brand-dark)}
+.sites .sub{color:var(--muted);margin:0 0 16px;font-size:14px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.site{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow)}
+.site .tag{align-self:flex-start;font-size:12px;font-weight:700;background:var(--gold-soft);color:var(--gold-ink);border-radius:999px;padding:3px 10px}
+.site h3{margin:0;font-family:var(--font-display);font-size:19px}
+.site p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.site a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;text-decoration:none}
+.site a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .trust{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .trust .inner{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding-block:24px}
 .trust div{display:flex;gap:12px;align-items:flex-start}
@@ -258,6 +269,14 @@ html[lang=en] .code-hint{direction:ltr}
     <p class="empty" id="empty" hidden data-t="empty">ما لقينا منتج بهذا الاسم أو الرقم. جرب رقم المنتج اللي في الفيديو.</p>
   </div>
 </main>
+
+<section class="sites gutter" id="sites">
+  <div class="inner">
+    <h2 data-t="sitesTitle">مواقع غريبة ومفيدة</h2>
+    <p class="sub" data-t="sitesSub">مواقع وأدوات ذكاء اصطناعي تسوي أشياء ما تصدق إنها ممكنة، وأغلبها تجربها ببلاش.</p>
+    <ul class="sgrid" id="sgrid"></ul>
+  </div>
+</section>
 
 <section class="trust gutter">
   <div class="inner">
@@ -388,8 +407,18 @@ const T = {
   gdHint:{ar:"السعر بالريال تقريبي من اليورو، والشحن يحسبه المتجر في السلة", en:"Price converted from euros. The store adds shipping at checkout."},
   buyRh:{ar:"اشتر من Rhinokey", en:"Buy on Rhinokey"},
   rhHint:{ar:"شحن مجاني للسعودية، 4 إلى 8 أيام", en:"Free shipping, 4 to 8 days"},
-  langBtn:{ar:"English", en:"عربي"}
+  langBtn:{ar:"English", en:"عربي"},
+  sitesTitle:{ar:"مواقع غريبة ومفيدة", en:"Weird and useful websites"},
+  sitesSub:{ar:"مواقع وأدوات ذكاء اصطناعي تسوي أشياء ما تصدق إنها ممكنة، وأغلبها تجربها ببلاش.", en:"Websites and AI tools that do things you would not believe are possible. Most have a free plan to try."},
+  tryIt:{ar:"جرب الموقع", en:"Try it"}
 };
+/* ===== مواقع غريبة ومفيدة. لما يتقبل حمد في برنامج العمولة، يتغير الرابط هنا لرابط العمولة ===== */
+const SITES = [
+  {name:"ElevenLabs", url:"https://elevenlabs.io", tag:{ar:"صوت", en:"Voice"}, ar:"تسجل صوتك دقيقة وحدة، وبعدها يقرا أي نص بصوتك أنت بأكثر من عشرين لغة.", en:"Record one minute of your voice and it reads any text in your own voice in over twenty languages."},
+  {name:"HeyGen", url:"https://www.heygen.com", tag:{ar:"فيديو", en:"Video"}, ar:"يسوي لك نسخة رقمية منك تتكلم في الفيديو، تكتب النص وهي تقوله بدالك.", en:"Creates a digital twin of you that talks on video. You type the script and it says it for you."},
+  {name:"remove.bg", url:"https://www.remove.bg", tag:{ar:"صور", en:"Photos"}, ar:"يشيل خلفية أي صورة في خمس ثواني بضغطة وحدة، مثالي لصور المنتجات.", en:"Removes the background from any photo in five seconds with one click. Perfect for product photos."},
+  {name:"Canva", url:"https://www.canva.com", tag:{ar:"تصميم", en:"Design"}, ar:"تصمم بوست أو شعار أو فيديو من قوالب جاهزة، والذكاء الاصطناعي يكمل عنك.", en:"Design posts, logos and videos from ready templates while the built in AI does the heavy lifting."}
+];
 const CAT_EN = {"البيت والمطبخ":"Home and kitchen","تقنية وذكية":"Smart tech","ديكور وإضاءة":"Decor and lighting","ميداليات وتتبع":"Keychains and trackers","صحة وعناية":"Health and care","عدة وأدوات":"Tools","السيارة والمكتب":"Car and desk","إكسسوارات":"Accessories","ترفيه وهوايات":"Fun and hobbies"};
 const STORE_EN = {"أمازون السعودية":"Amazon Saudi Arabia","كيك ستارتر":"Kickstarter"};
 let LANG = (() => {
@@ -507,10 +536,21 @@ function setLang(l){
   try { localStorage.setItem("laqta-lang", l); } catch (e) {}
   const u = new URL(location.href); if (l === "en") u.searchParams.set("lang", "en"); else u.searchParams.delete("lang");
   try { history.replaceState(null, "", u); } catch (e) {}
-  applyStatic(); buildTabs(); buildRail(); render();
+  applyStatic(); buildTabs(); buildRail(); render(); buildSites();
 }
 document.getElementById("langbtn").addEventListener("click", () => setLang(LANG === "en" ? "ar" : "en"));
-applyStatic(); buildTabs(); buildRail(); render();
+function buildSites(){
+  const g = document.getElementById("sgrid"); g.textContent = "";
+  SITES.forEach(x => {
+    const li = el("li", "site");
+    li.appendChild(el("span", "tag", x.tag[LANG]));
+    li.appendChild(el("h3", "", x.name));
+    li.appendChild(el("p", "", x[LANG]));
+    const a = el("a", "", t("tryIt")); a.href = x.url; a.target = "_blank"; a.rel = "noopener sponsored";
+    li.appendChild(a); g.appendChild(li);
+  });
+}
+applyStatic(); buildTabs(); buildRail(); render(); buildSites();
 </script>
 
 </body></html>
