@@ -64,6 +64,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .socials a:hover{border-color:var(--brand);color:var(--brand-dark)}
 
 /* category chips */
+.secbar{background:var(--surface);border-bottom:1px solid var(--line)}.secbar .inner{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-block:10px}.secbar a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:12px;border:1.5px solid var(--brand);color:var(--brand);font-weight:700;font-size:15px;text-decoration:none;line-height:1.3}.secbar a.on{background:var(--brand);color:#fff}
 .tabs{background:var(--surface);border-bottom:1px solid var(--line)}
 .tabs .inner{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:10px}
 .tabs .inner::-webkit-scrollbar{display:none}
@@ -229,6 +230,12 @@ html[lang=en] .code-hint{direction:ltr}
   </div>
 </header>
 
+<nav class="secbar gutter" aria-label="أقسام الموقع"><div class="inner">
+  <a href="#products" class="on" data-t="navP">المنتجات</a>
+  <a href="/services/" data-t="navS">الخدمات</a>
+  <a href="#sites" data-t="navW">المواقع الالكترونية</a>
+</div></nav>
+
 <nav class="tabs gutter" aria-label="الأقسام"><div class="inner" id="tabs"></div></nav>
 
 <section class="hero gutter" id="top">
@@ -268,7 +275,7 @@ html[lang=en] .code-hint{direction:ltr}
   </div>
 </section>
 
-<main class="section gutter">
+<main class="section gutter" id="products">
   <div class="inner">
     <div class="section-head"><h2 id="sec-title">كل المنتجات</h2><span class="count" id="sec-count"></span></div>
     <ul class="grid" id="list"></ul>
@@ -278,7 +285,7 @@ html[lang=en] .code-hint{direction:ltr}
 
 <section class="sites gutter" id="sites">
   <div class="inner">
-    <h2 data-t="sitesTitle">مواقع غريبة ومفيدة</h2>
+    <h2 data-t="sitesTitle">المواقع الالكترونية</h2>
     <p class="sub" data-t="sitesSub">مواقع وأدوات ذكاء اصطناعي تسوي أشياء ما تصدق إنها ممكنة، وأغلبها تجربها ببلاش.</p>
     <ul class="sgrid" id="sgrid"></ul>
   </div>
@@ -402,7 +409,10 @@ const T = {
   buyRh:{ar:"اشتر من Rhinokey", en:"Buy on Rhinokey"},
   rhHint:{ar:"شحن مجاني للسعودية، 4 إلى 8 أيام", en:"Free shipping, 4 to 8 days"},
   langBtn:{ar:"English", en:"عربي"},
-  sitesTitle:{ar:"مواقع غريبة ومفيدة", en:"Weird and useful websites"},
+  navP:{ar:"المنتجات", en:"Products"},
+  navS:{ar:"الخدمات", en:"Services"},
+  navW:{ar:"المواقع الالكترونية", en:"Websites"},
+  sitesTitle:{ar:"المواقع الالكترونية", en:"Websites"},
   sitesSub:{ar:"مواقع وأدوات ذكاء اصطناعي تسوي أشياء ما تصدق إنها ممكنة، وأغلبها تجربها ببلاش.", en:"Websites and AI tools that do things you would not believe are possible. Most have a free plan to try."},
   tryIt:{ar:"جرب الموقع", en:"Try it"},
   watchVid:{ar:"شوف الفيديو", en:"Watch the video"}
@@ -411,7 +421,12 @@ const T = {
 const SITES = [
   {name:"ElevenLabs", url:"https://elevenlabs.io", tag:{ar:"صوت", en:"Voice"}, ar:"تسجل صوتك دقيقة وحدة، وبعدها يقرا أي نص بصوتك أنت بأكثر من عشرين لغة.", en:"Record one minute of your voice and it reads any text in your own voice in over twenty languages."},
   {name:"HeyGen", url:"https://www.heygen.com", tag:{ar:"فيديو", en:"Video"}, ar:"يسوي لك نسخة رقمية منك تتكلم في الفيديو، تكتب النص وهي تقوله بدالك.", en:"Creates a digital twin of you that talks on video. You type the script and it says it for you."},
-  {name:"Canva", url:"https://www.canva.com", tag:{ar:"تصميم", en:"Design"}, ar:"تصمم بوست أو شعار أو فيديو من قوالب جاهزة، والذكاء الاصطناعي يكمل عنك.", en:"Design posts, logos and videos from ready templates while the built in AI does the heavy lifting."}
+  {name:"LALAL.AI", url:"https://www.lalal.ai", tag:{ar:"صوت", en:"Audio"}, ar:"ترفع أي أغنية أو مقطع، ويفصل لك الصوت عن الموسيقى ويشيل الإزعاج من التسجيل بثواني.", en:"Upload any song or clip and it splits the voice from the music and cleans noise from recordings in seconds."},
+  {name:"Fliki", url:"https://fliki.ai", tag:{ar:"فيديو", en:"Video"}, ar:"تكتب فكرة أو تحط رابط مقال، ويطلع لك فيديو كامل بصور وتعليق صوتي بأكثر من ثمانين لغة.", en:"Type an idea or paste an article link and it makes a full video with visuals and voiceover in over eighty languages."},
+  {name:"OpusClip", url:"https://www.opus.pro", tag:{ar:"فيديو", en:"Video"}, ar:"ترفع فيديو طويل مثل بودكاست، ويقصه لمقاطع قصيرة جاهزة لتيك توك والريلز مع الترجمة.", en:"Upload a long video like a podcast and it cuts it into short clips ready for TikTok and Reels, with captions."},
+  {name:"Murf", url:"https://murf.ai", tag:{ar:"صوت", en:"Voice"}, ar:"تكتب النص وتختار صوت من أكثر من مية صوت، ويطلع لك تعليق صوتي كأنه مسجل في استوديو.", en:"Type your script, pick from over a hundred voices and get a voiceover that sounds studio recorded."},
+  {name:"Pictory", url:"https://pictory.ai", tag:{ar:"فيديو", en:"Video"}, ar:"يحول المقال أو النص لفيديو قصير بلقطات وترجمة على الشاشة بدون ما تعرف مونتاج.", en:"Turns an article or script into a short video with footage and on screen captions, no editing skills needed."},
+  {name:"Gamma", url:"https://gamma.app", tag:{ar:"عروض", en:"Slides"}, ar:"تكتب الموضوع بسطر واحد، ويسوي لك عرض تقديمي كامل مصمم أو صفحة موقع بدقيقة.", en:"Write your topic in one line and it builds a full designed presentation or web page in a minute."},
 ];
 const CAT_EN = {"البيت والمطبخ":"Home and kitchen","تقنية وذكية":"Smart tech","ديكور وإضاءة":"Decor and lighting","ميداليات وتتبع":"Keychains and trackers","صحة وعناية":"Health and care","عدة وأدوات":"Tools","السيارة والمكتب":"Car and desk","إكسسوارات":"Accessories","ترفيه وهوايات":"Fun and hobbies"};
 const STORE_EN = {"أمازون السعودية":"Amazon Saudi Arabia","كيك ستارتر":"Kickstarter"};

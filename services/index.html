@@ -13,7 +13,7 @@
 <style>:root{--bg:#FAF7F1;--surface:#fff;--ink:#14211F;--muted:#6B7572;--line:#E8E3D8;--brand:#0B6E5C;--brand-dark:#084F43;--gold:#F5C542;--font-display:"Changa","IBM Plex Sans Arabic",Tahoma,sans-serif;--font-body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.8;direction:rtl;text-align:right}
 a{color:inherit}.wrap{max-width:860px;margin:0 auto;padding:0 16px}
-header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:10px}
+header{background:#fff;border-bottom:1px solid var(--line)}.secbar{background:#fff;border-bottom:1px solid var(--line)}.secbar .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-block:10px}.secbar a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:12px;border:1.5px solid var(--brand);color:var(--brand);font-weight:700;font-size:15px;text-decoration:none}.secbar a.on{background:var(--brand);color:#fff}header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:10px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.mark{width:40px;height:40px;border-radius:12px;background:var(--brand);color:var(--gold);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:22px}
 .logo b{font-family:var(--font-display);font-size:24px;color:var(--brand-dark)}.home{font-size:14px;color:var(--muted)}
 .hero{padding:34px 0 10px}.kicker{display:inline-block;background:var(--brand);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700}
@@ -36,6 +36,7 @@ footer{margin-top:40px;padding:22px 0;border-top:1px solid var(--line);font-size
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><a class="home" href="/">متجر لقطة</a></div></header>
+<nav class="secbar" aria-label="أقسام الموقع"><div class="wrap"><a href="/#products">المنتجات</a><a href="/services/" class="on">الخدمات</a><a href="/#sites">المواقع الالكترونية</a></div></nav>
 <main class="wrap">
 <section class="hero">
 <span class="kicker">خدماتنا الالكترونية</span>
