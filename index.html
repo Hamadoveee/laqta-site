@@ -163,6 +163,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .site .tag{align-self:flex-start;font-size:12px;font-weight:700;background:var(--gold-soft);color:var(--gold-ink);border-radius:999px;padding:3px 10px}
 .site h3{margin:0;font-family:var(--font-display);font-size:19px}
 .site p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.svid{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:12px;overflow:hidden;background:#000;cursor:pointer}.svid img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}.svid .play{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 4px 14px rgba(0,0,0,.35)}.svid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .site a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;text-decoration:none}
 .site a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .trust{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -419,14 +420,14 @@ const T = {
 };
 /* ===== مواقع غريبة ومفيدة. لما يتقبل حمد في برنامج العمولة، يتغير الرابط هنا لرابط العمولة ===== */
 const SITES = [
-  {name:"ElevenLabs", url:"https://elevenlabs.io", tag:{ar:"صوت", en:"Voice"}, ar:"تسجل صوتك دقيقة وحدة، وبعدها يقرا أي نص بصوتك أنت بأكثر من عشرين لغة.", en:"Record one minute of your voice and it reads any text in your own voice in over twenty languages."},
-  {name:"HeyGen", url:"https://www.heygen.com", tag:{ar:"فيديو", en:"Video"}, ar:"يسوي لك نسخة رقمية منك تتكلم في الفيديو، تكتب النص وهي تقوله بدالك.", en:"Creates a digital twin of you that talks on video. You type the script and it says it for you."},
-  {name:"LALAL.AI", url:"https://www.lalal.ai", tag:{ar:"صوت", en:"Audio"}, ar:"ترفع أي أغنية أو مقطع، ويفصل لك الصوت عن الموسيقى ويشيل الإزعاج من التسجيل بثواني.", en:"Upload any song or clip and it splits the voice from the music and cleans noise from recordings in seconds."},
-  {name:"Fliki", url:"https://fliki.ai", tag:{ar:"فيديو", en:"Video"}, ar:"تكتب فكرة أو تحط رابط مقال، ويطلع لك فيديو كامل بصور وتعليق صوتي بأكثر من ثمانين لغة.", en:"Type an idea or paste an article link and it makes a full video with visuals and voiceover in over eighty languages."},
-  {name:"OpusClip", url:"https://www.opus.pro", tag:{ar:"فيديو", en:"Video"}, ar:"ترفع فيديو طويل مثل بودكاست، ويقصه لمقاطع قصيرة جاهزة لتيك توك والريلز مع الترجمة.", en:"Upload a long video like a podcast and it cuts it into short clips ready for TikTok and Reels, with captions."},
-  {name:"Murf", url:"https://murf.ai", tag:{ar:"صوت", en:"Voice"}, ar:"تكتب النص وتختار صوت من أكثر من مية صوت، ويطلع لك تعليق صوتي كأنه مسجل في استوديو.", en:"Type your script, pick from over a hundred voices and get a voiceover that sounds studio recorded."},
-  {name:"Pictory", url:"https://pictory.ai", tag:{ar:"فيديو", en:"Video"}, ar:"يحول المقال أو النص لفيديو قصير بلقطات وترجمة على الشاشة بدون ما تعرف مونتاج.", en:"Turns an article or script into a short video with footage and on screen captions, no editing skills needed."},
-  {name:"Gamma", url:"https://gamma.app", tag:{ar:"عروض", en:"Slides"}, ar:"تكتب الموضوع بسطر واحد، ويسوي لك عرض تقديمي كامل مصمم أو صفحة موقع بدقيقة.", en:"Write your topic in one line and it builds a full designed presentation or web page in a minute."},
+  {name:"ElevenLabs", yt:"AiRksVoiUAI", url:"https://elevenlabs.io", tag:{ar:"صوت", en:"Voice"}, ar:"تسجل صوتك دقيقة وحدة، وبعدها يقرا أي نص بصوتك أنت بأكثر من عشرين لغة.", en:"Record one minute of your voice and it reads any text in your own voice in over twenty languages."},
+  {name:"HeyGen", yt:"yKhZb4Ny_I0", url:"https://www.heygen.com", tag:{ar:"فيديو", en:"Video"}, ar:"يسوي لك نسخة رقمية منك تتكلم في الفيديو، تكتب النص وهي تقوله بدالك.", en:"Creates a digital twin of you that talks on video. You type the script and it says it for you."},
+  {name:"LALAL.AI", yt:"VMWjaI8xfwE", url:"https://www.lalal.ai", tag:{ar:"صوت", en:"Audio"}, ar:"ترفع أي أغنية أو مقطع، ويفصل لك الصوت عن الموسيقى ويشيل الإزعاج من التسجيل بثواني.", en:"Upload any song or clip and it splits the voice from the music and cleans noise from recordings in seconds."},
+  {name:"Fliki", yt:"nEZIwGwOR70", url:"https://fliki.ai", tag:{ar:"فيديو", en:"Video"}, ar:"تكتب فكرة أو تحط رابط مقال، ويطلع لك فيديو كامل بصور وتعليق صوتي بأكثر من ثمانين لغة.", en:"Type an idea or paste an article link and it makes a full video with visuals and voiceover in over eighty languages."},
+  {name:"OpusClip", yt:"F5pfPDEvWsg", url:"https://www.opus.pro", tag:{ar:"فيديو", en:"Video"}, ar:"ترفع فيديو طويل مثل بودكاست، ويقصه لمقاطع قصيرة جاهزة لتيك توك والريلز مع الترجمة.", en:"Upload a long video like a podcast and it cuts it into short clips ready for TikTok and Reels, with captions."},
+  {name:"Murf", yt:"EQ3IYVbyVmc", url:"https://murf.ai", tag:{ar:"صوت", en:"Voice"}, ar:"تكتب النص وتختار صوت من أكثر من مية صوت، ويطلع لك تعليق صوتي كأنه مسجل في استوديو.", en:"Type your script, pick from over a hundred voices and get a voiceover that sounds studio recorded."},
+  {name:"Pictory", yt:"ojizkHrkf1A", url:"https://pictory.ai", tag:{ar:"فيديو", en:"Video"}, ar:"يحول المقال أو النص لفيديو قصير بلقطات وترجمة على الشاشة بدون ما تعرف مونتاج.", en:"Turns an article or script into a short video with footage and on screen captions, no editing skills needed."},
+  {name:"Gamma", yt:"O0xEo-dS9RM", url:"https://gamma.app", tag:{ar:"عروض", en:"Slides"}, ar:"تكتب الموضوع بسطر واحد، ويسوي لك عرض تقديمي كامل مصمم أو صفحة موقع بدقيقة.", en:"Write your topic in one line and it builds a full designed presentation or web page in a minute."},
 ];
 const CAT_EN = {"البيت والمطبخ":"Home and kitchen","تقنية وذكية":"Smart tech","ديكور وإضاءة":"Decor and lighting","ميداليات وتتبع":"Keychains and trackers","صحة وعناية":"Health and care","عدة وأدوات":"Tools","السيارة والمكتب":"Car and desk","إكسسوارات":"Accessories","ترفيه وهوايات":"Fun and hobbies"};
 const STORE_EN = {"أمازون السعودية":"Amazon Saudi Arabia","كيك ستارتر":"Kickstarter"};
@@ -554,6 +555,18 @@ function buildSites(){
   const g = document.getElementById("sgrid"); g.textContent = "";
   SITES.forEach(x => {
     const li = el("li", "site");
+    if (x.yt) {
+      const vb = el("button", "svid"); vb.type = "button"; vb.setAttribute("aria-label", t("watchVid") + " " + x.name);
+      const im = el("img"); im.src = "https://i.ytimg.com/vi/" + x.yt + "/hqdefault.jpg"; im.alt = x.name; im.loading = "lazy";
+      vb.appendChild(im); vb.appendChild(el("span", "play", "▶"));
+      vb.addEventListener("click", () => {
+        const f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + x.yt + "?autoplay=1&playsinline=1&rel=0";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.title = x.name;
+        vb.textContent = ""; vb.appendChild(f); vb.style.cursor = "default";
+      }, {once:true});
+      li.appendChild(vb);
+    }
     li.appendChild(el("span", "tag", x.tag[LANG]));
     li.appendChild(el("h3", "", x.name));
     li.appendChild(el("p", "", x[LANG]));
