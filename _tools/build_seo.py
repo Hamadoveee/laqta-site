@@ -166,7 +166,7 @@ for p in LIVE:
 <h2>منتجات قريبة منه</h2>
 <ul class="rel">{rel_html}</ul>
 </main>
-<footer><div class="wrap"><div class="s">{social}</div><a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
+<footer><div class="wrap"><div class="s">{social}</div><a href="/services/">خدماتنا الالكترونية</a> · <a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
 </body></html>
 """
     os.makedirs(os.path.join(pdir, str(n)), exist_ok=True)
@@ -174,6 +174,7 @@ for p in LIVE:
 
 # 7. خريطة الموقع
 urls = [f"  <url><loc>{BASE}/</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+urls.append(f"  <url><loc>{BASE}/services/</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
 urls += [f"  <url><loc>{BASE}/p/{p['n']}/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for p in sorted(LIVE, key=lambda x: x["n"])]
 open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
