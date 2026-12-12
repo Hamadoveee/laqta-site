@@ -44,7 +44,7 @@ if "<!--seo-head-->" not in src:
 # بيانات منظمة للموقع والعلامة
 org = {"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": BASE + "/#org", "name": "لقطة", "alternateName": ["Laqta", "laqtaodd"],
-     "url": BASE + "/", "logo": BASE + "/img/laqta-28.jpg", "email": "laqta.odd@gmail.com",
+     "url": BASE + "/", "logo": BASE + "/img/laqta-28.jpg", "email": "info@laqtaodd.com",
      "sameAs": [u for _, u in SOCIAL]},
     {"@type": "WebSite", "@id": BASE + "/#site", "name": "لقطة", "alternateName": "Laqta",
      "url": BASE + "/", "inLanguage": "ar", "publisher": {"@id": BASE + "/#org"}},
