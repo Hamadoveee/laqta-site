@@ -1,0 +1,1053 @@
+{
+  "site": "https://laqtaodd.com",
+  "name": "Laqta لقطة",
+  "updated_at": "2026-12-14T16:03:13.412Z",
+  "count": 35,
+  "products": [
+    {
+      "id": 1,
+      "name": {
+        "ar": "مسدس الخياطة السريع",
+        "en": "Stitch Gun"
+      },
+      "description": {
+        "ar": "يرقع الثوب والستارة بثواني بدون إبرة وخيط. يجي معه 1100 إبرة بلاستيك.",
+        "en": "Patches clothes and curtains in seconds with no needle or thread. Comes with 1100 plastic fasteners."
+      },
+      "price": {
+        "amount": 40,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-1.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=P02FXF6cJg4",
+          "embed": "https://www.youtube.com/embed/P02FXF6cJg4"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0DDC23SV9?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/1/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ"
+    },
+    {
+      "id": 5,
+      "name": {
+        "ar": "الإصبع الآلي الذكي",
+        "en": "FingerBot"
+      },
+      "description": {
+        "ar": "يضغط أي زر عادي عندك ويخليه يشتغل من الجوال أو بالصوت.",
+        "en": "A tiny robot finger that presses any ordinary button so you can control it from your phone or by voice."
+      },
+      "price": {
+        "amount": 50,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-5.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=SFdaJRstCYw",
+          "embed": "https://www.youtube.com/embed/SFdaJRstCYw"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0D1VSV92B?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/5/",
+      "store": "أمازون السعودية",
+      "category": "تقنية وذكية"
+    },
+    {
+      "id": 8,
+      "name": {
+        "ar": "الوسادة الهوائية للأبواب",
+        "en": "Air Wedge"
+      },
+      "description": {
+        "ar": "تنفخها وترفع الباب أو الثلاجة عشان تركب وتعدل، حبتين في العلبة.",
+        "en": "Pump it up to lift a door or a fridge while you install or level it. Two in a box."
+      },
+      "price": {
+        "amount": 90,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-8.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=1baWEOC7QZc",
+          "embed": "https://www.youtube.com/embed/1baWEOC7QZc"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B07RVJ1LF3?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/8/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات"
+    },
+    {
+      "id": 15,
+      "name": {
+        "ar": "بيانو PLIAVO القابل للطي",
+        "en": "PLIAVO Folding Piano"
+      },
+      "description": {
+        "ar": "بيانو 60 أو 84 مفتاح ينطوي ويدخل الشنطة.",
+        "en": "A 60 or 84 key piano that folds up and fits in a bag."
+      },
+      "price": null,
+      "images": [
+        "https://laqtaodd.com/img/laqta-15.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=OtUwXpxDM7Y",
+          "embed": "https://www.youtube.com/embed/OtUwXpxDM7Y"
+        }
+      ],
+      "affiliate_url": "https://kt-tech.kckb.me/hamad66171",
+      "product_url": "https://laqtaodd.com/p/15/",
+      "store": "كيك ستارتر",
+      "category": "ترفيه وهوايات",
+      "offer_ends": "2026-12-22"
+    },
+    {
+      "id": 27,
+      "name": {
+        "ar": "ميدالية Rhinokey التيتانيوم",
+        "en": "Rhinokey Titanium"
+      },
+      "description": {
+        "ar": "ترتب لين 8 مفاتيح في قطعة وحدة من التيتانيوم، وفيها كشاف ومفك وفتاحة ومسطرة ومفتاح براغي.",
+        "en": "Holds up to 8 keys in one titanium piece, with a flashlight, screwdriver, bottle opener, ruler and wrench."
+      },
+      "price": {
+        "amount": 200,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-27.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=EVgSMnXz1JA",
+          "embed": "https://www.youtube.com/embed/EVgSMnXz1JA"
+        }
+      ],
+      "affiliate_url": "https://www.rhinokey.com/products/rhinokey-titanium-key-organizer?sca_ref=12830865.EtzvdI8yKN",
+      "product_url": "https://laqtaodd.com/p/27/",
+      "store": "Rhinokey",
+      "category": "ميداليات وتتبع"
+    },
+    {
+      "id": 28,
+      "name": {
+        "ar": "ميدالية Rhinokey الذكية",
+        "en": "Rhinokey Smart"
+      },
+      "description": {
+        "ar": "ترتب مفاتيحك وتتبعها من الجوال إذا ضاعت.",
+        "en": "Organizes your keys and tracks them from your phone if you lose them."
+      },
+      "price": {
+        "amount": 240,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-28.jpg"
+      ],
+      "videos": [
+        {
+          "type": "mp4",
+          "url": "https://cdn.shopify.com/videos/c/vp/5bbe6e6d5c004e03aef0deca09359f2f/5bbe6e6d5c004e03aef0deca09359f2f.SD-480p-1.5Mbps-36965244.mp4"
+        }
+      ],
+      "affiliate_url": "https://www.rhinokey.com/products/rhinokey-smart?sca_ref=12830865.EtzvdI8yKN",
+      "product_url": "https://laqtaodd.com/p/28/",
+      "store": "Rhinokey",
+      "category": "ميداليات وتتبع"
+    },
+    {
+      "id": 38,
+      "name": {
+        "ar": "الكوب اللي يحرك نفسه",
+        "en": "Self-Stirring Mug"
+      },
+      "description": {
+        "ar": "ضغطة زر ويحرك لك القهوة أو الحليب بدون ملعقة، حبتين بالعلبة وتنشحن USB.",
+        "en": "Press one button and it stirs your coffee or milk for you. No spoon. USB rechargeable."
+      },
+      "price": {
+        "amount": 32,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-38.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=1yPPmJSJGec",
+          "embed": "https://www.youtube.com/embed/1yPPmJSJGec"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B09V7L57QX?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/38/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "rating": 4.1,
+      "is_new": true
+    },
+    {
+      "id": 39,
+      "name": {
+        "ar": "الولاعة الكهربائية بدون لهب",
+        "en": "Arc Lighter"
+      },
+      "description": {
+        "ar": "شرارة كهربائية ما يطفيها الهواء، رقبة مرنة للشموع والفحم، تنشحن USB.",
+        "en": "An electric spark the wind cannot blow out, with a flexible neck for candles and charcoal. USB rechargeable."
+      },
+      "price": {
+        "amount": 16,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-39.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=bjP2dYBPfZA",
+          "embed": "https://www.youtube.com/embed/bjP2dYBPfZA"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0CQWDXWMS?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/39/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "rating": 4.5,
+      "is_new": true
+    },
+    {
+      "id": 44,
+      "name": {
+        "ar": "القمر الطائر",
+        "en": "Levitating Moon Lamp"
+      },
+      "description": {
+        "ar": "قمر مطبوع ثلاثي الأبعاد يطفو في الهوا بالمغناطيس ويدور، وقاعدته تشحن الجوال لاسلكي.",
+        "en": "A 3D printed moon that floats in the air with magnets and spins, and the base charges your phone."
+      },
+      "price": {
+        "amount": 200,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-44.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=v9gkF4qP_nc",
+          "embed": "https://www.youtube.com/embed/v9gkF4qP_nc"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0DKSSWVPT?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/44/",
+      "store": "أمازون السعودية",
+      "category": "ديكور وإضاءة",
+      "rating": 5,
+      "is_new": true
+    },
+    {
+      "id": 51,
+      "name": {
+        "ar": "مغذي الطيور بكاميرا ذكية",
+        "en": "Smart Bird Feeder Camera"
+      },
+      "description": {
+        "ar": "يشتغل على الطاقة الشمسية ويصور الطيور اللي تجي حوشك بدقة 2K ويعرف نوعها بالذكاء الاصطناعي.",
+        "en": "Solar powered. Films the birds in your yard in 2K and identifies the species with AI."
+      },
+      "price": {
+        "amount": 413,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-51.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=M2y82eyK2yA",
+          "embed": "https://www.youtube.com/embed/M2y82eyK2yA"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0DGGCV9Z9?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/51/",
+      "store": "أمازون السعودية",
+      "category": "ديكور وإضاءة",
+      "rating": 4.4,
+      "is_new": true
+    },
+    {
+      "id": 52,
+      "name": {
+        "ar": "لمبة الإعصار",
+        "en": "Tornado Lamp"
+      },
+      "description": {
+        "ar": "إعصار ماي حقيقي يدور داخل اللمبة مع إضاءة ملونة تتغير، يهدي الأعصاب ويلفت كل اللي يدخل الغرفة.",
+        "en": "A real water tornado spinning inside a lamp with shifting colors. Calming, and everyone who walks in stops to stare."
+      },
+      "price": {
+        "amount": 82,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-52.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=jFBO1zahEM8",
+          "embed": "https://www.youtube.com/embed/jFBO1zahEM8"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Ftornado-lampe",
+      "product_url": "https://laqtaodd.com/p/52/",
+      "store": "getDigital",
+      "category": "ديكور وإضاءة",
+      "is_new": true
+    },
+    {
+      "id": 53,
+      "name": {
+        "ar": "كرة البلازما",
+        "en": "Plasma Ball Lamp"
+      },
+      "description": {
+        "ar": "كرة زجاجية فيها برق بنفسجي يلحق إصبعك إذا لمستها. لعبة علمية وقطعة ديكور في نفس الوقت.",
+        "en": "A glass ball of purple lightning that follows your finger when you touch it. Science toy and decor in one."
+      },
+      "price": {
+        "amount": 131,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-53.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=jgAGfrR1Hrc",
+          "embed": "https://www.youtube.com/embed/jgAGfrR1Hrc"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fplasma-ball-lampe",
+      "product_url": "https://laqtaodd.com/p/53/",
+      "store": "getDigital",
+      "category": "ديكور وإضاءة",
+      "is_new": true
+    },
+    {
+      "id": 54,
+      "name": {
+        "ar": "لمبة الرمل المتحرك",
+        "en": "Sandscape Lamp"
+      },
+      "description": {
+        "ar": "رمل ملون ينزل بين لوحين زجاج ويرسم لك منظر جبال جديد كل مرة تقلبها، مع إضاءة من تحت.",
+        "en": "Colored sand falls between two glass panels and draws a new mountain landscape every time you flip it."
+      },
+      "price": {
+        "amount": 102,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-54.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=N-IAsnHQ8Ns",
+          "embed": "https://www.youtube.com/embed/N-IAsnHQ8Ns"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fsandscape-lampe",
+      "product_url": "https://laqtaodd.com/p/54/",
+      "store": "getDigital",
+      "category": "ديكور وإضاءة",
+      "is_new": true
+    },
+    {
+      "id": 55,
+      "name": {
+        "ar": "مرآة اللانهاية",
+        "en": "Infinity Mirror"
+      },
+      "description": {
+        "ar": "مرآة فيها نفق إضاءة يروح للعمق بلا نهاية، تعلقها على الجدار وتخلي الزوار يوقفون قدامها.",
+        "en": "A mirror with a tunnel of light that goes on forever. Hang it on the wall and watch guests stop in front of it."
+      },
+      "price": {
+        "amount": 123,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-55.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=q0LXP7i9rhg",
+          "embed": "https://www.youtube.com/embed/q0LXP7i9rhg"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Finfinity-mirror",
+      "product_url": "https://laqtaodd.com/p/55/",
+      "store": "getDigital",
+      "category": "ديكور وإضاءة",
+      "is_new": true
+    },
+    {
+      "id": 56,
+      "name": {
+        "ar": "بندول الفوضى",
+        "en": "Swinging Sticks"
+      },
+      "description": {
+        "ar": "عصاتين يدورون بحركة ما تتكرر أبد وكأنها بلا طاقة، نفس القطعة اللي ظهرت في فيلم Iron Man 2 على المكتب.",
+        "en": "Two sticks that swing in a pattern that never repeats, as if they need no energy. The desk toy from Iron Man 2."
+      },
+      "price": {
+        "amount": 410,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-56.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=qyDj37WwQvI",
+          "embed": "https://www.youtube.com/embed/qyDj37WwQvI"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fswinging-sticks-chaos-pendel",
+      "product_url": "https://laqtaodd.com/p/56/",
+      "store": "getDigital",
+      "category": "السيارة والمكتب",
+      "is_new": true
+    },
+    {
+      "id": 57,
+      "name": {
+        "ar": "صندوق الختم الذكي",
+        "en": "Entropyseal Safe Box"
+      },
+      "description": {
+        "ar": "علبة فيها خرز أبيض وأسود يرسم نقشة فريدة كل ما تقفلها، أي أحد يفتحها تنكشف. صورها بجوالك وهي دليلك.",
+        "en": "A box with black and white beads that lock into a unique pattern every time you close it. If anyone opens it, you will know."
+      },
+      "price": {
+        "amount": 287,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-57.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZZ18TMQwguI",
+          "embed": "https://www.youtube.com/embed/ZZ18TMQwguI"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fentropyseal-safe-box-manipulationssichtbare-dose-mit-perlensiegel",
+      "product_url": "https://laqtaodd.com/p/57/",
+      "store": "getDigital",
+      "category": "عدة وأدوات",
+      "is_new": true
+    },
+    {
+      "id": 58,
+      "name": {
+        "ar": "فيل فلكس المغناطيسي",
+        "en": "Feel Flux Spin"
+      },
+      "description": {
+        "ar": "كرة معدنية تنزل ببطء غريب داخل أنبوب نحاس بسبب المغناطيس، لعبة أعصاب تخليك ما تتركها من يدك.",
+        "en": "A metal ball that falls strangely slowly through a copper tube because of magnets. You will not put it down."
+      },
+      "price": {
+        "amount": 533,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-58.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=-LJAkVuTG7I",
+          "embed": "https://www.youtube.com/embed/-LJAkVuTG7I"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Ffeel-flux-spin-flux-vision",
+      "product_url": "https://laqtaodd.com/p/58/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 59,
+      "name": {
+        "ar": "حصى المغناطيس",
+        "en": "Crack Magnets"
+      },
+      "description": {
+        "ar": "حصى مغناطيسية تشكلها وتفركها وتسمع صوتها اللي يريح، للمكتب والأعصاب.",
+        "en": "Magnetic pebbles you shape and rub together for a satisfying sound. For your desk and your nerves."
+      },
+      "price": {
+        "amount": 65,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-59.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y1FNAezLmPQ",
+          "embed": "https://www.youtube.com/embed/Y1FNAezLmPQ"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fcrack-magnets-magnetsteinchen",
+      "product_url": "https://laqtaodd.com/p/59/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 60,
+      "name": {
+        "ar": "مخدة القيلولة الطارئة",
+        "en": "Emergency Nap Pillow"
+      },
+      "description": {
+        "ar": "مخدة قابلة للنفخ في علبة بحجم الجيب، تنفخها بثواني وتاخذ قيلولتك في المكتب أو الطيارة.",
+        "en": "An inflatable pillow in a pocket sized tin. Blow it up in seconds and nap at the office or on a plane."
+      },
+      "price": {
+        "amount": 61,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-60.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Femergency-power-nap-aufblasbares-notfall-nickerchen-kissen-1",
+      "product_url": "https://laqtaodd.com/p/60/",
+      "store": "getDigital",
+      "category": "صحة وعناية",
+      "is_new": true
+    },
+    {
+      "id": 62,
+      "name": {
+        "ar": "أصيص النبتة الطايرة",
+        "en": "Levitating Plant Pot"
+      },
+      "description": {
+        "ar": "تحط نبتتك الصغيرة فيه ويطفو في الهوا فوق قاعدته بالمغناطيس ويلف حول نفسه بهدوء.",
+        "en": "Put a small plant in it and it floats above its magnetic base, slowly spinning in mid air."
+      },
+      "price": {
+        "amount": 252,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61tu4iGzrqL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=SSSZJ5Fi2HA",
+          "embed": "https://www.youtube.com/embed/SSSZJ5Fi2HA"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0B31Z97N4?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/62/",
+      "store": "أمازون السعودية",
+      "category": "ديكور وإضاءة",
+      "rating": 4.2,
+      "is_new": true
+    },
+    {
+      "id": 63,
+      "name": {
+        "ar": "سماعة السائل اللي يرقص",
+        "en": "Dancing Ferrofluid Speaker"
+      },
+      "description": {
+        "ar": "سائل أسود مغناطيسي داخل قارورة يتحرك ويطلع أشواك مع إيقاع الأغنية، شكله كأنه كائن حي.",
+        "en": "A black magnetic liquid in a glass bottle that spikes and dances to the beat of your music."
+      },
+      "price": {
+        "amount": 575,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71WZh4X+FvL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=xu006LH898Y",
+          "embed": "https://www.youtube.com/embed/xu006LH898Y"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0B8PWJSL9?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/63/",
+      "store": "أمازون السعودية",
+      "category": "تقنية وذكية",
+      "rating": 4.2,
+      "is_new": true
+    },
+    {
+      "id": 64,
+      "name": {
+        "ar": "مكعب الثلج اللي ينعصر",
+        "en": "NeeDoh Nice Cube"
+      },
+      "description": {
+        "ar": "شكله مكعب ثلج قاسي، تعصره ويطلع لين ويرجع لشكله. صار ترند في تيك توك ونفد من محلات كثير.",
+        "en": "Looks like a solid ice cube, squishes like dough and slowly bounces back. The viral fidget toy of the season."
+      },
+      "price": {
+        "amount": 40,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/51xTKz9g3+L._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=8LUEBVvjLfg",
+          "embed": "https://www.youtube.com/embed/8LUEBVvjLfg"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0DR7MLG17?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/64/",
+      "store": "أمازون السعودية",
+      "category": "ترفيه وهوايات",
+      "rating": 4.4,
+      "is_new": true
+    },
+    {
+      "id": 65,
+      "name": {
+        "ar": "سماعة الموزة",
+        "en": "Banana Phone"
+      },
+      "description": {
+        "ar": "موزة صفرا تشبكها بجوالك بالبلوتوث وترد فيها على المكالمات قدام الناس.",
+        "en": "A banana shaped Bluetooth handset that pairs with your phone so you can take calls on a banana."
+      },
+      "price": {
+        "amount": 541,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/41KiRdhYfiL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=RocfbmFT4KI",
+          "embed": "https://www.youtube.com/embed/RocfbmFT4KI"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0761VVFDX?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/65/",
+      "store": "أمازون السعودية",
+      "category": "تقنية وذكية",
+      "rating": 4.5,
+      "is_new": true
+    },
+    {
+      "id": 66,
+      "name": {
+        "ar": "المخلل اللي يغني",
+        "en": "Yodeling Pickle"
+      },
+      "description": {
+        "ar": "خيارة مخللة بلاستيك، تضغط الزر وتغني لك يودل سويسري عشر ثواني. ما لها أي فايدة وهذا سرها.",
+        "en": "Press the button and this plastic pickle yodels for ten seconds. Completely useless, completely hilarious."
+      },
+      "price": {
+        "amount": 82,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71pXbbhMzCL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=UZkXYmsBd5M",
+          "embed": "https://www.youtube.com/embed/UZkXYmsBd5M"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0DK42B48B?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/66/",
+      "store": "أمازون السعودية",
+      "category": "ترفيه وهوايات",
+      "rating": 4.6,
+      "is_new": true
+    },
+    {
+      "id": 67,
+      "name": {
+        "ar": "التنين اللي ينظف المايكرويف",
+        "en": "Dragon's Breath Microwave Cleaner"
+      },
+      "description": {
+        "ar": "تنين صغير تعبيه موية وخل وتحطه في المايكرويف، يطلع البخار من خشمه ويفك الوسخ وتمسحه بسهولة.",
+        "en": "Fill the little dragon with water and vinegar, microwave it and it breathes steam from its nostrils to loosen the grime."
+      },
+      "price": {
+        "amount": 97,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61nMMfAGqLL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=benEpXHyxgg",
+          "embed": "https://www.youtube.com/embed/benEpXHyxgg"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0DB2GTQMZ?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/67/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "rating": 4.6,
+      "is_new": true
+    },
+    {
+      "id": 68,
+      "name": {
+        "ar": "سماعة الصحن الطاير",
+        "en": "Levitating UFO Speaker"
+      },
+      "description": {
+        "ar": "سماعة بلوتوث على شكل صحن فضائي تطفو فوق قاعدتها وتلف وهي تشغل الأغاني مع إضاءة.",
+        "en": "A UFO shaped Bluetooth speaker that floats and spins above its magnetic base while it plays, with LED lights."
+      },
+      "price": {
+        "amount": 572,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61jARSstTKS._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=c4vgvmi1PWQ",
+          "embed": "https://www.youtube.com/embed/c4vgvmi1PWQ"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B091LWX7Z8?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/68/",
+      "store": "أمازون السعودية",
+      "category": "تقنية وذكية",
+      "rating": 4.1,
+      "is_new": true
+    },
+    {
+      "id": 69,
+      "name": {
+        "ar": "بطانية التورتيا",
+        "en": "Burrito Tortilla Blanket"
+      },
+      "description": {
+        "ar": "بطانية مدورة شكلها خبز تورتيا، تلف نفسك فيها وتصير بوريتو كامل. دافية وتضحك.",
+        "en": "A giant round blanket printed like a tortilla. Roll yourself up and become a human burrito."
+      },
+      "price": {
+        "amount": 95,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/712kSZzoIRL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=RohItqu7EKY",
+          "embed": "https://www.youtube.com/embed/RohItqu7EKY"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0D9XBC2PJ?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/69/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "rating": 4.7,
+      "is_new": true
+    },
+    {
+      "id": 70,
+      "name": {
+        "ar": "رجال الهوا الراقصين",
+        "en": "Mini Inflatable Tube Man Set"
+      },
+      "description": {
+        "ar": "نسخة صغيرة من رجال الهوا اللي يرقصون قدام محطات البنزين، تشغلها وتقعد تتلوى وتلوح في المكان.",
+        "en": "A small version of the wacky waving tube men from car dealerships. Switch it on and it flails and dances nonstop."
+      },
+      "price": {
+        "amount": 247,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61TCaQh2QyL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=bJx9wILG9Ak",
+          "embed": "https://www.youtube.com/embed/bJx9wILG9Ak"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B07QJ3HCB4?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/70/",
+      "store": "أمازون السعودية",
+      "category": "ترفيه وهوايات",
+      "rating": 4.4,
+      "is_new": true
+    },
+    {
+      "id": 71,
+      "name": {
+        "ar": "ناسخ الأشكال",
+        "en": "Contour Gauge Shape Copier"
+      },
+      "description": {
+        "ar": "تضغطه على أي شكل مثل زاوية باب أو ماسورة، يطبع شكله بالضبط وتنقله على البلاط أو الخشب وتقص بدون غلط.",
+        "en": "Press it against any shape like a door frame or pipe and it copies the exact outline so you can trace it onto tile or wood."
+      },
+      "price": {
+        "amount": 132,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61E7srM2xUL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=IRQCjElOCKE",
+          "embed": "https://www.youtube.com/embed/IRQCjElOCKE"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B083FHGS7T?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/71/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "rating": 4.6,
+      "is_new": true
+    },
+    {
+      "id": 72,
+      "name": {
+        "ar": "المسطرة اللي تقيس المعوج",
+        "en": "HOZO Curve Measuring Ruler"
+      },
+      "description": {
+        "ar": "تمشيها على أي شي معوج أو مدور، وتعطيك طوله بالضبط على الشاشة وتحفظه في الجوال.",
+        "en": "Roll it along any curve or round surface and it shows the exact length, then saves it to your phone."
+      },
+      "price": {
+        "amount": 327,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61ZD4K42jkL._AC_SL400_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0D93S59VH?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/72/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "rating": 4.2,
+      "is_new": true
+    },
+    {
+      "id": 73,
+      "name": {
+        "ar": "المتر الرقمي بالليزر",
+        "en": "Fanttik A10 Pro Digital Laser Tape"
+      },
+      "description": {
+        "ar": "متر وليزر في جهاز واحد، الشاشة تكتب لك القياس، ويحسب المساحة والحجم بضغطة.",
+        "en": "A tape measure and laser in one tool. The screen shows the reading and it calculates area and volume in one click."
+      },
+      "price": {
+        "amount": 429,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61kRsNqlt7L._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=EL0egOQwNhU",
+          "embed": "https://www.youtube.com/embed/EL0egOQwNhU"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0F8VQVS28?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/73/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "rating": 4.5,
+      "is_new": true
+    },
+    {
+      "id": 74,
+      "name": {
+        "ar": "زر بلا بلا",
+        "en": "Blah Blah! Button"
+      },
+      "description": {
+        "ar": "زر تضغطه في أي اجتماع طويل أو كلام ما له نهاية ويرد عنك بثمان نسخ من بلا بلا بلا.",
+        "en": "Press it in any endless meeting and it answers for you with 8 different blah blah blah sounds."
+      },
+      "price": {
+        "amount": 65,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-74.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZjPDUMCKW2E",
+          "embed": "https://www.youtube.com/embed/ZjPDUMCKW2E"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fblah-blah-button",
+      "product_url": "https://laqtaodd.com/p/74/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 75,
+      "name": {
+        "ar": "يونيكورن الشاي",
+        "en": "Tea Unicorn Infuser"
+      },
+      "description": {
+        "ar": "يونيكورن سيليكون يسبح في كوبك ويخلي الشاي الورق ينقع بدون كيس، وقرنه يطلع فوق الكوب.",
+        "en": "A silicone unicorn that floats in your cup and steeps loose tea without a bag, horn sticking out."
+      },
+      "price": {
+        "amount": 50,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-75.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=RPoJ6GxzDW8",
+          "embed": "https://www.youtube.com/embed/RPoJ6GxzDW8"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Ftee-einhorn",
+      "product_url": "https://laqtaodd.com/p/75/",
+      "store": "getDigital",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 76,
+      "name": {
+        "ar": "الراي المعدني الميكانيكي",
+        "en": "Mechanical Manta Ray Metal Kit"
+      },
+      "description": {
+        "ar": "تركبه بيدك قطعة قطعة من المعدن ويطلع راي بحري يحرك جناحينه ويضوي.",
+        "en": "Build it piece by piece from metal and you get a manta ray that moves its wings and lights up."
+      },
+      "price": {
+        "amount": 300,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-76.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=h51nh0UdDQA",
+          "embed": "https://www.youtube.com/embed/h51nh0UdDQA"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fmechanischer-rochen-3d-elektronischer-metallbausatz-mit-beleuchtung",
+      "product_url": "https://laqtaodd.com/p/76/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 77,
+      "name": {
+        "ar": "ساحر القدر",
+        "en": "Pot Watcher Wizard"
+      },
+      "description": {
+        "ar": "ساحر سيليكون تحطه على القدر ويمنع الحليب والمكرونة إنها تفور وتطلع برا.",
+        "en": "A silicone wizard that sits on the pot and stops milk and pasta from boiling over."
+      },
+      "price": {
+        "amount": 55,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-77.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=9ohakrMciiA",
+          "embed": "https://www.youtube.com/embed/9ohakrMciiA"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Ftopfwaechter-zauberer",
+      "product_url": "https://laqtaodd.com/p/77/",
+      "store": "getDigital",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    }
+  ]
+}
