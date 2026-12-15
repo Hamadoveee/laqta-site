@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-14T16:03:13.412Z",
-  "count": 35,
+  "updated_at": "2026-12-15T09:01:04.263Z",
+  "count": 36,
   "products": [
     {
       "id": 1,
@@ -1047,6 +1047,37 @@
       "product_url": "https://laqtaodd.com/p/77/",
       "store": "getDigital",
       "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 78,
+      "name": {
+        "ar": "مبخرة الجيب",
+        "en": "Green Lion Pocket Bakhour Burner"
+      },
+      "description": {
+        "ar": "مبخرة كهربائية بحجم علبة الايربودز، تحط فيها العود وتضغط الزر ويطلع الدخان بدون فحم. شحنها USB-C وتطفي لحالها بعد دقيقتين. اللون فضي.",
+        "en": "An electric bakhoor burner the size of an earbuds case. Add oud, press the button, no charcoal. USB-C charging and auto off after 2 minutes. Silver."
+      },
+      "price": {
+        "amount": 124,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71Vkg4TShIL._AC_SL400_.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=MB-vx46Z0Bs",
+          "embed": "https://www.youtube.com/embed/MB-vx46Z0Bs"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0HLT2SD6S?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/78/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "rating": 3,
       "is_new": true
     }
   ]
