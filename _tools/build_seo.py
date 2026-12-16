@@ -139,7 +139,7 @@ for p in LIVE:
     page = f"""<!doctype html>
 <html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXJXBB0QV8"></script><script id="ga">window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-FXJXBB0QV8");</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FXJXBB0QV8"></script><script id="ga">window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-FXJXBB0QV8");</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8761761649494128" crossorigin="anonymous"></script>
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
