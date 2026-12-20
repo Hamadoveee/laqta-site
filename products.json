@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-15T09:01:04.263Z",
-  "count": 36,
+  "updated_at": "2026-12-20T15:17:24.172Z",
+  "count": 37,
   "products": [
     {
       "id": 1,
@@ -1078,6 +1078,36 @@
       "store": "أمازون السعودية",
       "category": "البيت والمطبخ",
       "rating": 3,
+      "is_new": true
+    },
+    {
+      "id": 79,
+      "name": {
+        "ar": "مدفع الهواء ايرزوكا",
+        "en": "Airzooka Air Cannon"
+      },
+      "description": {
+        "ar": "مدفع هواء تضغط عليه وتطلق لكمة هواء تصل ست امتار، تطفي فيها شمعة وتحرك شعر اللي قدامك من بعيد وهو ما يدري من وين جاته.",
+        "en": "A handheld air cannon that fires an invisible blast of air up to 6 metres, enough to blow out a candle or ruffle someone's hair from across the room."
+      },
+      "price": {
+        "amount": 145,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-79.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=gt6BtMrQOIw",
+          "embed": "https://www.youtube.com/embed/gt6BtMrQOIw"
+        }
+      ],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fairzooka",
+      "product_url": "https://laqtaodd.com/p/79/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
       "is_new": true
     }
   ]
