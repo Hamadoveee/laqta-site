@@ -167,7 +167,7 @@ for p in LIVE:
 <h2>منتجات قريبة منه</h2>
 <ul class="rel">{rel_html}</ul>
 </main>
-<footer><div class="wrap"><div class="s">{social}</div><a href="/services/">خدماتنا الالكترونية</a> · <a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
+<footer><div class="wrap"><div class="s">{social}</div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
 </body></html>
 """
     os.makedirs(os.path.join(pdir, str(n)), exist_ok=True)
