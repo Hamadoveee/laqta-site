@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-20T15:17:24.172Z",
-  "count": 37,
+  "updated_at": "2026-12-25T20:08:40.603Z",
+  "count": 36,
   "products": [
     {
       "id": 1,
@@ -90,33 +90,6 @@
       "product_url": "https://laqtaodd.com/p/8/",
       "store": "أمازون السعودية",
       "category": "عدة وأدوات"
-    },
-    {
-      "id": 15,
-      "name": {
-        "ar": "بيانو PLIAVO القابل للطي",
-        "en": "PLIAVO Folding Piano"
-      },
-      "description": {
-        "ar": "بيانو 60 أو 84 مفتاح ينطوي ويدخل الشنطة.",
-        "en": "A 60 or 84 key piano that folds up and fits in a bag."
-      },
-      "price": null,
-      "images": [
-        "https://laqtaodd.com/img/laqta-15.jpg"
-      ],
-      "videos": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=OtUwXpxDM7Y",
-          "embed": "https://www.youtube.com/embed/OtUwXpxDM7Y"
-        }
-      ],
-      "affiliate_url": "https://kt-tech.kckb.me/hamad66171",
-      "product_url": "https://laqtaodd.com/p/15/",
-      "store": "كيك ستارتر",
-      "category": "ترفيه وهوايات",
-      "offer_ends": "2026-12-22"
     },
     {
       "id": 27,
