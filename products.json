@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-25T20:08:40.603Z",
-  "count": 36,
+  "updated_at": "2026-12-28T18:49:19.911Z",
+  "count": 37,
   "products": [
     {
       "id": 1,
@@ -1081,6 +1081,37 @@
       "product_url": "https://laqtaodd.com/p/79/",
       "store": "getDigital",
       "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 80,
+      "name": {
+        "ar": "بروجكتر المجرة بسماعة بلوتوث",
+        "en": "Galaxy Star Projector with Bluetooth Speaker"
+      },
+      "description": {
+        "ar": "يحول سقف غرفتك لسما مليانة نجوم خضر وسحب ملونة تتحرك، فيه سماعة بلوتوث والأضواء ترقص مع الصوت، مع ريموت ومؤقت يطفيه لحاله.",
+        "en": "Turns your ceiling into a moving galaxy of green stars and colored nebula clouds. Built in Bluetooth speaker, lights react to music, remote and auto off timer included."
+      },
+      "price": {
+        "amount": 47,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-80.jpg"
+      ],
+      "videos": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=r7vS_Cmru-M",
+          "embed": "https://www.youtube.com/embed/r7vS_Cmru-M"
+        }
+      ],
+      "affiliate_url": "https://www.amazon.sa/dp/B0B93LDSM1?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/80/",
+      "store": "أمازون السعودية",
+      "category": "ديكور وإضاءة",
+      "rating": 4.2,
       "is_new": true
     }
   ]
