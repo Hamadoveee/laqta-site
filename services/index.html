@@ -16,7 +16,7 @@ a{color:inherit}.wrap{max-width:900px;margin:0 auto;padding:0 16px}
 header{background:var(--y)}header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:10px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--y);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:22px}
 .logo b{font-family:var(--font-display);font-size:24px;color:var(--ink)}.logo small{display:block;font-size:12px;font-weight:700;line-height:1.2}.home{font-size:14px;font-weight:700}
-.secbar{background:#fff;border-bottom:1px solid var(--line)}.secbar .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-block:10px}.secbar a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:12px;border:1.5px solid var(--ink);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none}.secbar a.on{background:var(--y);border-color:var(--y)}
+.secbar{background:#fff;border-bottom:1px solid var(--line)}.secbar .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-block:10px}.secbar a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:12px;border:1.5px solid var(--ink);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none}.secbar a.on{background:var(--y);border-color:var(--y)}
 .hero{background:var(--y);padding:30px 0 34px;border-radius:0 0 28px 28px}.kicker{display:inline-block;background:var(--ink);color:var(--y);border-radius:999px;padding:2px 14px;font-size:13px;font-weight:700}
 h1{font-family:var(--font-display);font-size:31px;line-height:1.4;margin:12px 0 8px;max-width:620px}.lead{font-size:17px;margin:0 0 18px;max-width:620px}
 h2{font-family:var(--font-display);font-size:24px;line-height:1.5;margin:38px 0 6px}h2 span{background:linear-gradient(transparent 58%,var(--y) 58%)}.sub{margin:0 0 14px;max-width:660px}
@@ -38,12 +38,13 @@ h2{font-family:var(--font-display);font-size:24px;line-height:1.5;margin:38px 0 
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:10px}.steps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .note{font-size:13px;color:var(--muted)}
 footer{margin-top:40px;padding:22px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}footer .s{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}
+@media(max-width:699px){.secbar .wrap{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:700px){h1{font-size:40px}.auto{padding:30px 28px}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة<small>الرقمية</small></b></a><a class="home" href="/">متجر لقطة</a></div></header>
-<nav class="secbar" aria-label="أقسام الموقع"><div class="wrap"><a href="/#products">المنتجات</a><a href="/services/" class="on">الخدمات الرقمية</a><a href="/#sites">المواقع الالكترونية</a></div></nav>
+<nav class="secbar" aria-label="أقسام الموقع"><div class="wrap"><a href="/#products">المنتجات</a><a href="/services/" class="on">الخدمات الرقمية</a><a href="/#sites">المواقع الالكترونية</a><a href="/logistics/">لوجستيات</a></div></nav>
 <section class="hero"><div class="wrap">
 <span class="kicker">منتجات وخدمات لقطة الرقمية</span>
 <h1>الشغل اللي ياخذ من موظفك ساعتين كل يوم، خله يخلص لحاله</h1>
