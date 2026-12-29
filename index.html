@@ -64,7 +64,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .socials a:hover{border-color:var(--brand);color:var(--brand-dark)}
 
 /* category chips */
-.secbar{background:var(--surface);border-bottom:1px solid var(--line)}.secbar .inner{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-block:10px}.secbar a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:12px;border:1.5px solid var(--brand);color:var(--brand);font-weight:700;font-size:15px;text-decoration:none;line-height:1.3}.secbar a.on{background:var(--brand);color:#fff}
+.secbar{background:var(--surface);border-bottom:1px solid var(--line)}.secbar .inner{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-block:10px}.secbar a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:12px;border:1.5px solid var(--brand);color:var(--brand);font-weight:700;font-size:15px;text-decoration:none;line-height:1.3}.secbar a.on{background:var(--brand);color:#fff}
 .tabs{background:var(--surface);border-bottom:1px solid var(--line)}
 .tabs .inner{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:10px}
 .tabs .inner::-webkit-scrollbar{display:none}
@@ -183,6 +183,7 @@ footer .links a{text-decoration:none;border:1px solid var(--line);border-radius:
   .feature{grid-template-columns:96px 1fr;padding:12px}
   .feature img{width:96px;height:96px}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .secbar .inner{grid-template-columns:repeat(2,1fr)}
   .media img{padding:10px}
   .body{padding:10px 10px 12px}
   .title{font-size:14px}
@@ -235,6 +236,7 @@ html[lang=en] .code-hint{direction:ltr}
   <a href="#products" class="on" data-t="navP">المنتجات</a>
   <a href="/services/" data-t="navS" style="background:#FFC400;border-color:#FFC400;color:#1B1A14">الخدمات الرقمية</a>
   <a href="#sites" data-t="navW">المواقع الالكترونية</a>
+  <a href="/logistics/" data-t="navL">لوجستيات</a>
 </div></nav>
 
 <nav class="tabs gutter" aria-label="الأقسام"><div class="inner" id="tabs"></div></nav>
@@ -430,6 +432,7 @@ f3:{ar:"لقطة Laqta، متجر عمولة سعودي، صاحبه حمد ال
   navP:{ar:"المنتجات", en:"Products"},
   navS:{ar:"الخدمات الرقمية", en:"Digital Services"},
   navW:{ar:"المواقع الالكترونية", en:"Websites"},
+  navL:{ar:"لوجستيات", en:"Logistics"},
   sitesTitle:{ar:"المواقع الالكترونية", en:"Websites"},
   sitesSub:{ar:"مواقع وأدوات ذكاء اصطناعي تسوي أشياء ما تصدق إنها ممكنة، وأغلبها تجربها ببلاش.", en:"Websites and AI tools that do things you would not believe are possible. Most have a free plan to try."},
   tryIt:{ar:"جرب الموقع", en:"Try it"},
