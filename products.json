@@ -1,7 +1,7 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-30T17:44:47.373Z",
+  "updated_at": "2026-12-30T17:48:59.846Z",
   "count": 40,
   "products": [
     {
@@ -859,7 +859,7 @@
         "en": "A cordless blower that cleans a keyboard, PC or car instead of canned air. Three speeds and fast charging."
       },
       "price": {
-        "amount": 109.98,
+        "amount": 110,
         "currency": "SAR"
       },
       "images": [
@@ -884,7 +884,7 @@
         "en": "Build the fan yourself from clamping blocks, then switch it on and let it spin on your desk. Retro looks and a building kit in one."
       },
       "price": {
-        "amount": 310.04,
+        "amount": 310,
         "currency": "SAR"
       },
       "images": [
@@ -909,7 +909,7 @@
         "en": "Gloves with lights on the fingertips so you can see while you repair or camp, with both hands free to work."
       },
       "price": {
-        "amount": 29.6,
+        "amount": 30,
         "currency": "SAR"
       },
       "images": [

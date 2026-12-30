@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>لقطة: منتجات أمازون جاهزة للطلب</title>
+<title>لقطة: أغرب المنتجات وأنفعها</title>
 <meta name="description" content="منتجات غريبة ومفيدة من أمازون السعودية، مع رابط الشراء. بعض الروابط روابط عمولة.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -32,8 +32,8 @@ h1{font-family:Changa,sans-serif;font-size:30px;line-height:1.25;margin:0 0 8px;
 .card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h2{font-size:16px;margin:0;line-height:1.4}
 .card p{margin:0;color:var(--muted);font-size:13.5px;flex:1}
-.price{font-family:Changa,sans-serif;font-size:22px;color:var(--brand-dark)}
-.btn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700}
+.price{font-family:Changa,sans-serif;font-size:22px;color:var(--brand-dark);white-space:nowrap}
+.btn{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;text-align:center;margin-top:auto;padding:8px 10px}
 .more{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:24px}
 .more h2{font-family:Changa,sans-serif;margin:0 0 8px;font-size:20px}
 .more p{margin:0 0 12px;color:var(--muted)}
@@ -45,7 +45,9 @@ footer a{color:var(--brand-dark)}
 @media (max-width:720px){
   h1{font-size:24px}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .card p{display:none}
+  .card h2{font-size:14px}
+  .card p{font-size:12px;line-height:1.4}
+  .btn{font-size:13px;min-height:40px}
 }
 </style>
 </head>
@@ -53,9 +55,9 @@ footer a{color:var(--brand-dark)}
 <header><div class="wrap"><span class="mark">ل</span><b>لقطة</b></div></header>
 <main class="wrap">
   <section class="hero">
-    <h1>منتجات أمازون جاهزة للطلب</h1>
-    <p class="lead">لقطات مختارة من أمازون السعودية. السعر تقريبي، والطلب يتم من صفحة المنتج في أمازون.</p>
-    <p class="disclose">تنبيه: بعض الروابط في هالصفحة روابط عمولة. إذا اشتريت منها قد نكسب نسبة من أمازون، وأنت تدفع نفس سعر المتجر.</p>
+    <h1>أغرب المنتجات وأنفعها</h1>
+    <p class="lead">لقطات مختارة من أمازون السعودية. السعر تقريبي والطلب يتم في أمازون.</p>
+    <p class="disclose">روابط عمولة: نكسب نسبة إذا اشتريت، وأنت تدفع نفس السعر.</p>
   </section>
   <ul class="grid" id="list"></ul>
   <section class="more">
@@ -76,9 +78,9 @@ footer a{color:var(--brand-dark)}
 const ITEMS = [
   {n:62, name:"أصيص النبتة الطايرة", line:"نبتتك الصغيرة تطفو فوق القاعدة وتلف بهدوء.", price:255, img:"https://m.media-amazon.com/images/I/61tu4iGzrqL._AC_SL400_.jpg", url:"https://www.amazon.sa/dp/B0B31Z97N4?tag=hamadovee20-21"},
   {n:80, name:"بروجكتر المجرة بسماعة بلوتوث", line:"يحول السقف لسما نجوم، ومعه سماعة بلوتوث.", price:47, img:"/img/laqta-80.jpg", url:"https://www.amazon.sa/dp/B0B93LDSM1?tag=hamadovee20-21"},
-  {n:85, name:"منفاخ هواء WOLFBOX MF50 اللاسلكي", line:"ينظف الكيبورد والكمبيوتر بدل علب الهوا المضغوط.", price:109.98, img:"https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg", url:"https://www.amazon.sa/dp/B0FGPSQBQ4?tag=hamadovee20-21"},
+  {n:85, name:"منفاخ هواء WOLFBOX MF50 اللاسلكي", line:"ينظف الكيبورد والكمبيوتر بدل علب الهوا المضغوط.", price:110, img:"https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg", url:"https://www.amazon.sa/dp/B0FGPSQBQ4?tag=hamadovee20-21"},
   {n:63, name:"سماعة السائل اللي يرقص", line:"سائل مغناطيسي يطلع أشواك مع إيقاع الأغنية.", price:509, img:"https://m.media-amazon.com/images/I/71WZh4X+FvL._AC_SL400_.jpg", url:"https://www.amazon.sa/dp/B0B8PWJSL9?tag=hamadovee20-21"},
-  {n:90, name:"قفازات بكشاف LED", line:"كشاف في أطراف الأصابع، ويدينك فاضية للشغل.", price:29.60, img:"https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg", url:"https://www.amazon.sa/dp/B08ZJQCZJ4?tag=hamadovee20-21"},
+  {n:90, name:"قفازات بكشاف LED", line:"كشاف في أطراف الأصابع، ويدينك فاضية للشغل.", price:30, img:"https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg", url:"https://www.amazon.sa/dp/B08ZJQCZJ4?tag=hamadovee20-21"},
   {n:67, name:"التنين اللي ينظف المايكرويف", line:"تنين صغير يطلع بخار ويفك وسخ المايكرويف.", price:81, img:"https://m.media-amazon.com/images/I/61nMMfAGqLL._AC_SL400_.jpg", url:"https://www.amazon.sa/dp/B0DB2GTQMZ?tag=hamadovee20-21"},
   {n:5, name:"الإصبع الآلي الذكي", line:"يضغط الزر العادي ويخليه يشتغل من الجوال.", price:59, img:"/img/laqta-5.jpg", url:"https://www.amazon.sa/dp/B0D1VSV92B?tag=hamadovee20-21"},
   {n:38, name:"الكوب اللي يحرك نفسه", line:"ضغطة زر ويحرك القهوة أو الحليب بدون ملعقة.", price:32, img:"/img/laqta-38.jpg", url:"https://www.amazon.sa/dp/B09V7L57QX?tag=hamadovee20-21"},
@@ -89,7 +91,7 @@ const list = document.getElementById("list");
 ITEMS.forEach(p => {
   const li = document.createElement("li");
   li.className = "card";
-  li.innerHTML = '<img alt=""><div class="body"><h2></h2><p></p><div class="price"></div><a class="btn" target="_blank" rel="sponsored nofollow noopener">اشتر من أمازون السعودية</a></div>';
+  li.innerHTML = '<img alt=""><div class="body"><h2></h2><p></p><div class="price"></div><a class="btn" target="_blank" rel="sponsored nofollow noopener">شوفه في أمازون</a></div>';
   li.querySelector("img").src = p.img;
   li.querySelector("img").alt = p.name;
   li.querySelector("h2").textContent = p.name;

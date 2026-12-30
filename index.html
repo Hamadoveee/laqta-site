@@ -86,6 +86,7 @@ html[lang=en] .tabs::after{background:linear-gradient(to right, var(--surface), 
 .hero h1{font-family:var(--font-display);font-size:clamp(30px,4.6vw,48px);line-height:1.15;margin:0 0 10px;color:var(--brand-dark);text-wrap:balance;font-weight:800}
 .hero h1 em{font-style:normal;color:var(--ink);background:linear-gradient(transparent 60%,var(--gold) 60%)}
 .hero p{margin:0;color:var(--muted);max-width:54ch;font-size:16px}
+.intro-short{display:none}
 .hero .how{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
 .step{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13.5px}
 .step b{width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:var(--font-display);font-size:14px}
@@ -138,10 +139,10 @@ html[lang=en] .tabs::after{background:linear-gradient(to right, var(--surface), 
 .desc{margin:0;font-size:13.5px;color:var(--muted);flex:1}
 .stars{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
 .stars b{color:#E59B00;letter-spacing:1px;font-size:13px}
-.pricerow{display:flex;align-items:baseline;gap:8px;margin-top:4px}
-.price{font-family:var(--font-display);font-size:23px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
+.pricerow{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:4px}
+.price{font-family:var(--font-display);font-size:23px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap}
 .price small{font-size:12px;font-family:var(--font-body);color:var(--muted);margin-inline-end:4px}
-.ship{font-size:12px;color:var(--brand-dark);font-weight:500}
+.ship{display:block;font-size:12px;color:var(--brand-dark);font-weight:500;line-height:1.35}
 .btns{display:grid;gap:6px;margin-top:8px}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:11px;padding:11px 12px;font-weight:600;font-size:14px;background:var(--brand);color:#fff}
 .btn:hover{background:var(--brand-dark)}
@@ -174,7 +175,7 @@ html[lang=en] .tabs::after{background:linear-gradient(to right, var(--surface), 
 .site a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;text-decoration:none}
 .site.store a{min-height:38px;font-size:13px;border-radius:10px}
 .site .thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--brand-soft)}
-.site .tile{width:52px;height:52px;border-radius:12px;object-fit:cover;background:var(--bg);border:1px solid var(--line);flex:none}
+.site .tile{display:block;width:100%;height:44px;border-radius:10px;object-fit:cover;background:var(--bg);border:1px solid var(--line)}
 .site a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .trust{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .trust .inner{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding-block:24px}
@@ -187,22 +188,29 @@ footer .brandline{display:flex;align-items:center;gap:8px;color:var(--ink);font-
 footer .links{display:flex;flex-wrap:wrap;gap:8px}
 footer .links a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--surface);color:var(--ink)}
 
+@media (min-width:721px){
+  .rail{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .intro-short{display:none}
+}
 @media (max-width:720px){
-  .topbar .inner{padding-block:6px;gap:8px;flex-wrap:nowrap}
+  .topbar .inner{padding-block:6px;gap:8px;flex-wrap:wrap}
+  .logo{order:1}
+  .langbtn{order:2;margin-inline-start:auto;padding:7px 10px;min-height:36px;font-size:13px}
+  .searchbox{order:3;flex:1 1 100%;padding:2px 4px 2px 10px}
   .logo .mark{width:34px;height:34px;font-size:20px;border-radius:10px}
   .logo .ar{font-size:20px}
   .logo .en{display:none}
-  .searchbox{padding:2px 4px 2px 10px}
   .searchbox input{padding:6px 2px;font-size:14px}
   .searchbox button{padding:6px 12px}
-  .langbtn{padding:7px 10px;min-height:36px;font-size:13px}
   .secbar .inner{grid-template-columns:repeat(4,1fr);gap:6px;padding-block:6px}
   .secbar a{min-height:34px;padding:4px 3px;font-size:11.5px;border-radius:10px}
   .tabs .inner{padding-block:6px 8px}
   .tab{padding:5px 11px;font-size:13px}
   .hero .inner{grid-template-columns:1fr;padding-block:8px 6px;gap:8px}
-  .hero p{font-size:13.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero .intro-full,.hero .intl{display:none}
+  .hero .intro-short{display:block;font-size:14px;line-height:1.45;color:var(--muted)}
   .hero .how{display:none}
+  .flag{top:auto;bottom:8px;max-width:calc(100% - 16px);font-size:10.5px;padding:3px 8px}
   .hero-stats{margin-top:6px;gap:6px}
   .stat{padding:6px 4px;border-radius:10px}
   .stat .n{font-size:18px}
@@ -251,7 +259,7 @@ html[lang=en] .code-hint{direction:ltr}
       <span class="name"><span class="ar">لقطة</span><span class="en">laqtaodd.com</span></span>
     </a>
     <form class="searchbox" role="search" onsubmit="return false">
-      <input id="q" type="search" data-ph="search" placeholder="ابحث باسم المنتج أو رقمه اللي شفته في الفيديو" autocomplete="off" aria-label="بحث">
+      <input id="q" type="search" data-ph="search" placeholder="ابحث عن منتج" autocomplete="off" aria-label="بحث">
       <button type="button" id="qbtn" data-t="searchBtn">بحث</button>
     </form>
     <nav class="socials" aria-label="حساباتنا">
@@ -278,7 +286,8 @@ html[lang=en] .code-hint{direction:ltr}
     <div>
       <div class="kicker"><i>★</i> <span data-t="kicker">منتجات غريبة ومفيدة نلقطها لك</span></div>
       <h1 data-h="h1">أغرب المنتجات <em>وأنفعها</em> في مكان واحد</h1>
-      <p data-t="intro">نلقط لك الأشياء اللي تشوفها في الفيديوهات وتقول وين ألقاها. كل منتج مع سعره ورابط الشراء من المتجر نفسه، ونكتب تقييم المتجر إذا كان متوفر.</p>
+      <p class="intro-full" data-t="intro">نلقط لك الأشياء اللي تشوفها في الفيديوهات وتقول وين ألقاها. كل منتج مع سعره ورابط الشراء من المتجر نفسه، ونكتب تقييم المتجر إذا كان متوفر.</p>
+      <p class="intro-short" data-t="introShort">نلقط لك المنتجات الغريبة والمفيدة ونوصلك للمتجر.</p>
       <p class="intl" data-h="intl"></p>
       <div class="how">
         <span class="step"><b>1</b> <span data-t="s1">شفت الفيديو؟</span></span>
@@ -398,9 +407,9 @@ const PRODUCTS = [
   {n:79, ar:"مدفع الهواء ايرزوكا", en:"Airzooka Air Cannon", cat:"ترفيه وهوايات", store:"getDigital", d:"مدفع هواء تضغط عليه وتطلق لكمة هواء تصل ست امتار، تطفي فيها شمعة وتحرك شعر اللي قدامك من بعيد وهو ما يدري من وين جاته.", de:"A handheld air cannon that fires an invisible blast of air up to 6 metres, enough to blow out a candle or ruffle someone's hair from across the room.", price:145, img:"img/laqta-79.jpg", gd:gd("airzooka"), added:"2026-12-20"},
   {n:80, ar:"بروجكتر المجرة بسماعة بلوتوث", en:"Galaxy Star Projector with Bluetooth Speaker", cat:"ديكور وإضاءة", store:"أمازون السعودية", d:"يحول سقف غرفتك لسما مليانة نجوم خضر وسحب ملونة تتحرك، فيه سماعة بلوتوث والأضواء ترقص مع الصوت، مع ريموت ومؤقت يطفيه لحاله.", de:"Turns your ceiling into a moving galaxy of green stars and colored nebula clouds. Built in Bluetooth speaker, lights react to music, remote and auto off timer included.", price:47, rating:4.2, ratingCount:3142, img:"img/laqta-80.jpg", amazon:az("B0B93LDSM1"), added:"2026-12-28"},
 
-  {n:85, ar:"منفاخ هواء WOLFBOX MF50 اللاسلكي", en:"WOLFBOX MF50 Cordless Electric Air Duster", cat:"عدة وأدوات", store:"أمازون السعودية", d:"منفاخ لاسلكي ينظف الكيبورد والكمبيوتر والسيارة بدل علب الهوا المضغوط. ثلاث سرعات ويشحن بسرعة.", de:"A cordless blower that cleans a keyboard, PC or car instead of canned air. Three speeds and fast charging.", price:109.98, rating:4.2, ratingCount:544, img:"https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg", amazon:az("B0FGPSQBQ4"), added:"2026-12-30"},
-  {n:89, ar:"مروحة PANTASY الريترو من مكعبات التركيب", en:"PANTASY Retro Table Fan Building Set", cat:"ترفيه وهوايات", store:"أمازون السعودية", d:"تركب المروحة بنفسك من مكعبات، وبعدين تشغلها وتلف على المكتب. شكل ريترو ولعبة تركيب في قطعة وحدة.", de:"Build the fan yourself from clamping blocks, then switch it on and let it spin on your desk. Retro looks and a building kit in one.", price:310.04, rating:4.4, ratingCount:51, img:"https://m.media-amazon.com/images/I/71z9RGNJmCL._AC_SL1500_.jpg", amazon:az("B0GH7TRR2R"), added:"2026-12-30"},
-  {n:90, ar:"قفازات بكشاف LED", en:"LED Flashlight Gloves", cat:"عدة وأدوات", store:"أمازون السعودية", d:"قفازات في اطراف اصابعها كشاف، تشوف وانت تصلح او تخيم ويديك الاثنتين فاضية للشغل.", de:"Gloves with lights on the fingertips so you can see while you repair or camp, with both hands free to work.", price:29.60, rating:4.5, ratingCount:10376, img:"https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg", amazon:az("B08ZJQCZJ4"), added:"2026-12-30"},
+  {n:85, ar:"منفاخ هواء WOLFBOX MF50 اللاسلكي", en:"WOLFBOX MF50 Cordless Electric Air Duster", cat:"عدة وأدوات", store:"أمازون السعودية", d:"منفاخ لاسلكي ينظف الكيبورد والكمبيوتر والسيارة بدل علب الهوا المضغوط. ثلاث سرعات ويشحن بسرعة.", de:"A cordless blower that cleans a keyboard, PC or car instead of canned air. Three speeds and fast charging.", price:110, rating:4.2, ratingCount:544, img:"https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg", amazon:az("B0FGPSQBQ4"), added:"2026-12-30"},
+  {n:89, ar:"مروحة PANTASY الريترو من مكعبات التركيب", en:"PANTASY Retro Table Fan Building Set", cat:"ترفيه وهوايات", store:"أمازون السعودية", d:"تركب المروحة بنفسك من مكعبات، وبعدين تشغلها وتلف على المكتب. شكل ريترو ولعبة تركيب في قطعة وحدة.", de:"Build the fan yourself from clamping blocks, then switch it on and let it spin on your desk. Retro looks and a building kit in one.", price:310, rating:4.4, ratingCount:51, img:"https://m.media-amazon.com/images/I/71z9RGNJmCL._AC_SL1500_.jpg", amazon:az("B0GH7TRR2R"), added:"2026-12-30"},
+  {n:90, ar:"قفازات بكشاف LED", en:"LED Flashlight Gloves", cat:"عدة وأدوات", store:"أمازون السعودية", d:"قفازات في اطراف اصابعها كشاف، تشوف وانت تصلح او تخيم ويديك الاثنتين فاضية للشغل.", de:"Gloves with lights on the fingertips so you can see while you repair or camp, with both hands free to work.", price:30, rating:4.5, ratingCount:10376, img:"https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg", amazon:az("B08ZJQCZJ4"), added:"2026-12-30"},
   {n:96, ar:"ميدالية ناقل الحركة اليدوي بست سرعات", en:"Six-Speed Manual Shift Keychain", cat:"ميداليات وتتبع", store:"MaviGadget", d:"ميدالية معدن على شكل عصا القير اليدوي بست سرعات، هدية حلوة لعشاق السيارات.", de:"A metal keychain shaped like a six speed manual gear stick. A nice gift for car fans.", price:53, img:"img/laqta-96.jpg", link:"https://mavigadget.com/ar-sa/products/six-speed-manual-shift-keychain?ref=HAMADALJEB7565", added:"2026-12-30"},
   {n:98, ar:"مصيدة الذباب الكهربائية الأوتوماتيكية", en:"Automatic Rechargeable Insect Flycatcher", cat:"البيت والمطبخ", store:"MaviGadget", d:"مصيدة ذباب كهربائية تنشحن، تحط فيها طعم وتدور بهدوء وتجمع الذباب في علبة مقفلة بدون بخاخ.", de:"A rechargeable electric fly trap. Add bait and it quietly rotates flies into a sealed box, with no spray.", price:152, img:"img/laqta-98.jpg", link:"https://mavigadget.com/ar-sa/products/automatic-electric-insect-flycatcher?ref=HAMADALJEB7565", added:"2026-12-30"},
   {n:99, ar:"ساعة اليد الثنائية LED", en:"Binary Wristwatch", cat:"إكسسوارات", store:"getDigital", d:"ساعة يد بدون ارقام، تضغط الزر وتقرا الوقت من لمبات LED بنظام ثنائي. قطعة غريبة لعشاق التقنية.", de:"A wristwatch with no numbers. Press a button and read the time from binary LEDs. A quirky piece for tech fans.", price:115, img:"https://www.getdigital.de/cdn/shop/files/productImage-7483-binaere-armbanduhr_1200x1106.jpg?v=1720635540", gd:gd("binaere-armbanduhr"), added:"2026-12-30"},
@@ -420,11 +429,12 @@ PRODUCTS.forEach(p => { if (p.n === 31 && !p.img) p.img = "https://cdn.shopify.c
 /* ============================================================ */
 
 const T = {
-  search:{ar:"ابحث باسم المنتج أو رقمه اللي شفته في الفيديو", en:"Search by product name or the number you saw in the video"},
+  search:{ar:"ابحث عن منتج", en:"Search for a product"},
   searchBtn:{ar:"بحث", en:"Search"},
   kicker:{ar:"منتجات غريبة ومفيدة نلقطها لك", en:"Odd and useful products, picked for you"},
   h1:{ar:"أغرب المنتجات <em>وأنفعها</em> في مكان واحد", en:"The weirdest and <em>most useful</em> products in one place"},
   intro:{ar:"نلقط لك الأشياء اللي تشوفها في الفيديوهات وتقول وين ألقاها. كل منتج مع سعره ورابط الشراء من المتجر نفسه، ونكتب تقييم المتجر إذا كان متوفر.", en:"We hunt down the strange gadgets you see in videos and wonder where to buy. Every product comes with its price and a link to buy it from the store itself. We show the store rating when there is one."},
+  introShort:{ar:"نلقط لك المنتجات الغريبة والمفيدة ونوصلك للمتجر.", en:"We pick odd and useful products and take you to the store."},
   intl:{ar:"", en:"Outside Saudi Arabia? Amazon Saudi ships inside Saudi Arabia and the Gulf. Tap <a href='#' id='wwlink'>Ships worldwide</a> to see the products you can order from anywhere."},
   s1:{ar:"شفت الفيديو؟", en:"Saw the video?"},
   s2:{ar:"ابحث برقم المنتج أو تصفح الأقسام", en:"Search the product number or browse"},
@@ -453,15 +463,12 @@ f3:{ar:"لقطة Laqta، متجر عمولة سعودي، صاحبه حمد ال
   top:{ar:"من الأكثر مشاهدة", en:"Most viewed"},
   rateOf:{ar:" من 5 على أمازون", en:" out of 5 on Amazon"},
   approx:{ar:"تقريبا", en:"about"}, sar:{ar:" ر.س", en:" SAR"},
-  shipRh:{ar:"الشحن والتوصيل يحددها Rhinokey عند الطلب", en:"Shipping is set by Rhinokey at checkout"},
-  shipGd:{ar:"الشحن يحسبه getDigital في السلة", en:"Shipping is calculated by getDigital at checkout"},
+  shipNote:{ar:"الشحن يحسبه المتجر", en:"The store calculates shipping"},
   shipAz:{ar:"توصيل داخل السعودية", en:"Ships within Saudi Arabia"},
-  shipMavi:{ar:"الشحن والتوفر يحددها MaviGadget عند الطلب", en:"Shipping and availability are set by MaviGadget at checkout"},
   buyAz:{ar:"اشتر من أمازون السعودية", en:"Buy on Amazon Saudi Arabia"},
   buyGd:{ar:"اشتر من getDigital", en:"Buy on getDigital"},
-  gdHint:{ar:"السعر بالريال تقريبي من اليورو، والشحن يحسبه getDigital في السلة", en:"Price converted from euros. Shipping is calculated by getDigital at checkout."},
   buyRh:{ar:"اشتر من Rhinokey", en:"Buy on Rhinokey"},
-  rhHint:{ar:"الشحن والتوصيل يحددها Rhinokey عند الطلب", en:"Shipping is set by Rhinokey at checkout"},
+  storeBtn:{ar:"زر المتجر", en:"Store button"},
   buyFrom:{ar:"اشتر من ", en:"Buy on "},
   langBtn:{ar:"English", en:"عربي"},
   navP:{ar:"المنتجات", en:"Products"},
@@ -486,11 +493,11 @@ const SITES = [
   {name:"Gamma", yt:"O0xEo-dS9RM", url:"https://try.gamma.app/2qdidbcn9mal", tag:{ar:"عروض", en:"Slides"}, ar:"تكتب الموضوع بسطر واحد، ويسوي لك عرض تقديمي كامل مصمم أو صفحة موقع بدقيقة.", en:"Write your topic in one line and it builds a full designed presentation or web page in a minute."},
   {name:"systeme.io", yt:"H3njgozoJSs", url:"https://systeme.io/?sa=sa02893326707cb1d8dd72a183c6277cfa38f2ccc1", tag:{ar:"تسويق", en:"Marketing"}, ar:"عندك شي تبي تبيعه وما عندك موقع؟ تسوي صفحة البيع وترسل ايميلات لعملاك من نفس المكان، وتبدا بالخطة المجانية.", en:"Build your sales page and email your customers from one place. You can start on the free plan."},
   {name:"CustomGPT", yt:"L7D8xghLuSA", url:"https://customgpt.ai/?fpr=hamad-bea5ec", tag:{ar:"مساعد ذكي", en:"Chatbot"}, ar:"تعطيه ملفاتك ورابط موقعك، ويطلع لك مساعد يرد على أسئلة عملاك من معلوماتك أنت.", en:"Give it your files and website link and you get a chatbot that answers customers from your own content."},
-  {name:"MaviGadget", yt:"UoGn6pK66sI", url:"https://mavigadget.com/?ref=HAMADALJEB7565", img:"img/store-mavigadget.svg", tag:{ar:"متجر", en:"Store"}, ar:"متجر أدوات غريبة وذكية يعرض الأسعار بالريال. الشحن والتوفر يحددها المتجر عند الطلب.", en:"A store of odd and smart gadgets with prices in riyals. Shipping and availability are set by the store at checkout."},
-  {name:"Ulanzi", url:"https://www.ulanzi.com?aff=4204", img:"img/store-ulanzi.svg", tag:{ar:"متجر", en:"Store"}, ar:"عدة التصوير بالجوال: حوامل وإضاءات ومايكات وقطع تركيب. الشحن والتوفر يحددها Ulanzi عند الطلب.", en:"Phone filming gear: mounts, lights, microphones and mounting parts. Shipping and availability are set by Ulanzi at checkout."},
-  {name:"AliExpress", url:"https://s.click.aliexpress.com/e/_c4bE6dhO", img:"img/store-aliexpress.svg", tag:{ar:"متجر", en:"Store"}, ar:"متجر عالمي فيه قطع وأدوات غريبة بأسعار رخيصة، وشوف مدة الشحن لكل منتج قبل تطلب.", en:"A global marketplace full of odd, low priced gadgets. Check the delivery time on each item before ordering."},
-  {name:"noon", url:"https://s.noon.com/VnuEvspD0TQ", img:"img/store-noon.svg", tag:{ar:"متجر", en:"Store"}, ar:"متجر نون السعودي للإلكترونيات وأغراض البيت والعناية، وتوصيله داخل المملكة.", en:"The Saudi noon store for electronics, home and personal care, delivering inside the Kingdom."},
-  {name:"DHgate", url:"https://sale.dhgate.com/3xaz0H20", img:"img/store-dhgate.svg", tag:{ar:"متجر", en:"Store"}, ar:"سوق عالمي من موردين في الصين، فيه أدوات وقطع وإكسسوارات بأسعار الجملة. راجع تقييم البائع ومدة الشحن قبل تطلب.", en:"A global marketplace of suppliers in China with gadgets, parts and accessories at wholesale prices. Check the seller rating and delivery time before ordering."},
+  {name:"MaviGadget", yt:"UoGn6pK66sI", url:"https://mavigadget.com/?ref=HAMADALJEB7565", img:"img/store-mavigadget.svg", tag:{ar:"متجر", en:"Store"}, ar:"أدوات غريبة وذكية بأسعار بالريال.", en:"Odd and smart gadgets with prices in riyals."},
+  {name:"Ulanzi", url:"https://www.ulanzi.com?aff=4204", img:"img/store-ulanzi.svg", tag:{ar:"متجر", en:"Store"}, ar:"حوامل وإضاءات ومايكات للتصوير بالجوال.", en:"Mounts, lights, and microphones for phone filming."},
+  {name:"AliExpress", url:"https://s.click.aliexpress.com/e/_c4bE6dhO", img:"img/store-aliexpress.svg", tag:{ar:"متجر", en:"Store"}, ar:"قطع وأدوات غريبة بأسعار رخيصة.", en:"Odd, low priced gadgets and parts."},
+  {name:"noon", url:"https://s.noon.com/VnuEvspD0TQ", img:"img/store-noon.svg", tag:{ar:"متجر", en:"Store"}, ar:"إلكترونيات وأغراض البيت والعناية.", en:"Electronics, home, and personal care."},
+  {name:"DHgate", url:"https://sale.dhgate.com/3xaz0H20", img:"img/store-dhgate.svg", tag:{ar:"متجر", en:"Store"}, ar:"أدوات وقطع وإكسسوارات بأسعار الجملة.", en:"Gadgets, parts, and accessories at wholesale prices."},
 ];
 const CAT_EN = {"البيت والمطبخ":"Home and kitchen","تقنية وذكية":"Smart tech","ديكور وإضاءة":"Decor and lighting","ميداليات وتتبع":"Keychains and trackers","صحة وعناية":"Health and care","عدة وأدوات":"Tools","السيارة والمكتب":"Car and desk","إكسسوارات":"Accessories","ترفيه وهوايات":"Fun and hobbies"};
 const STORE_EN = {"أمازون السعودية":"Amazon Saudi Arabia","MaviGadget":"MaviGadget","getDigital":"getDigital","Rhinokey":"Rhinokey"};
@@ -597,13 +604,13 @@ function render(){
     body.appendChild(el("p", "desc", LANG === "en" ? (p.de || p.d) : p.d));
     if (showRating(p)) { const s = el("div", "stars"); s.appendChild(el("b", "", stars(p.rating))); s.appendChild(el("span", "", p.rating.toFixed(1) + t("rateOf"))); body.appendChild(s); }
     const pr = el("div", "pricerow");
-    if (p.price) { const pe = el("span", "price"); pe.innerHTML = "<small>" + t("approx") + "</small>" + (LANG === "en" ? "$" + usd(p.price) : p.price + t("sar")); pr.appendChild(pe); pr.appendChild(el("span", "ship", p.rhino ? t("shipRh") : p.gd ? t("shipGd") : p.link ? t("shipMavi") : (LANG === "en" ? t("shipAz") : "توصيل أمازون"))); }
-    body.appendChild(pr);
+    if (p.price) { const pe = el("span", "price"); pe.innerHTML = "<small>" + t("approx") + "</small>" + (LANG === "en" ? "$" + usd(p.price) : p.price + t("sar")); pr.appendChild(pe); body.appendChild(pr); body.appendChild(el("span", "ship", t("shipNote"))); }
+    else body.appendChild(pr);
     const btns = el("div", "btns");
     const mk = (href, cls, label) => { const a = el("a", "btn " + cls, label); a.href = href; a.target = "_blank"; a.rel = "noopener sponsored"; a.dataset.storeClick = "1"; a.dataset.itemId = String(p.n); a.dataset.itemName = p.en || p.ar; a.dataset.store = p.store || ""; a.dataset.linkUrl = href; return a; };
     if (p.amazon) btns.appendChild(mk(p.amazon, "", t("buyAz")));
-    if (p.gd) { btns.appendChild(mk(p.gd, "gd", t("buyGd"))); btns.appendChild(el("div", "code-hint", t("gdHint"))); }
-    if (p.rhino) { btns.appendChild(mk(p.rhino, "rhino", t("buyRh"))); btns.appendChild(el("div", "code-hint", t("rhHint"))); }
+    if (p.gd) btns.appendChild(mk(p.gd, "gd", t("buyGd")));
+    if (p.rhino) btns.appendChild(mk(p.rhino, "rhino", t("buyRh")));
     if (p.link) btns.appendChild(mk(p.link, "", t("buyFrom") + storeLabel(p.store)));
     if (p.yt || p.mp4) { const va = el("a", "btn alt", t("watchVid")); va.href = "/p/" + p.n + "/#video"; btns.appendChild(va); }
     body.appendChild(btns);
@@ -644,10 +651,10 @@ function buildSites(){
       }, {once:true});
       li.appendChild(vb);
     }
-    li.appendChild(el("span", "tag", x.tag[LANG]));
+    if (!isStore) li.appendChild(el("span", "tag", x.tag[LANG]));
     li.appendChild(el("h3", "", x.name));
     li.appendChild(el("p", "", x[LANG]));
-    const a = el("a", "", isStore ? (t("buyFrom") + x.name) : t("tryIt")); a.href = x.url; a.target = "_blank"; a.rel = "noopener sponsored"; a.dataset.storeClick = "1"; a.dataset.itemId = x.name; a.dataset.itemName = x.name; a.dataset.store = x.name; a.dataset.linkUrl = x.url;
+    const a = el("a", "", isStore ? t("storeBtn") : t("tryIt")); a.href = x.url; a.target = "_blank"; a.rel = "noopener sponsored"; a.dataset.storeClick = "1"; a.dataset.itemId = x.name; a.dataset.itemName = x.name; a.dataset.store = x.name; a.dataset.linkUrl = x.url;
     li.appendChild(a); (isStore ? stores : ai).appendChild(li);
   });
 }
