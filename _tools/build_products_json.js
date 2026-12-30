@@ -20,7 +20,7 @@ const isNew = p => {
   if (!p.added) return false;
   const added = new Date(p.added + 'T00:00:00');
   const age = (today - added) / 86400000;
-  return age >= 0 && age < 7;
+  return age >= 0 && age < 14;
 };
 
 const items = PRODUCTS.filter(live).map(p => {
@@ -41,7 +41,7 @@ const items = PRODUCTS.filter(live).map(p => {
     store: p.store || null,
     category: p.cat || null,
   };
-  if (p.rating) o.rating = p.rating;
+  if (p.rating && p.ratingCount >= 10) o.rating = p.rating;
   if (p.ends) o.offer_ends = p.ends;
   if (isNew(p)) o.is_new = true;
   return o;

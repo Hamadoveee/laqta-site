@@ -16,11 +16,24 @@ SOCIAL = [
     ("فيسبوك", "https://www.facebook.com/profile.php?id=61597214606297"),
     ("ميديم", "https://medium.com/@laqta.odd"),
 ]
-STORE_BTN = {"amazon": "اشتر من أمازون السعودية", "kick": "احجز المنتج بسعر مبكر",
+STORE_BTN = {"amazon": "اشتر من أمازون السعودية",
              "gd": "اشتر من getDigital", "rhino": "اشتر من Rhinokey"}
-SHIP = {"amazon": "توصيل داخل السعودية", "kick": "حجز مسبق، يوصلك بعد انتهاء الحملة",
-        "gd": "يشحن من ألمانيا للسعودية، والسعر بالريال تقريبي من اليورو",
-        "rhino": "شحن مجاني للسعودية، من 4 إلى 8 أيام"}
+SHIP = {"amazon": "توصيل داخل السعودية",
+        "gd": "الشحن يحسبه getDigital في السلة",
+        "rhino": "الشحن والتوصيل يحددها Rhinokey عند الطلب",
+        "MaviGadget": "الشحن والتوفر يحددها MaviGadget عند الطلب"}
+DEAD = [
+    {"n": 1, "ar": "مسدس الخياطة السريع", "en": "Stitch Gun", "cat": "البيت والمطبخ", "img": "img/laqta-1.jpg", "yt": "P02FXF6cJg4"},
+    {"n": 8, "ar": "الوسادة الهوائية للأبواب", "en": "Air Wedge", "cat": "عدة وأدوات", "img": "img/laqta-8.jpg", "yt": "1baWEOC7QZc"},
+    {"n": 15, "ar": "بيانو PLIAVO القابل للطي", "en": "PLIAVO Folding Piano", "cat": "ترفيه وهوايات", "img": "img/laqta-15.jpg", "yt": "OtUwXpxDM7Y"},
+    {"n": 33, "ar": "شاشات TobenONE الثلاث اللاسلكية", "en": "TobenONE Triple-Screen Display", "cat": "تقنية وذكية", "img": "img/laqta-33.jpg"},
+    {"n": 39, "ar": "الولاعة الكهربائية بدون لهب", "en": "Arc Lighter", "cat": "عدة وأدوات", "img": "img/laqta-39.jpg", "yt": "bjP2dYBPfZA"},
+    {"n": 52, "ar": "لمبة الإعصار", "en": "Tornado Lamp", "cat": "ديكور وإضاءة", "img": "img/laqta-52.jpg", "yt": "jFBO1zahEM8"},
+    {"n": 53, "ar": "كرة البلازما", "en": "Plasma Ball Lamp", "cat": "ديكور وإضاءة", "img": "img/laqta-53.jpg", "yt": "jgAGfrR1Hrc"},
+    {"n": 64, "ar": "مكعب الثلج اللي ينعصر", "en": "NeeDoh Nice Cube", "cat": "ترفيه وهوايات", "img": "https://m.media-amazon.com/images/I/51xTKz9g3+L._AC_SL400_.jpg", "yt": "8LUEBVvjLfg"},
+    {"n": 74, "ar": "زر بلا بلا", "en": "Blah Blah! Button", "cat": "ترفيه وهوايات", "img": "img/laqta-74.jpg", "yt": "ZjPDUMCKW2E"},
+    {"n": 78, "ar": "مبخرة الجيب", "en": "Green Lion Pocket Bakhour Burner", "cat": "البيت والمطبخ", "img": "https://m.media-amazon.com/images/I/71Vkg4TShIL._AC_SL400_.jpg", "yt": "MB-vx46Z0Bs"},
+]
 E = html.escape
 
 idx_path = os.path.join(SITE, "index.html")
@@ -31,8 +44,8 @@ pj = os.path.join(TOOLS, "products.json")
 subprocess.run(["node", os.path.join(TOOLS, "dump.js"), idx_path, pj], check=True, capture_output=True)
 PRODUCTS = json.load(open(pj, encoding="utf8"))
 today = datetime.date.today()
-PAGES = [p for p in PRODUCTS if not p.get("ends") or datetime.date.fromisoformat(p["ends"]) >= today]
-LIVE = [p for p in PAGES if not p.get("hidden")]
+LIVE = [p for p in PRODUCTS if not p.get("hidden")]
+PAGES = LIVE
 
 # 2. الميتا تنتقل من body إلى head
 if "<!--seo-head-->" not in src:
@@ -98,10 +111,23 @@ h1{font-family:var(--font-display);font-size:30px;line-height:1.35;margin:0}.en{
 footer{margin-top:36px;padding:22px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}footer .s{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}"""
 
 def store_key(p):
-    for k in ("amazon", "kick", "gd", "rhino"):
+    for k in ("amazon", "gd", "rhino", "link"):
         if p.get(k):
             return k
     return None
+
+def store_btn(p, k):
+    if k == "link":
+        return "اشتر من " + (p.get("store") or "")
+    return STORE_BTN[k]
+
+def ship_note(p, k):
+    if k == "link":
+        return SHIP.get(p.get("store"), "")
+    return SHIP.get(k, "")
+
+def show_rating(p):
+    return p.get("rating") and (p.get("ratingCount") or 0) >= 10
 
 def trim(s, n):
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0]
@@ -113,14 +139,14 @@ for p in PAGES:
     n, ar = p["n"], p["ar"]
     k = store_key(p)
     url = f"{BASE}/p/{n}/"
-    hidden = bool(p.get("hidden"))
+    hidden = False
     title = trim(f"{ar}، منتج رقم {n} في لقطة", 60)
-    desc = trim(("غير متوفر حاليا. " if hidden else "") + p["d"] + ("" if hidden else f" السعر وطريقة الطلب من {p['store']}."), 155)
+    desc = trim(p["d"] + f" السعر وطريقة الطلب من {p['store']}.", 155)
     src_of = lambda q: q["img"] if q["img"].startswith("http") else "/" + q["img"]
     img = (p["img"] if p["img"].startswith("http") else BASE + "/" + p["img"]) if p.get("img") else BASE + "/img/laqta-28.jpg"
     price = f'<div class="price"><small>تقريبا</small>{p["price"]} ر.س</div>' if p.get("price") and not hidden else ""
-    rating = f'<span>تقييمه {p["rating"]:.1f} من 5 على أمازون</span>' if p.get("rating") else ""
-    btn = "" if hidden or not k else f'<a class="btn" data-store-click="1" data-item-id="{n}" data-item-name="{E(p.get("en") or ar)}" data-store="{E(p["store"])}" data-link-url="{E(p[k])}" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{STORE_BTN[k]}</a>'
+    rating = f'<span>تقييم المتجر {p["rating"]:.1f} من 5</span>' if show_rating(p) else ""
+    btn = "" if hidden or not k else f'<a class="btn" data-store-click="1" data-item-id="{n}" data-item-name="{E(p.get("en") or ar)}" data-store="{E(p["store"])}" data-link-url="{E(p[k])}" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{store_btn(p, k)}</a>'
     unavailable = '<p class="note"><b>غير متوفر حاليا</b>. شوف منتجات ثانية قريبة منه تحت.</p>' if hidden else ""
     rel = [q for q in LIVE if q["cat"] == p["cat"] and q["n"] != n][:6]
     if len(rel) < 4:
@@ -131,7 +157,7 @@ for p in PAGES:
     if p.get("yt"):
         video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/{p["yt"]}" title="فيديو {E(ar)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">فيديو من يوتيوب يعرض المنتج، والقناة اللي نشرته مو تابعة للقطة.</p></section>'
     elif p.get("mp4"):
-        video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><video src="{E(p["mp4"])}" controls playsinline preload="metadata"></video></div><p class="note">الفيديو من موقع {E(p["store"])} الرسمي.</p></section>'
+        video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><video src="{E(p["mp4"])}" controls playsinline preload="metadata"></video></div><p class="note">الفيديو من موقع {E(p["store"])}.</p></section>'
     else:
         video = ""
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -175,7 +201,7 @@ for p in PAGES:
 {unavailable}
 {btn}
 {video}
-<div class="note">{"" if hidden else SHIP.get(k, "")}</div>
+<div class="note">{"" if hidden else ship_note(p, k)}</div>
 <p class="note">شفت هالمنتج في فيديو لقطة؟ رقمه {n}. {"هذا المنتج غير متوفر حاليا." if hidden else "الرابط رابط عمولة، نكسب نسبة بسيطة من المتجر لو اشتريت وأنت تدفع نفس السعر. السعر والتوفر يحددها المتجر وتتغير بدون إشعار."}</p>
 <h2>منتجات قريبة منه</h2>
 <ul class="rel">{rel_html}</ul>
@@ -195,6 +221,54 @@ document.addEventListener("click", function (e) {{
   if (GOOGLE_ADS_STORE_SEND_TO) gtag("event", "conversion", {{ send_to: GOOGLE_ADS_STORE_SEND_TO }});
 }});
 </script>
+</body></html>
+"""
+    os.makedirs(os.path.join(pdir, str(n)), exist_ok=True)
+    open(os.path.join(pdir, str(n), "index.html"), "w", encoding="utf8").write(page)
+
+for p in DEAD:
+    n, ar = p["n"], p["ar"]
+    url = f"{BASE}/p/{n}/"
+    src_of = lambda q: q["img"] if str(q.get("img", "")).startswith("http") else "/" + q["img"]
+    img = (p["img"] if str(p.get("img", "")).startswith("http") else BASE + "/" + p["img"]) if p.get("img") else BASE + "/img/laqta-28.jpg"
+    rel = [q for q in LIVE if q["cat"] == p["cat"]][:6]
+    if len(rel) < 4:
+        rel += [q for q in LIVE if q not in rel][: 6 - len(rel)]
+    rel_html = "".join(
+        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="{src_of(q)}" alt="{E(q["ar"])}" loading="lazy">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
+        for q in rel)
+    if p.get("yt"):
+        video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/{p["yt"]}" title="فيديو {E(ar)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">فيديو من يوتيوب يعرض المنتج، والقناة اللي نشرته مو تابعة للقطة.</p></section>'
+    else:
+        video = ""
+    imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400">' if p.get("img") else ""
+    social = "".join(f'<a href="{u}" target="_blank" rel="noopener">{nm}</a>' for nm, u in SOCIAL)
+    page = f"""<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-07QQJRYYED"></script><script id="ga">window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-07QQJRYYED");gtag("config","AW-16665474286");</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
+<title>{E(ar)}، هذا المنتج ما عاد متوفر</title>
+<meta name="description" content="هذا المنتج ما عاد متوفر. شوف منتجات ثانية في لقطة.">
+<link rel="canonical" href="{url}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Changa:wght@700;800&display=swap">
+<style>{CSS}</style>
+</head><body>
+<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><a class="home" href="/">كل المنتجات</a></div></header>
+<main class="wrap">
+<nav class="crumbs"><a href="/">لقطة</a> · رقم {n}</nav>
+<h1>{E(ar)}</h1>
+<div class="en">{E(p.get("en", ""))}</div>
+<div class="media">{imgtag}<span class="code">رقم {n}</span></div>
+<p class="note"><b>هذا المنتج ما عاد متوفر</b>. شوف منتجات ثانية تحت، أو ارجع للصفحة الرئيسية.</p>
+<p><a class="btn" href="/">ارجع للصفحة الرئيسية</a></p>
+{video}
+<h2>منتجات ثانية</h2>
+<ul class="rel">{rel_html}</ul>
+</main>
+<footer><div class="wrap"><div class="s">{social}</div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/privacy/">الخصوصية</a> · <a href="/">لقطة laqtaodd.com</a></div></footer>
 </body></html>
 """
     os.makedirs(os.path.join(pdir, str(n)), exist_ok=True)

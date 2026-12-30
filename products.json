@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-30T17:26:59.151Z",
-  "count": 30,
+  "updated_at": "2026-12-30T17:44:47.373Z",
+  "count": 40,
   "products": [
     {
       "id": 5,
@@ -147,8 +147,7 @@
       "affiliate_url": "https://www.amazon.sa/dp/B0DKSSWVPT?tag=hamadovee20-21",
       "product_url": "https://laqtaodd.com/p/44/",
       "store": "أمازون السعودية",
-      "category": "ديكور وإضاءة",
-      "rating": 5
+      "category": "ديكور وإضاءة"
     },
     {
       "id": 51,
@@ -465,7 +464,7 @@
       "product_url": "https://laqtaodd.com/p/65/",
       "store": "أمازون السعودية",
       "category": "تقنية وذكية",
-      "rating": 4.5
+      "rating": 4.6
     },
     {
       "id": 66,
@@ -789,36 +788,6 @@
       "category": "البيت والمطبخ"
     },
     {
-      "id": 78,
-      "name": {
-        "ar": "مبخرة الجيب",
-        "en": "Green Lion Pocket Bakhour Burner"
-      },
-      "description": {
-        "ar": "مبخرة كهربائية بحجم علبة الايربودز، تحط فيها العود وتضغط الزر ويطلع الدخان بدون فحم. شحنها USB-C وتطفي لحالها بعد دقيقتين. اللون فضي.",
-        "en": "An electric bakhoor burner the size of an earbuds case. Add oud, press the button, no charcoal. USB-C charging and auto off after 2 minutes. Silver."
-      },
-      "price": {
-        "amount": 132,
-        "currency": "SAR"
-      },
-      "images": [
-        "https://m.media-amazon.com/images/I/71Vkg4TShIL._AC_SL400_.jpg"
-      ],
-      "videos": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=MB-vx46Z0Bs",
-          "embed": "https://www.youtube.com/embed/MB-vx46Z0Bs"
-        }
-      ],
-      "affiliate_url": "https://www.amazon.sa/dp/B0HLT2SD6S?tag=hamadovee20-21",
-      "product_url": "https://laqtaodd.com/p/78/",
-      "store": "أمازون السعودية",
-      "category": "البيت والمطبخ",
-      "rating": 3
-    },
-    {
       "id": 79,
       "name": {
         "ar": "مدفع الهواء ايرزوكا",
@@ -845,7 +814,8 @@
       "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fairzooka",
       "product_url": "https://laqtaodd.com/p/79/",
       "store": "getDigital",
-      "category": "ترفيه وهوايات"
+      "category": "ترفيه وهوايات",
+      "is_new": true
     },
     {
       "id": 80,
@@ -876,6 +846,275 @@
       "store": "أمازون السعودية",
       "category": "ديكور وإضاءة",
       "rating": 4.2,
+      "is_new": true
+    },
+    {
+      "id": 85,
+      "name": {
+        "ar": "منفاخ هواء WOLFBOX MF50 اللاسلكي",
+        "en": "WOLFBOX MF50 Cordless Electric Air Duster"
+      },
+      "description": {
+        "ar": "منفاخ لاسلكي ينظف الكيبورد والكمبيوتر والسيارة بدل علب الهوا المضغوط. ثلاث سرعات ويشحن بسرعة.",
+        "en": "A cordless blower that cleans a keyboard, PC or car instead of canned air. Three speeds and fast charging."
+      },
+      "price": {
+        "amount": 109.98,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0FGPSQBQ4?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/85/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "rating": 4.2,
+      "is_new": true
+    },
+    {
+      "id": 89,
+      "name": {
+        "ar": "مروحة PANTASY الريترو من مكعبات التركيب",
+        "en": "PANTASY Retro Table Fan Building Set"
+      },
+      "description": {
+        "ar": "تركب المروحة بنفسك من مكعبات، وبعدين تشغلها وتلف على المكتب. شكل ريترو ولعبة تركيب في قطعة وحدة.",
+        "en": "Build the fan yourself from clamping blocks, then switch it on and let it spin on your desk. Retro looks and a building kit in one."
+      },
+      "price": {
+        "amount": 310.04,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71z9RGNJmCL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0GH7TRR2R?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/89/",
+      "store": "أمازون السعودية",
+      "category": "ترفيه وهوايات",
+      "rating": 4.4,
+      "is_new": true
+    },
+    {
+      "id": 90,
+      "name": {
+        "ar": "قفازات بكشاف LED",
+        "en": "LED Flashlight Gloves"
+      },
+      "description": {
+        "ar": "قفازات في اطراف اصابعها كشاف، تشوف وانت تصلح او تخيم ويديك الاثنتين فاضية للشغل.",
+        "en": "Gloves with lights on the fingertips so you can see while you repair or camp, with both hands free to work."
+      },
+      "price": {
+        "amount": 29.6,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B08ZJQCZJ4?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/90/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "rating": 4.5,
+      "is_new": true
+    },
+    {
+      "id": 96,
+      "name": {
+        "ar": "ميدالية ناقل الحركة اليدوي بست سرعات",
+        "en": "Six-Speed Manual Shift Keychain"
+      },
+      "description": {
+        "ar": "ميدالية معدن على شكل عصا القير اليدوي بست سرعات، هدية حلوة لعشاق السيارات.",
+        "en": "A metal keychain shaped like a six speed manual gear stick. A nice gift for car fans."
+      },
+      "price": {
+        "amount": 53,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-96.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://mavigadget.com/ar-sa/products/six-speed-manual-shift-keychain?ref=HAMADALJEB7565",
+      "product_url": "https://laqtaodd.com/p/96/",
+      "store": "MaviGadget",
+      "category": "ميداليات وتتبع",
+      "is_new": true
+    },
+    {
+      "id": 98,
+      "name": {
+        "ar": "مصيدة الذباب الكهربائية الأوتوماتيكية",
+        "en": "Automatic Rechargeable Insect Flycatcher"
+      },
+      "description": {
+        "ar": "مصيدة ذباب كهربائية تنشحن، تحط فيها طعم وتدور بهدوء وتجمع الذباب في علبة مقفلة بدون بخاخ.",
+        "en": "A rechargeable electric fly trap. Add bait and it quietly rotates flies into a sealed box, with no spray."
+      },
+      "price": {
+        "amount": 152,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-98.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://mavigadget.com/ar-sa/products/automatic-electric-insect-flycatcher?ref=HAMADALJEB7565",
+      "product_url": "https://laqtaodd.com/p/98/",
+      "store": "MaviGadget",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 99,
+      "name": {
+        "ar": "ساعة اليد الثنائية LED",
+        "en": "Binary Wristwatch"
+      },
+      "description": {
+        "ar": "ساعة يد بدون ارقام، تضغط الزر وتقرا الوقت من لمبات LED بنظام ثنائي. قطعة غريبة لعشاق التقنية.",
+        "en": "A wristwatch with no numbers. Press a button and read the time from binary LEDs. A quirky piece for tech fans."
+      },
+      "price": {
+        "amount": 115,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://www.getdigital.de/cdn/shop/files/productImage-7483-binaere-armbanduhr_1200x1106.jpg?v=1720635540"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fbinaere-armbanduhr",
+      "product_url": "https://laqtaodd.com/p/99/",
+      "store": "getDigital",
+      "category": "إكسسوارات",
+      "is_new": true
+    },
+    {
+      "id": 100,
+      "name": {
+        "ar": "مدفئ الجيب بلوتونيوم",
+        "en": "Plutonium Hand Warmer"
+      },
+      "description": {
+        "ar": "مدفئ جيب على شكل رمز عنصر البلوتونيوم، تثنيه ويسخن، وبعدين تغليه ويرجع يشتغل. ما فيه بلوتونيوم حقيقي.",
+        "en": "A pocket warmer shaped like the plutonium element symbol. Bend it to heat, then boil it to reuse. No real plutonium inside."
+      },
+      "price": {
+        "amount": 28,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://www.getdigital.de/cdn/shop/files/plutonium-hauptbild-labor-2000_1200x1200.png?v=1790335388"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fplutonium-handwaermer",
+      "product_url": "https://laqtaodd.com/p/100/",
+      "store": "getDigital",
+      "category": "صحة وعناية",
+      "is_new": true
+    },
+    {
+      "id": 101,
+      "name": {
+        "ar": "مجسم Book Nook للحديقة اليابانية",
+        "en": "Book Nook Japanese Garden"
+      },
+      "description": {
+        "ar": "تركب حديقة يابانية صغيرة باضاءة LED وتحطها بين الكتب في الرف كأنها كتاب.",
+        "en": "Build a small Japanese garden with LED light and stand it between books on the shelf like a book."
+      },
+      "price": {
+        "amount": 199,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://www.getdigital.de/cdn/shop/files/24895_1200x1200.jpg?v=1797859793"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fbook-nook-holzbausatz-japanischer-innenhof",
+      "product_url": "https://laqtaodd.com/p/101/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 102,
+      "name": {
+        "ar": "جهاز تغليف الأحذية",
+        "en": "Blemoacha Automatic Shoe Cover Dispenser"
+      },
+      "description": {
+        "ar": "تحط رجلك فيه وهو يلبس الحذاء غطاء لحاله بدواسة ونابض، بدون كهرباء ولا انحناء. يجي معه 200 غطاء، ويحافظ على نظافة أرض البيت والمجلس.",
+        "en": "Step in and it slips a shoe cover onto your shoe by itself with a pedal and spring, no electricity and no bending. Comes with 200 covers and helps keep floors clean."
+      },
+      "price": {
+        "amount": 180,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61GnvS-PTnL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B09Y8GS5G3?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/102/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "rating": 3.8,
+      "is_new": true
+    },
+    {
+      "id": 103,
+      "name": {
+        "ar": "عصا بطاقة المواقف",
+        "en": "Telescopic Parking Card Holder"
+      },
+      "description": {
+        "ar": "عصا تتمدد من 20 إلى 60 سم، تمدها من شباك السيارة وتمسك بطاقة المواقف أو بطاقة الدفع بدون ما تنزل. تنطوي وتصير 20 سم وتنحط في جيب الباب.",
+        "en": "A stick that extends from 20 to 60 cm. Reach out of the car window to tap a parking or payment card without getting out. Folds down to 20 cm and fits in the door pocket."
+      },
+      "price": {
+        "amount": 49,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/51d2Hp-nggL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0GFDK24TN?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/103/",
+      "store": "أمازون السعودية",
+      "category": "السيارة والمكتب",
+      "is_new": true
+    },
+    {
+      "id": 104,
+      "name": {
+        "ar": "المحراك اللي يوقف في القدر",
+        "en": "Uutensil Stirr Automatic Pan Stirrer"
+      },
+      "description": {
+        "ar": "محراك تحطه داخل القدر ويوقف لحاله ويقلب الأكل بدالك، وفيه ثلاث سرعات.",
+        "en": "An automatic stirrer that stands in the pot and stirs for you, with three speeds."
+      },
+      "price": {
+        "amount": 134,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61IHyF2laaL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B00CB1X2SI?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/104/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "rating": 3.8,
       "is_new": true
     }
   ]
