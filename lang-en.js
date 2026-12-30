@@ -19,6 +19,7 @@
     "المنتجات": "Products",
     "الخدمات الرقمية": "Digital Services",
     "المواقع الالكترونية": "Websites",
+    "مواقع ومتاجر": "Sites and stores",
     "لوجستيات": "Logistics",
     "أقسام الموقع": "Site sections",
     "منتجات وخدمات لقطة الرقمية": "Laqta Digital Products and Services",
@@ -203,7 +204,28 @@
     "ميناء حاويات وقت الغروب، رافعات وسفينة شحن": "Container port at sunset with cranes and a cargo ship",
     "ممر مستودع بين رفوف عالية مليانة كراتين": "Warehouse aisle between tall shelves full of cartons",
     "شاحنة بيضاء على طريق صحراوي وقت الشروق": "White truck on a desert road at sunrise",
-    "مثال: توزيع مواد غذائية": "Example: food distribution"
+    "مثال: توزيع مواد غذائية": "Example: food distribution",
+    "الخصوصية": "Privacy",
+    "خصوصية موقع لقطة": "Laqta site privacy",
+    "وش يستخدم موقع لقطة من قياس وقوقل ادسنس وروابط العمولة وواتساب، وكيف توقف الكوكيز.": "What laqtaodd.com uses for measurement, Google AdSense, affiliate links and WhatsApp, and how to turn cookies off.",
+    "هذي الصفحة توضح وش يستخدم موقع laqtaodd.com فعليا. ما نبيع منتجات بانفسنا.": "This page describes what laqtaodd.com actually uses. We do not sell products ourselves.",
+    "قياس قوقل": "Google measurement",
+    "صفحات الموقع تحمل Google Analytics 4 بالمعرف G-07QQJRYYED عشان نعرف زيارات الصفحات. صفحة المطاعم ترسل حدث whatsapp_click عند الضغط على واتساب. الصفحة الرئيسية وصفحات المنتجات وصفحة البداية ترسل حدث store_click عند الضغط على رابط متجر او اداة.": "Site pages load Google Analytics 4 with ID G-07QQJRYYED to see page visits. The restaurants page sends a whatsapp_click event when WhatsApp is tapped. The homepage, product pages, and the start page send a store_click event when a store or tool link is tapped.",
+    "اعلانات قوقل": "Google Ads",
+    "صفحة المطاعم تحمل وسم Google Ads بالمعرف AW-16665474286، وترسل تحويل عند الضغط على واتساب. الصفحة الرئيسية وصفحات المنتجات وصفحة البداية تحمل نفس وسم Google Ads.": "The restaurants page loads the Google Ads tag AW-16665474286 and sends a conversion when WhatsApp is tapped. The homepage, product pages, and the start page load the same Google Ads tag.",
+    "قوقل ادسنس": "Google AdSense",
+    "الصفحة الرئيسية وصفحة الخدمات وصفحات المنتجات تحمل سكربت Google AdSense للناشر ca-pub-8761761649494128. ملف ads.txt في الموقع يذكر نفس الناشر. صفحة اللوجستيات وصفحة المطاعم وصفحة الخصوصية وصفحة البداية ما تحمل سكربت ادسنس.": "The homepage, services page and product pages load the Google AdSense script for publisher ca-pub-8761761649494128. The site ads.txt file lists the same publisher. The logistics, restaurants, privacy and start pages do not load the AdSense script.",
+    "روابط العمولة": "Affiliate links",
+    "ازرار الشراء في المتجر توديك لمتاجر ثانية مثل امازون السعودية وgetDigital وRhinokey وMaviGadget. بعض روابط الادوات والمتاجر روابط عمولة. اذا اشتريت من هالروابط قد نكسب نسبة من المتجر، وانت تدفع سعر المتجر.": "Store buy buttons take you to other stores such as Amazon Saudi Arabia, getDigital, Rhinokey and MaviGadget. Some tool and store links are affiliate links. If you buy through those links we may earn a commission from the store, and you pay the store price.",
+    "واتساب": "WhatsApp",
+    "ازرار التواصل تفتح واتساب على الرقم 966508250801. الرسالة اللي تكتبها هناك توصلنا على واتساب.": "Contact buttons open WhatsApp on +966 50 825 0801. The message you type there reaches us on WhatsApp.",
+    "الكوكيز": "Cookies",
+    "قوقل قد يحط كوكيز بسبب Analytics وAds وAdSense. الموقع نفسه يحفظ اختيار اللغة في المتصفح باسم laqta-lang.": "Google may set cookies because of Analytics, Ads and AdSense. The site itself stores the language choice in the browser as laqta-lang.",
+    "كيف توقف الكوكيز": "How to turn cookies off",
+    "تقدر تمنع الكوكيز او تمسحها من اعدادات المتصفح. ولاقاف قياس قوقل تقدر تستخدم اضافة Google Analytics Opt-out. ولاعداد اعلانات قوقل تقدر تفتح اعدادات الاعلانات في حساب قوقل او صفحة adssettings.google.com.": "You can block or delete cookies in your browser settings. To stop Google Analytics measurement you can use the Google Analytics Opt-out add-on. For Google ad settings you can open the ads settings in your Google account or adssettings.google.com.",
+    "تواصل": "Contact",
+    "للاستفسار عن هالصفحة:": "For questions about this page:",
+    "كل المنتجات": "All products"
   };
 
   var ATTRS = ["alt", "placeholder", "aria-label", "title"];
