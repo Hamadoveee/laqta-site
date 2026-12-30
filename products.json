@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-28T18:49:19.911Z",
-  "count": 37,
+  "updated_at": "2026-12-30T07:19:01.921Z",
+  "count": 53,
   "products": [
     {
       "id": 1,
@@ -1112,6 +1112,390 @@
       "store": "أمازون السعودية",
       "category": "ديكور وإضاءة",
       "rating": 4.2,
+      "is_new": true
+    },
+    {
+      "id": 81,
+      "name": {
+        "ar": "مكعبات البناء المغناطيسية",
+        "en": "Magnetic Tiles STEM Building Blocks"
+      },
+      "description": {
+        "ar": "مكعبات مغناطيس تلصق ببعضها ويبني منها الطفل بيوت واشكال. لعب جماعي يفتح الخيال.",
+        "en": "Magnetic tiles that snap together so kids can build houses and shapes. Group play that sparks imagination."
+      },
+      "price": {
+        "amount": 59.39,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/81Q7GtEiP8L._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0BGLTYW59?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/81/",
+      "store": "أمازون السعودية",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 85,
+      "name": {
+        "ar": "منفاخ هواء WOLFBOX MF50 اللاسلكي",
+        "en": "WOLFBOX MF50 Cordless Electric Air Duster"
+      },
+      "description": {
+        "ar": "منفاخ لاسلكي ينظف الكيبورد والكمبيوتر والسيارة بدل علب الهوا المضغوط. ثلاث سرعات ويشحن بسرعة.",
+        "en": "A cordless blower that cleans a keyboard, PC or car instead of canned air. Three speeds and fast charging."
+      },
+      "price": {
+        "amount": 109.98,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0FGPSQBQ4?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/85/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "is_new": true
+    },
+    {
+      "id": 88,
+      "name": {
+        "ar": "مبخرة SCIENISH الكهربائية للبخور",
+        "en": "SCIENISH Electric Bakhoor Diffuser"
+      },
+      "description": {
+        "ar": "مبخرة كهربائية محمولة للبيت والمكتب والسيارة، تنشحن USB وتحرق البخور بدون فحم.",
+        "en": "A portable electric bakhoor burner for home, office or car. USB rechargeable, no charcoal needed."
+      },
+      "price": {
+        "amount": 43,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/51kZuBl2I9L._AC_SL1200_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B09TVHBSKM?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/88/",
+      "store": "أمازون السعودية",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 89,
+      "name": {
+        "ar": "مروحة PANTASY الريترو من مكعبات التركيب",
+        "en": "PANTASY Retro Table Fan Building Set"
+      },
+      "description": {
+        "ar": "تركب المروحة بنفسك من مكعبات، وبعدين تشغلها وتلف على المكتب. شكل ريترو ولعبة تركيب في قطعة وحدة.",
+        "en": "Build the fan yourself from clamping blocks, then switch it on and let it spin on your desk. Retro looks and a building kit in one."
+      },
+      "price": {
+        "amount": 310.04,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/71z9RGNJmCL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B0GH7TRR2R?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/89/",
+      "store": "أمازون السعودية",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 90,
+      "name": {
+        "ar": "قفازات بكشاف LED",
+        "en": "LED Flashlight Gloves"
+      },
+      "description": {
+        "ar": "قفازات في اطراف اصابعها كشاف، تشوف وانت تصلح او تخيم ويديك الاثنتين فاضية للشغل.",
+        "en": "Gloves with lights on the fingertips so you can see while you repair or camp, with both hands free to work."
+      },
+      "price": {
+        "amount": 29.6,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.amazon.sa/dp/B08ZJQCZJ4?tag=hamadovee20-21",
+      "product_url": "https://laqtaodd.com/p/90/",
+      "store": "أمازون السعودية",
+      "category": "عدة وأدوات",
+      "is_new": true
+    },
+    {
+      "id": 91,
+      "name": {
+        "ar": "حامل جوال مكتبي قابل للتعديل",
+        "en": "Universal Adjustable Desk Phone Holder"
+      },
+      "description": {
+        "ar": "حامل جوال للمكتب تعدل زاويته وارتفاعه، يثبت الجوال وانت تشوف الشاشة ويدك فاضية.",
+        "en": "A desk phone stand with adjustable angle and height. Holds the phone so you can watch the screen hands free."
+      },
+      "price": {
+        "amount": 20.09,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-91.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c35iXZNW",
+      "product_url": "https://laqtaodd.com/p/91/",
+      "store": "AliExpress",
+      "category": "السيارة والمكتب",
+      "is_new": true
+    },
+    {
+      "id": 92,
+      "name": {
+        "ar": "حامل جوال مغناطيسي للسيارة قابل للطي",
+        "en": "Foldable Magnetic Car Phone Holder"
+      },
+      "description": {
+        "ar": "حامل مغناطيس قوي للسيارة ينطوي، يثبت الجوال على الطبلون ويلف 360 درجة.",
+        "en": "A strong foldable magnetic car mount that holds the phone on the dashboard and rotates 360 degrees."
+      },
+      "price": {
+        "amount": 26.49,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-92.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c4aFkZ0U",
+      "product_url": "https://laqtaodd.com/p/92/",
+      "store": "AliExpress",
+      "category": "السيارة والمكتب",
+      "is_new": true
+    },
+    {
+      "id": 93,
+      "name": {
+        "ar": "مصفاة تثبت على حافة القدر",
+        "en": "Clip-On Pot Strainer"
+      },
+      "description": {
+        "ar": "مصفاة تنشب على حافة القدر او الزبدية، تصفي المكرونة والماي بدون ما تشيل القدر.",
+        "en": "A strainer that clips onto the rim of a pot or bowl so you can drain pasta without lifting the pot."
+      },
+      "price": {
+        "amount": 20.09,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-93.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c3tKe00C",
+      "product_url": "https://laqtaodd.com/p/93/",
+      "store": "AliExpress",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 94,
+      "name": {
+        "ar": "فتاحة علب على شكل مسدس تطلق الغطاء",
+        "en": "Cap Gun Bottle Opener"
+      },
+      "description": {
+        "ar": "فتاحة علب شكلها مسدس، تضغط الزناد ويطير الغطا. تنفع للبيت والطلعات.",
+        "en": "A bottle opener shaped like a toy gun. Pull the trigger and the cap flies off. Fun at home or at a gathering."
+      },
+      "price": {
+        "amount": 20.69,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-94.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c3im3d84",
+      "product_url": "https://laqtaodd.com/p/94/",
+      "store": "AliExpress",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 95,
+      "name": {
+        "ar": "جهاز صوت صرصور مخفي للمقالب",
+        "en": "Hidden Cricket Noise Maker"
+      },
+      "description": {
+        "ar": "جهاز صغير يطلع صوت صرصور وتحطه في المكتب او البيت، مقلب يخلي اللي حولك يدورون على الصوت.",
+        "en": "A tiny gadget that plays a cricket chirp. Hide it in the office or at home and watch people hunt for the sound."
+      },
+      "price": {
+        "amount": 22.19,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-95.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c3CVjOI4",
+      "product_url": "https://laqtaodd.com/p/95/",
+      "store": "AliExpress",
+      "category": "ترفيه وهوايات",
+      "is_new": true
+    },
+    {
+      "id": 96,
+      "name": {
+        "ar": "ميدالية ناقل الحركة اليدوي بست سرعات",
+        "en": "Six-Speed Manual Shift Keychain"
+      },
+      "description": {
+        "ar": "ميدالية معدن على شكل عصا القير اليدوي بست سرعات، هدية حلوة لعشاق السيارات.",
+        "en": "A metal keychain shaped like a six speed manual gear stick. A nice gift for car fans."
+      },
+      "price": {
+        "amount": 53.15,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-96.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://mavigadget.com/ar-sa/products/six-speed-manual-shift-keychain?ref=HAMADALJEB7565",
+      "product_url": "https://laqtaodd.com/p/96/",
+      "store": "MaviGadget",
+      "category": "ميداليات وتتبع",
+      "is_new": true
+    },
+    {
+      "id": 97,
+      "name": {
+        "ar": "مصباح التخييم قمة الجبل",
+        "en": "Mountain Peak Campsite Lamp"
+      },
+      "description": {
+        "ar": "فانوس تخييم صغير من سبائك الألمنيوم يشتغل على البيوتان، يعطي ضوء دافي للجلسة برا.",
+        "en": "A compact aluminum camping lantern that runs on butane and gives a warm glow for evenings outside."
+      },
+      "price": {
+        "amount": 228.43,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-97.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://mavigadget.com/ar-sa/products/masbah-altakhyim-qimmat-aljabal?ref=HAMADALJEB7565",
+      "product_url": "https://laqtaodd.com/p/97/",
+      "store": "MaviGadget",
+      "category": "ديكور وإضاءة",
+      "is_new": true
+    },
+    {
+      "id": 98,
+      "name": {
+        "ar": "مصيدة الذباب الكهربائية الأوتوماتيكية",
+        "en": "Automatic Rechargeable Insect Flycatcher"
+      },
+      "description": {
+        "ar": "مصيدة ذباب كهربائية تنشحن، تحط فيها طعم وتدور بهدوء وتجمع الذباب في علبة مقفلة بدون بخاخ.",
+        "en": "A rechargeable electric fly trap. Add bait and it quietly rotates flies into a sealed box, with no spray."
+      },
+      "price": {
+        "amount": 152.22,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-98.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://mavigadget.com/ar-sa/products/automatic-electric-insect-flycatcher?ref=HAMADALJEB7565",
+      "product_url": "https://laqtaodd.com/p/98/",
+      "store": "MaviGadget",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 99,
+      "name": {
+        "ar": "ساعة اليد الثنائية LED",
+        "en": "Binary Wristwatch"
+      },
+      "description": {
+        "ar": "ساعة يد بدون ارقام، تضغط الزر وتقرا الوقت من لمبات LED بنظام ثنائي. قطعة غريبة لعشاق التقنية.",
+        "en": "A wristwatch with no numbers. Press a button and read the time from binary LEDs. A quirky piece for tech fans."
+      },
+      "price": {
+        "amount": 115,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://www.getdigital.de/cdn/shop/files/productImage-7483-binaere-armbanduhr_1200x1106.jpg?v=1720635540"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fbinaere-armbanduhr",
+      "product_url": "https://laqtaodd.com/p/99/",
+      "store": "getDigital",
+      "category": "إكسسوارات",
+      "is_new": true
+    },
+    {
+      "id": 100,
+      "name": {
+        "ar": "مدفئ الجيب بلوتونيوم",
+        "en": "Plutonium Hand Warmer"
+      },
+      "description": {
+        "ar": "مدفئ جيب على شكل رمز عنصر البلوتونيوم، تثنيه ويسخن، وبعدين تغليه ويرجع يشتغل. ما فيه بلوتونيوم حقيقي.",
+        "en": "A pocket warmer shaped like the plutonium element symbol. Bend it to heat, then boil it to reuse. No real plutonium inside."
+      },
+      "price": {
+        "amount": 28,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://www.getdigital.de/cdn/shop/files/plutonium-hauptbild-labor-2000_1200x1200.png?v=1790335388"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fplutonium-handwaermer",
+      "product_url": "https://laqtaodd.com/p/100/",
+      "store": "getDigital",
+      "category": "صحة وعناية",
+      "is_new": true
+    },
+    {
+      "id": 101,
+      "name": {
+        "ar": "مجسم Book Nook للحديقة اليابانية",
+        "en": "Book Nook Japanese Garden"
+      },
+      "description": {
+        "ar": "تركب حديقة يابانية صغيرة باضاءة LED وتحطها بين الكتب في الرف كأنها كتاب.",
+        "en": "Build a small Japanese garden with LED light and stand it between books on the shelf like a book."
+      },
+      "price": {
+        "amount": 199,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://www.getdigital.de/cdn/shop/files/24895_1200x1200.jpg?v=1797859793"
+      ],
+      "videos": [],
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fbook-nook-holzbausatz-japanischer-innenhof",
+      "product_url": "https://laqtaodd.com/p/101/",
+      "store": "getDigital",
+      "category": "ترفيه وهوايات",
       "is_new": true
     }
   ]
