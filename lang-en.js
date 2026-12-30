@@ -64,7 +64,7 @@
     "كروت": "Cards",
     "كروت العمل وكروت الاكياس والهدايا": "Business cards, bag cards and gift cards",
     "منيو": "Menus",
-    "تصميم المنيو من 399 ريال": "Menu design from SAR 399",
+    "عرض الافتتاح لين 13 يناير: أول صفحة بـ99 ريال وكل صفحة إضافية بـ75 ريال": "Launch offer until Jan 13: first page SAR 99, each extra page SAR 75",
     "تصاميم": "Designs",
     "منشورات وستوري وعروض المواسم": "Posts, stories and seasonal offers",
     "سيرة ذاتية": "CV",
