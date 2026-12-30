@@ -64,7 +64,7 @@
     "كروت": "Cards",
     "كروت العمل وكروت الاكياس والهدايا": "Business cards, bag cards and gift cards",
     "منيو": "Menus",
-    "عرض الافتتاح لين 13 يناير: أول صفحة بـ99 ريال وكل صفحة إضافية بـ75 ريال": "Launch offer until Jan 13: first page SAR 99, each extra page SAR 75",
+    "عرض الافتتاح لين 13 يناير: أول صفحة بـ99 ريال وكل صفحة إضافية بـ75 ريال. باركود مجاني مع كل منيو، يمسحه زبونك وينفتح له المنيو في جواله.": "Launch offer until Jan 13: first page SAR 99, each extra page SAR 75. Free QR code with every menu: your customer scans it and the menu opens on their phone.",
     "تصاميم": "Designs",
     "منشورات وستوري وعروض المواسم": "Posts, stories and seasonal offers",
     "سيرة ذاتية": "CV",
