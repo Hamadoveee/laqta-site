@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="AliExpress">
+  <rect width="640" height="360" fill="#E62E04"/>
+  <rect x="24" y="24" width="592" height="312" rx="28" fill="#FF6A00"/>
+  <text x="320" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#fff">AliExpress</text>
+</svg>

@@ -15,7 +15,13 @@ const PRODUCTS = new Function(s.slice(0, end) + ';return PRODUCTS;')();
 
 const abs = u => (!u ? null : /^https?:\/\//.test(u) ? u : BASE + '/' + u.replace(/^\/+/, ''));
 const today = new Date(); today.setHours(0, 0, 0, 0);
-const live = p => !p.ends || new Date(p.ends + 'T23:59:59') >= today;
+const live = p => !p.hidden && (!p.ends || new Date(p.ends + 'T23:59:59') >= today);
+const isNew = p => {
+  if (!p.added) return false;
+  const added = new Date(p.added + 'T00:00:00');
+  const age = (today - added) / 86400000;
+  return age >= 0 && age < 7;
+};
 
 const items = PRODUCTS.filter(live).map(p => {
   const images = [p.img, ...(p.imgs || [])].filter(Boolean).map(abs);
@@ -37,7 +43,7 @@ const items = PRODUCTS.filter(live).map(p => {
   };
   if (p.rating) o.rating = p.rating;
   if (p.ends) o.offer_ends = p.ends;
-  if (p.isNew) o.is_new = true;
+  if (isNew(p)) o.is_new = true;
   return o;
 });
 

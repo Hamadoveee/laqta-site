@@ -31,7 +31,8 @@ pj = os.path.join(TOOLS, "products.json")
 subprocess.run(["node", os.path.join(TOOLS, "dump.js"), idx_path, pj], check=True, capture_output=True)
 PRODUCTS = json.load(open(pj, encoding="utf8"))
 today = datetime.date.today()
-LIVE = [p for p in PRODUCTS if not p.get("ends") or datetime.date.fromisoformat(p["ends"]) >= today]
+PAGES = [p for p in PRODUCTS if not p.get("ends") or datetime.date.fromisoformat(p["ends"]) >= today]
+LIVE = [p for p in PAGES if not p.get("hidden")]
 
 # 2. الميتا تنتقل من body إلى head
 if "<!--seo-head-->" not in src:
@@ -108,17 +109,19 @@ def trim(s, n):
 pdir = os.path.join(SITE, "p")
 if os.path.isdir(pdir):
     shutil.rmtree(pdir)
-for p in LIVE:
+for p in PAGES:
     n, ar = p["n"], p["ar"]
     k = store_key(p)
     url = f"{BASE}/p/{n}/"
+    hidden = bool(p.get("hidden"))
     title = trim(f"{ar}، منتج رقم {n} في لقطة", 60)
-    desc = trim(p["d"] + f" السعر وطريقة الطلب من {p['store']}.", 155)
+    desc = trim(("غير متوفر حاليا. " if hidden else "") + p["d"] + ("" if hidden else f" السعر وطريقة الطلب من {p['store']}."), 155)
     src_of = lambda q: q["img"] if q["img"].startswith("http") else "/" + q["img"]
     img = (p["img"] if p["img"].startswith("http") else BASE + "/" + p["img"]) if p.get("img") else BASE + "/img/laqta-28.jpg"
-    price = f'<div class="price"><small>تقريبا</small>{p["price"]} ر.س</div>' if p.get("price") else ""
+    price = f'<div class="price"><small>تقريبا</small>{p["price"]} ر.س</div>' if p.get("price") and not hidden else ""
     rating = f'<span>تقييمه {p["rating"]:.1f} من 5 على أمازون</span>' if p.get("rating") else ""
-    btn = f'<a class="btn" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{STORE_BTN[k]}</a>' if k else ""
+    btn = "" if hidden or not k else f'<a class="btn" data-store-click="1" data-item-id="{n}" data-item-name="{E(p.get("en") or ar)}" data-store="{E(p["store"])}" data-link-url="{E(p[k])}" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{STORE_BTN[k]}</a>'
+    unavailable = '<p class="note"><b>غير متوفر حاليا</b>. شوف منتجات ثانية قريبة منه تحت.</p>' if hidden else ""
     rel = [q for q in LIVE if q["cat"] == p["cat"] and q["n"] != n][:6]
     if len(rel) < 4:
         rel += [q for q in LIVE if q["n"] != n and q not in rel][: 6 - len(rel)]
@@ -134,12 +137,20 @@ for p in LIVE:
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "لقطة", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": ar, "item": url}]}
+    product_ld = {"@context": "https://schema.org", "@type": "Product", "name": ar, "description": p["d"], "sku": str(n), "url": url, "image": img}
+    if p.get("price") and not hidden:
+        product_ld["offers"] = {"@type": "Offer", "price": str(p["price"]), "priceCurrency": "SAR", "availability": "https://schema.org/InStock", "url": p.get(k) or url}
+    elif hidden:
+        product_ld["offers"] = {"@type": "Offer", "priceCurrency": "SAR", "availability": "https://schema.org/OutOfStock", "url": url}
+        if p.get("price"):
+            product_ld["offers"]["price"] = str(p["price"])
     social = "".join(f'<a href="{u}" target="_blank" rel="noopener">{nm}</a>' for nm, u in SOCIAL)
     imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400">' if p.get("img") else ""
     page = f"""<!doctype html>
 <html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-07QQJRYYED"></script><script id="ga">window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-07QQJRYYED");</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8761761649494128" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-07QQJRYYED"></script><script id="ga">window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-07QQJRYYED");gtag("config","AW-16665474286");</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8761761649494128" crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{url}">
@@ -150,6 +161,7 @@ for p in LIVE:
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Changa:wght@700;800&display=swap">
 <style>{CSS}</style>
 <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(product_ld, ensure_ascii=False)}</script>
 </head><body>
 <header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><a class="home" href="/">كل المنتجات</a></div></header>
 <main class="wrap">
@@ -160,14 +172,29 @@ for p in LIVE:
 <div class="meta"><span>{E(p["cat"])}</span><span>{E(p["store"])}</span>{rating}</div>
 <p>{E(p["d"])}</p>
 {price}
+{unavailable}
 {btn}
 {video}
-<div class="note">{SHIP.get(k, "")}</div>
-<p class="note">شفت هالمنتج في فيديو لقطة؟ رقمه {n}. الرابط رابط عمولة، نكسب نسبة بسيطة من المتجر لو اشتريت وأنت تدفع نفس السعر. السعر والتوفر يحددها المتجر وتتغير بدون إشعار.</p>
+<div class="note">{"" if hidden else SHIP.get(k, "")}</div>
+<p class="note">شفت هالمنتج في فيديو لقطة؟ رقمه {n}. {"هذا المنتج غير متوفر حاليا." if hidden else "الرابط رابط عمولة، نكسب نسبة بسيطة من المتجر لو اشتريت وأنت تدفع نفس السعر. السعر والتوفر يحددها المتجر وتتغير بدون إشعار."}</p>
 <h2>منتجات قريبة منه</h2>
 <ul class="rel">{rel_html}</ul>
 </main>
-<footer><div class="wrap"><div class="s">{social}</div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
+<footer><div class="wrap"><div class="s">{social}</div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/privacy/">الخصوصية</a> · <a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
+<script>
+const GOOGLE_ADS_STORE_SEND_TO = "";
+document.addEventListener("click", function (e) {{
+  var a = e.target.closest && e.target.closest("a[data-store-click]");
+  if (!a || typeof gtag !== "function") return;
+  gtag("event", "store_click", {{
+    item_id: a.getAttribute("data-item-id") || "",
+    item_name: a.getAttribute("data-item-name") || "",
+    store: a.getAttribute("data-store") || "",
+    link_url: a.getAttribute("data-link-url") || a.href
+  }});
+  if (GOOGLE_ADS_STORE_SEND_TO) gtag("event", "conversion", {{ send_to: GOOGLE_ADS_STORE_SEND_TO }});
+}});
+</script>
 </body></html>
 """
     os.makedirs(os.path.join(pdir, str(n)), exist_ok=True)
@@ -177,7 +204,8 @@ for p in LIVE:
 urls = [f"  <url><loc>{BASE}/</loc><lastmod>{TODAY}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
 urls.append(f"  <url><loc>{BASE}/services/</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
 urls.append(f"  <url><loc>{BASE}/logistics/</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
-urls += [f"  <url><loc>{BASE}/p/{p['n']}/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for p in sorted(LIVE, key=lambda x: x["n"])]
+urls.append(f"  <url><loc>{BASE}/privacy/</loc><lastmod>{TODAY}</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>")
+urls += [f"  <url><loc>{BASE}/p/{p['n']}/</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>" for p in sorted(PAGES, key=lambda x: x["n"])]
 open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
 print("live products:", len(LIVE), "pages written")

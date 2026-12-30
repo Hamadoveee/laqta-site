@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="DHgate">
+  <rect width="640" height="360" fill="#111111"/>
+  <rect x="24" y="24" width="592" height="312" rx="28" fill="#1C1C1C"/>
+  <text x="320" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#F5C518">DHgate</text>
+</svg>
