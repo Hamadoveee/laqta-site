@@ -20,7 +20,9 @@ STORE_BTN = {"amazon": "اشتر من أمازون السعودية", "kick": "�
              "gd": "اشتر من getDigital", "rhino": "اشتر من Rhinokey"}
 SHIP = {"amazon": "توصيل داخل السعودية", "kick": "حجز مسبق، يوصلك بعد انتهاء الحملة",
         "gd": "يشحن من ألمانيا للسعودية، والسعر بالريال تقريبي من اليورو",
-        "rhino": "شحن مجاني للسعودية، من 4 إلى 8 أيام"}
+        "rhino": "شحن مجاني للسعودية، من 4 إلى 8 أيام",
+        "AliExpress": "يشحن للسعودية",
+        "MaviGadget": "يشحن للسعودية"}
 E = html.escape
 
 idx_path = os.path.join(SITE, "index.html")
@@ -97,10 +99,20 @@ h1{font-family:var(--font-display);font-size:30px;line-height:1.35;margin:0}.en{
 footer{margin-top:36px;padding:22px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}footer .s{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}"""
 
 def store_key(p):
-    for k in ("amazon", "kick", "gd", "rhino"):
+    for k in ("amazon", "kick", "gd", "rhino", "link"):
         if p.get(k):
             return k
     return None
+
+def store_btn(p, k):
+    if k == "link":
+        return "اشتر من " + (p.get("store") or "")
+    return STORE_BTN[k]
+
+def ship_note(p, k):
+    if k == "link":
+        return SHIP.get(p.get("store"), "يشحن للسعودية")
+    return SHIP.get(k, "")
 
 def trim(s, n):
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0]
@@ -117,8 +129,8 @@ for p in LIVE:
     src_of = lambda q: q["img"] if q["img"].startswith("http") else "/" + q["img"]
     img = (p["img"] if p["img"].startswith("http") else BASE + "/" + p["img"]) if p.get("img") else BASE + "/img/laqta-28.jpg"
     price = f'<div class="price"><small>تقريبا</small>{p["price"]} ر.س</div>' if p.get("price") else ""
-    rating = f'<span>تقييمه {p["rating"]:.1f} من 5 على أمازون</span>' if p.get("rating") else ""
-    btn = f'<a class="btn" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{STORE_BTN[k]}</a>' if k else ""
+    rating = f'<span>تقييمه {p["rating"]:.1f} من 5 على أمازون</span>' if p.get("rating") and k == "amazon" else ""
+    btn = f'<a class="btn" href="{E(p[k])}" target="_blank" rel="sponsored nofollow noopener">{store_btn(p, k)}</a>' if k else ""
     rel = [q for q in LIVE if q["cat"] == p["cat"] and q["n"] != n][:6]
     if len(rel) < 4:
         rel += [q for q in LIVE if q["n"] != n and q not in rel][: 6 - len(rel)]
@@ -162,7 +174,7 @@ for p in LIVE:
 {price}
 {btn}
 {video}
-<div class="note">{SHIP.get(k, "")}</div>
+<div class="note">{ship_note(p, k)}</div>
 <p class="note">شفت هالمنتج في فيديو لقطة؟ رقمه {n}. الرابط رابط عمولة، نكسب نسبة بسيطة من المتجر لو اشتريت وأنت تدفع نفس السعر. السعر والتوفر يحددها المتجر وتتغير بدون إشعار.</p>
 <h2>منتجات قريبة منه</h2>
 <ul class="rel">{rel_html}</ul>
