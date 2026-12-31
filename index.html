@@ -56,9 +56,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .logo .name{display:flex;flex-direction:column;line-height:1.05}
 .logo .ar{font-family:var(--font-display);font-size:25px;font-weight:800;color:var(--brand-dark);line-height:1.5}
 .logo .en{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);direction:ltr}
-.searchbox{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;min-width:0}
+.searchbox{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--bg);border:1.5px solid var(--brand);border-radius:999px;padding:4px 6px 4px 14px;min-width:0}
 .searchbox input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:15px;padding:8px 4px;color:var(--ink);outline:none}
 .searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:8px 18px;font-weight:600;cursor:pointer}
+.search-hint{display:none}
 .socials{display:flex;gap:6px;flex:none}
 .socials a{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--ink);background:var(--surface)}
 .socials a:hover{border-color:var(--brand);color:var(--brand-dark)}
@@ -91,7 +92,7 @@ html[lang=en] .tabs::after{background:linear-gradient(to right, var(--surface), 
 .step{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-size:13.5px}
 .step b{width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:var(--font-display);font-size:14px}
 .feature{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:var(--shadow);display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;text-decoration:none}
-.feature img{width:120px;height:120px;object-fit:contain;border-radius:14px;background:#fff}
+.feature img{width:120px;height:120px;object-fit:contain;border-radius:14px;background:#fff;aspect-ratio:1/1}
 .feature .fk{font-size:11.5px;letter-spacing:.08em;color:var(--rose-ink);font-weight:700}
 .feature .ft{font-family:var(--font-display);font-size:20px;line-height:1.3;color:var(--ink);margin:2px 0}
 .feature .fd{font-size:13px;color:var(--muted);margin:0}
@@ -108,27 +109,30 @@ html[lang=en] .tabs::after{background:linear-gradient(to right, var(--surface), 
 .rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
 .mini{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .15s;min-width:0}
 .mini:hover{transform:translateY(-2px)}
-.mini img{width:100%;height:110px;object-fit:contain}
+.mini img{width:100%;height:110px;object-fit:contain;aspect-ratio:1/1;background:#fff}
+.mini .np{font-size:12px;font-weight:700;color:var(--brand-dark)}
 .mini b{font-size:13px;font-weight:600;line-height:1.35}
 .mini span{font-family:var(--font-display);font-size:16px;color:var(--brand-dark)}
 
 /* grid */
 .section{padding-block:18px 44px}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
 .section-head h2{font-family:var(--font-display);font-size:24px;margin:0;color:var(--ink)}
 .section-head .count{font-size:13px;color:var(--muted)}
+.to-svc{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;background:#FFC400;color:#1B1A14;font-weight:700;text-decoration:none;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:18px;list-style:none;margin:0;padding:0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
 .card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(20,33,31,.06),0 18px 40px rgba(20,33,31,.12)}
 .media{position:relative;background:#fff;aspect-ratio:1/1;overflow:hidden;border-bottom:1px solid var(--line)}
-.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:16px}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:16px;aspect-ratio:1/1}
 .media .ph{position:absolute;inset:12px;width:auto;height:auto}
 .ph{width:100%;height:100%;border-radius:12px;background:linear-gradient(145deg,#E6E9EC,#F6F8FA);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:12px}
 .ph-k{font-size:11px;letter-spacing:.2em;color:#1E2B30;font-weight:700}
 .ph-t{font-family:var(--font-display);font-size:20px;color:var(--ink);line-height:1.2;direction:ltr}
 .ph-s{font-size:12px;color:var(--muted)}
-.code{position:absolute;top:10px;right:10px;background:var(--brand);color:#fff;font-family:var(--font-display);font-size:16px;line-height:1;padding:6px 10px;border-radius:9px;font-variant-numeric:tabular-nums}
-.code small{display:block;font-family:var(--font-body);font-size:9px;opacity:.85;margin-bottom:2px}
+.code{position:absolute;top:10px;right:10px;background:var(--brand);color:#fff;font-family:var(--font-display);font-size:20px;line-height:1;padding:7px 11px;border-radius:10px;font-variant-numeric:tabular-nums;font-weight:800}
+.code small{display:block;font-family:var(--font-body);font-size:10px;opacity:.9;margin-bottom:2px;font-weight:600}
+.pnum{font-family:var(--font-display);font-size:18px;font-weight:800;color:var(--brand-dark);line-height:1.2}
 .flag{position:absolute;top:10px;left:10px;font-size:11.5px;font-weight:700;border-radius:999px;padding:4px 10px}
 .flag.deal{background:var(--gold-soft);color:var(--gold-ink)}
 .flag.new{background:var(--brand-soft);color:var(--brand-dark)}
@@ -137,8 +141,9 @@ html[lang=en] .tabs::after{background:linear-gradient(to right, var(--surface), 
 .title{font-size:15.5px;font-weight:600;margin:0;line-height:1.4;text-wrap:balance}
 .en{font-size:12px;color:var(--muted);direction:ltr;text-align:right}
 .desc{margin:0;font-size:13.5px;color:var(--muted);flex:1}
-.stars{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
-.stars b{color:#E59B00;letter-spacing:1px;font-size:13px}
+.stars{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--ink);font-weight:600}
+.stars b{color:#E59B00;letter-spacing:1px;font-size:15px}
+.aff{margin:2px 0 0;font-size:12px;color:var(--muted);line-height:1.45}
 .pricerow{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:4px}
 .price{font-family:var(--font-display);font-size:23px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap}
 .price small{font-size:12px;font-family:var(--font-body);color:var(--muted);margin-inline-end:4px}
@@ -196,12 +201,15 @@ footer .links a{text-decoration:none;border:1px solid var(--line);border-radius:
   .topbar .inner{padding-block:6px;gap:8px;flex-wrap:wrap}
   .logo{order:1}
   .langbtn{order:2;margin-inline-start:auto;padding:7px 10px;min-height:36px;font-size:13px}
-  .searchbox{order:3;flex:1 1 100%;padding:2px 4px 2px 10px}
+  .searchbox{order:0;flex:1 1 100%;padding:4px 6px 4px 12px;min-height:48px}
   .logo .mark{width:34px;height:34px;font-size:20px;border-radius:10px}
   .logo .ar{font-size:20px}
   .logo .en{display:none}
-  .searchbox input{padding:6px 2px;font-size:14px}
-  .searchbox button{padding:6px 12px}
+  .searchbox input{padding:10px 2px;font-size:16px}
+  .searchbox button{padding:10px 14px;min-height:40px}
+  .search-hint{display:block;order:0;flex:1 1 100%;margin:0;font-size:12.5px;color:var(--muted)}
+  .code{font-size:18px;padding:6px 9px}
+  .pnum{font-size:16px}
   .secbar .inner{grid-template-columns:repeat(4,1fr);gap:6px;padding-block:6px}
   .secbar a{min-height:34px;padding:4px 3px;font-size:11.5px;border-radius:10px}
   .tabs .inner{padding-block:6px 8px}
@@ -228,6 +236,7 @@ footer .links a{text-decoration:none;border:1px solid var(--line);border-radius:
   .body{padding:10px 10px 12px}
   .title{font-size:14px}
   .desc,.en{display:none}
+  .aff{display:block;font-size:11px}
   .price{font-size:19px}
   .btn{padding:9px 8px;font-size:13px}
   .socials{display:none}
@@ -259,14 +268,15 @@ html[lang=en] .code-hint{direction:ltr}
       <span class="name"><span class="ar">لقطة</span><span class="en">laqtaodd.com</span></span>
     </a>
     <form class="searchbox" role="search" onsubmit="return false">
-      <input id="q" type="search" data-ph="search" placeholder="ابحث عن منتج" autocomplete="off" aria-label="بحث">
+      <input id="q" type="search" data-ph="search" placeholder="ابحث برقم المنتج، مثلا: 28" autocomplete="off" aria-label="بحث برقم المنتج">
       <button type="button" id="qbtn" data-t="searchBtn">بحث</button>
     </form>
+    <p class="search-hint" data-t="searchHint">اكتب رقم المنتج اللي في الفيديو، مثلا: 28</p>
     <nav class="socials" aria-label="حساباتنا">
-      <a href="https://www.tiktok.com/@laqta.store30" target="_blank" rel="noopener">تيك توك</a>
-      <a href="https://www.youtube.com/@laqta.odd1" target="_blank" rel="noopener">يوتيوب</a>
-      <a href="https://www.instagram.com/laqta.odd" target="_blank" rel="noopener">انستقرام</a>
-      <a href="https://www.snapchat.com/add/laqta.odd" target="_blank" rel="noopener">سناب</a>
+      <a href="https://www.tiktok.com/@laqta.store30" target="_blank" rel="noopener" data-t="tiktok">تيك توك</a>
+      <a href="https://www.youtube.com/@laqta.odd1" target="_blank" rel="noopener" data-t="youtube">يوتيوب</a>
+      <a href="https://www.instagram.com/laqta.odd" target="_blank" rel="noopener" data-t="instagram">انستقرام</a>
+      <a href="https://www.snapchat.com/add/laqta.odd" target="_blank" rel="noopener" data-t="snap">سناب</a>
     </nav>
     <button type="button" id="langbtn" class="langbtn" lang="en">English</button>
   </div>
@@ -295,13 +305,13 @@ html[lang=en] .code-hint{direction:ltr}
         <span class="step"><b>3</b> <span data-t="s3">اطلبه من المتجر</span></span>
       </div>
       <div class="hero-stats">
-        <div class="stat"><div class="n" id="st-n">0</div><div class="l" data-t="stN">منتج</div></div>
-        <div class="stat"><div class="n" id="st-c">0</div><div class="l" data-t="stC">قسم</div></div>
-        <div class="stat" id="st-new-wrap"><div class="n" id="st-new">0</div><div class="l" data-t="stNew">جديد</div></div>
+        <div class="stat"><div class="n" id="st-n">40</div><div class="l" data-t="stN">منتج</div></div>
+        <div class="stat"><div class="n" id="st-c">9</div><div class="l" data-t="stC">قسم</div></div>
+        <div class="stat" id="st-new-wrap"><div class="n" id="st-new">13</div><div class="l" data-t="stNew">جديد</div></div>
       </div>
     </div>
     <a class="feature" id="feature" href="#p28">
-      <img src="img/laqta-28.jpg" alt="ميدالية Rhinokey الذكية">
+      <img src="img/laqta-28.jpg" alt="ميدالية Rhinokey الذكية" width="120" height="120">
       <div>
         <div class="fk" data-t="fk">لقطة الأسبوع</div>
         <div class="ft" data-t="ft">ميدالية Rhinokey الذكية</div>
@@ -321,7 +331,7 @@ html[lang=en] .code-hint{direction:ltr}
 
 <main class="section gutter" id="products">
   <div class="inner">
-    <div class="section-head"><h2 id="sec-title">كل المنتجات</h2><span class="count" id="sec-count"></span></div>
+    <div class="section-head"><h2 id="sec-title">كل المنتجات</h2><span class="count" id="sec-count"></span><a class="to-svc" href="/services/" data-t="navS">الخدمات الرقمية</a></div>
     <ul class="grid" id="list"></ul>
     <p class="empty" id="empty" hidden data-t="empty">ما لقينا منتج بهذا الاسم أو الرقم. جرب رقم المنتج اللي في الفيديو.</p>
   </div>
@@ -346,18 +356,18 @@ html[lang=en] .code-hint{direction:ltr}
   </div>
 </section>
 
-<!--pindex--><nav class="pindex gutter" aria-label="فهرس المنتجات"><div class="inner"><h2>فهرس منتجات لقطة</h2><ul><li><a href="/p/5/">الإصبع الآلي الذكي</a></li><li><a href="/p/27/">ميدالية Rhinokey التيتانيوم</a></li><li><a href="/p/28/">ميدالية Rhinokey الذكية</a></li><li><a href="/p/38/">الكوب اللي يحرك نفسه</a></li><li><a href="/p/44/">القمر الطائر</a></li><li><a href="/p/51/">مغذي الطيور بكاميرا ذكية</a></li><li><a href="/p/54/">لمبة الرمل المتحرك</a></li><li><a href="/p/55/">مرآة اللانهاية</a></li><li><a href="/p/56/">بندول الفوضى</a></li><li><a href="/p/57/">صندوق الختم الذكي</a></li><li><a href="/p/58/">فيل فلكس المغناطيسي</a></li><li><a href="/p/59/">حصى المغناطيس</a></li><li><a href="/p/60/">مخدة القيلولة الطارئة</a></li><li><a href="/p/62/">أصيص النبتة الطايرة</a></li><li><a href="/p/63/">سماعة السائل اللي يرقص</a></li><li><a href="/p/65/">سماعة الموزة</a></li><li><a href="/p/66/">المخلل اللي يغني</a></li><li><a href="/p/67/">التنين اللي ينظف المايكرويف</a></li><li><a href="/p/68/">سماعة الصحن الطاير</a></li><li><a href="/p/69/">بطانية التورتيا</a></li><li><a href="/p/70/">رجال الهوا الراقصين</a></li><li><a href="/p/71/">ناسخ الأشكال</a></li><li><a href="/p/72/">المسطرة اللي تقيس المعوج</a></li><li><a href="/p/73/">المتر الرقمي بالليزر</a></li><li><a href="/p/75/">يونيكورن الشاي</a></li><li><a href="/p/76/">الراي المعدني الميكانيكي</a></li><li><a href="/p/77/">ساحر القدر</a></li><li><a href="/p/79/">مدفع الهواء ايرزوكا</a></li><li><a href="/p/80/">بروجكتر المجرة بسماعة بلوتوث</a></li><li><a href="/p/85/">منفاخ هواء WOLFBOX MF50 اللاسلكي</a></li><li><a href="/p/89/">مروحة PANTASY الريترو من مكعبات التركيب</a></li><li><a href="/p/90/">قفازات بكشاف LED</a></li><li><a href="/p/96/">ميدالية ناقل الحركة اليدوي بست سرعات</a></li><li><a href="/p/98/">مصيدة الذباب الكهربائية الأوتوماتيكية</a></li><li><a href="/p/99/">ساعة اليد الثنائية LED</a></li><li><a href="/p/100/">مدفئ الجيب بلوتونيوم</a></li><li><a href="/p/101/">مجسم Book Nook للحديقة اليابانية</a></li><li><a href="/p/102/">جهاز تغليف الأحذية</a></li><li><a href="/p/103/">عصا بطاقة المواقف</a></li><li><a href="/p/104/">المحراك اللي يوقف في القدر</a></li></ul></div></nav><!--/pindex-->
+<!--pindex--><nav class="pindex gutter" aria-label="فهرس المنتجات"><div class="inner"><h2 data-t="pindex">فهرس منتجات لقطة</h2><ul><li><a href="/p/5/">الإصبع الآلي الذكي</a></li><li><a href="/p/27/">ميدالية Rhinokey التيتانيوم</a></li><li><a href="/p/28/">ميدالية Rhinokey الذكية</a></li><li><a href="/p/38/">الكوب اللي يحرك نفسه</a></li><li><a href="/p/44/">القمر الطائر</a></li><li><a href="/p/51/">مغذي الطيور بكاميرا ذكية</a></li><li><a href="/p/54/">لمبة الرمل المتحرك</a></li><li><a href="/p/55/">مرآة اللانهاية</a></li><li><a href="/p/56/">بندول الفوضى</a></li><li><a href="/p/57/">صندوق الختم الذكي</a></li><li><a href="/p/58/">فيل فلكس المغناطيسي</a></li><li><a href="/p/59/">حصى المغناطيس</a></li><li><a href="/p/60/">مخدة القيلولة الطارئة</a></li><li><a href="/p/62/">أصيص النبتة الطايرة</a></li><li><a href="/p/63/">سماعة السائل اللي يرقص</a></li><li><a href="/p/65/">سماعة الموزة</a></li><li><a href="/p/66/">المخلل اللي يغني</a></li><li><a href="/p/67/">التنين اللي ينظف المايكرويف</a></li><li><a href="/p/68/">سماعة الصحن الطاير</a></li><li><a href="/p/69/">بطانية التورتيا</a></li><li><a href="/p/70/">رجال الهوا الراقصين</a></li><li><a href="/p/71/">ناسخ الأشكال</a></li><li><a href="/p/72/">المسطرة اللي تقيس المعوج</a></li><li><a href="/p/73/">المتر الرقمي بالليزر</a></li><li><a href="/p/75/">يونيكورن الشاي</a></li><li><a href="/p/76/">الراي المعدني الميكانيكي</a></li><li><a href="/p/77/">ساحر القدر</a></li><li><a href="/p/79/">مدفع الهواء ايرزوكا</a></li><li><a href="/p/80/">بروجكتر المجرة بسماعة بلوتوث</a></li><li><a href="/p/85/">منفاخ هواء WOLFBOX MF50 اللاسلكي</a></li><li><a href="/p/89/">مروحة PANTASY الريترو من مكعبات التركيب</a></li><li><a href="/p/90/">قفازات بكشاف LED</a></li><li><a href="/p/96/">ميدالية ناقل الحركة اليدوي بست سرعات</a></li><li><a href="/p/98/">مصيدة الذباب الكهربائية الأوتوماتيكية</a></li><li><a href="/p/99/">ساعة اليد الثنائية LED</a></li><li><a href="/p/100/">مدفئ الجيب بلوتونيوم</a></li><li><a href="/p/101/">مجسم Book Nook للحديقة اليابانية</a></li><li><a href="/p/102/">جهاز تغليف الأحذية</a></li><li><a href="/p/103/">عصا بطاقة المواقف</a></li><li><a href="/p/104/">المحراك اللي يوقف في القدر</a></li></ul></div></nav><!--/pindex-->
 <footer class="gutter">
   <div class="inner">
     <div class="brandline"><span>لقطة</span><span style="color:var(--muted);font-weight:400;direction:ltr">laqtaodd.com</span></div>
     <div class="links">
-      <a href="/services/" style="background:#FFC400;color:#1B1A14;border-color:#FFC400">منتجات وخدمات لقطة الرقمية</a>
-      <a href="https://www.tiktok.com/@laqta.store30" target="_blank" rel="noopener">تيك توك</a>
-      <a href="https://www.youtube.com/@laqta.odd1" target="_blank" rel="noopener">يوتيوب</a>
-      <a href="https://www.instagram.com/laqta.odd" target="_blank" rel="noopener">انستقرام</a>
-      <a href="https://www.snapchat.com/add/laqta.odd" target="_blank" rel="noopener">سناب شات</a>
-      <a href="https://www.facebook.com/profile.php?id=61597214606297" target="_blank" rel="noopener">فيسبوك</a>
-      <a href="https://medium.com/@laqta.odd" target="_blank" rel="noopener">ميديم</a>
+      <a href="/services/" style="background:#FFC400;color:#1B1A14;border-color:#FFC400" data-t="svcFull">منتجات وخدمات لقطة الرقمية</a>
+      <a href="https://www.tiktok.com/@laqta.store30" target="_blank" rel="noopener" data-t="tiktok">تيك توك</a>
+      <a href="https://www.youtube.com/@laqta.odd1" target="_blank" rel="noopener" data-t="youtube">يوتيوب</a>
+      <a href="https://www.instagram.com/laqta.odd" target="_blank" rel="noopener" data-t="instagram">انستقرام</a>
+      <a href="https://www.snapchat.com/add/laqta.odd" target="_blank" rel="noopener" data-t="snapchat">سناب شات</a>
+      <a href="https://www.facebook.com/profile.php?id=61597214606297" target="_blank" rel="noopener" data-t="facebook">فيسبوك</a>
+      <a href="https://medium.com/@laqta.odd" target="_blank" rel="noopener" data-t="medium">ميديم</a>
       <a href="/privacy/" data-t="privacy">الخصوصية</a>
     </div>
     <span data-t="f1" id="f1">الأسعار والتوفر يحددها المتجر نفسه وتتغير بدون إشعار.</span>
@@ -426,10 +436,16 @@ const VIDEOS = {1:"P02FXF6cJg4",2:"K4xWyBjZoPE",3:"r_WItLHnvjY",5:"SFdaJRstCYw",
   31:"https://cdn.shopify.com/videos/c/vp/fecec78f720e429eb37d3c469359624a/fecec78f720e429eb37d3c469359624a.SD-480p-0.9Mbps-48915624.mp4"};
 PRODUCTS.forEach(p => { const v = VIDEOS[p.n]; if (v) { if (v.startsWith("http")) p.mp4 = v; else p.yt = v; } });
 PRODUCTS.forEach(p => { if (p.n === 31 && !p.img) p.img = "https://cdn.shopify.com/s/files/1/0284/4517/9952/files/RK-Charger13-1-_1.webp?v=1782375747&width=400"; });
+/* Popularity hook for «وصل حديثا» and «لقطة الاسبوع».
+   Fill keys with product numbers and values with real GA4 counts
+   (page views of /p/N/ or store_click item_id). Leave empty until those
+   numbers exist. Do not invent counts. Example after data exists: {28: 40, 80: 22} */
+const POPULARITY = {};
 /* ============================================================ */
 
 const T = {
-  search:{ar:"ابحث عن منتج", en:"Search for a product"},
+  search:{ar:"ابحث برقم المنتج، مثلا: 28", en:"Search by product number, e.g. 28"},
+  searchHint:{ar:"اكتب رقم المنتج اللي في الفيديو، مثلا: 28", en:"Type the product number from the video, e.g. 28"},
   searchBtn:{ar:"بحث", en:"Search"},
   kicker:{ar:"منتجات غريبة ومفيدة نلقطها لك", en:"Odd and useful products, picked for you"},
   h1:{ar:"أغرب المنتجات <em>وأنفعها</em> في مكان واحد", en:"The weirdest and <em>most useful</em> products in one place"},
@@ -441,7 +457,7 @@ const T = {
   s3:{ar:"اطلبه من المتجر", en:"Order it from the store"},
   stN:{ar:"منتج", en:"products"}, stC:{ar:"قسم", en:"categories"}, stNew:{ar:"جديد", en:"new"},
   fk:{ar:"لقطة الأسبوع", en:"Find of the week"},
-  ft:{ar:"ميدالية Rhinokey الذكية", en:"Rhinokey Smart Keychain"},
+  ft:{ar:"ميدالية Rhinokey الذكية", en:"Rhinokey Smart"},
   fd:{ar:"ترتب مفاتيحك في قطعة وحدة وتتبعها من الجوال إذا ضاعت.", en:"Keeps all your keys in one piece and tracks them from your phone."},
   fb:{ar:"شوف التفاصيل", en:"See details"},
   newTitle:{ar:"وصل حديثا", en:"Just arrived"},
@@ -462,6 +478,8 @@ f3:{ar:"لقطة Laqta، متجر عمولة سعودي، صاحبه حمد ال
   soon:{ar:"الصورة قريبا", en:"Photo soon"},
   top:{ar:"من الأكثر مشاهدة", en:"Most viewed"},
   rateOf:{ar:" من 5 على أمازون", en:" out of 5 on Amazon"},
+  rateCount:{ar:" تقييم", en:" ratings"},
+  affCard:{ar:"رابط عمولة: نكسب نسبة بسيطة من المتجر لو اشتريت، وانت تدفع نفس السعر.", en:"Affiliate link: we earn a small commission if you buy, and you pay the same price."},
   approx:{ar:"تقريبا", en:"about"}, sar:{ar:" ر.س", en:" SAR"},
   shipNote:{ar:"الشحن يحسبه المتجر", en:"The store calculates shipping"},
   shipAz:{ar:"توصيل داخل السعودية", en:"Ships within Saudi Arabia"},
@@ -480,7 +498,16 @@ f3:{ar:"لقطة Laqta، متجر عمولة سعودي، صاحبه حمد ال
   sitesAi:{ar:"أدوات ذكاء اصطناعي", en:"AI tools"},
   sitesStores:{ar:"متاجر", en:"Stores"},
   tryIt:{ar:"جرب الموقع", en:"Try it"},
-  watchVid:{ar:"شوف الفيديو", en:"Watch the video"}
+  watchVid:{ar:"شفت الفيديو؟", en:"Saw the video?"},
+  tiktok:{ar:"تيك توك", en:"TikTok"},
+  youtube:{ar:"يوتيوب", en:"YouTube"},
+  instagram:{ar:"انستقرام", en:"Instagram"},
+  snap:{ar:"سناب", en:"Snapchat"},
+  snapchat:{ar:"سناب شات", en:"Snapchat"},
+  facebook:{ar:"فيسبوك", en:"Facebook"},
+  medium:{ar:"ميديم", en:"Medium"},
+  svcFull:{ar:"منتجات وخدمات لقطة الرقمية", en:"Laqta Digital Products and Services"},
+  pindex:{ar:"فهرس منتجات لقطة", en:"Laqta product index"}
 };
 /* ===== مواقع غريبة ومفيدة. لما يتقبل حمد في برنامج العمولة، يتغير الرابط هنا لرابط العمولة ===== */
 const SITES = [
@@ -519,9 +546,16 @@ function applyStatic(){
   document.querySelectorAll("[data-t]").forEach(e => e.textContent = t(e.dataset.t));
   document.querySelectorAll("[data-h]").forEach(e => e.innerHTML = t(e.dataset.h));
   document.querySelectorAll("[data-ph]").forEach(e => e.placeholder = t(e.dataset.ph));
+  const q = document.getElementById("q"); if (q) q.setAttribute("aria-label", t("search"));
   document.getElementById("langbtn").textContent = t("langBtn");
   document.getElementById("langbtn").lang = LANG === "en" ? "ar" : "en";
   document.title = LANG === "en" ? "Laqta, the weirdest and most useful products" : "لقطة أغرب المنتجات وأنفعها";
+  const idx = document.querySelector(".pindex");
+  if (idx) idx.querySelectorAll("a").forEach(a => {
+    const m = (a.getAttribute("href") || "").match(/\/p\/(\d+)\//);
+    const p = m && PRODUCTS.find(x => x.n === +m[1]);
+    if (p) a.textContent = pName(p);
+  });
   const t1 = document.getElementById("t1d"); if (t1) t1.textContent = t("t1d");
   const f1 = document.getElementById("f1"); if (f1) f1.textContent = t("f1");
   const w = document.getElementById("wwlink");
@@ -566,12 +600,29 @@ function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.c
 function stars(r){ const full = Math.round(r); return "★".repeat(full) + "☆".repeat(5 - full); }
 
 /* rail of new products */
+const pop = n => POPULARITY[n] || 0;
+const hasPop = () => LIVE.some(p => pop(p.n) > 0);
+function featuredProduct(){
+  if (hasPop()) return LIVE.slice().sort((a, b) => pop(b.n) - pop(a.n) || b.n - a.n)[0];
+  return LIVE.find(p => p.deal) || LIVE.find(p => p.n === 28) || LIVE[0];
+}
+function applyFeature(){
+  const p = featuredProduct();
+  const box = document.getElementById("feature");
+  if (!box || !p) return;
+  box.href = "#p" + p.n;
+  const img = box.querySelector("img");
+  if (img && p.img) { img.src = p.img; img.alt = pName(p); img.width = 120; img.height = 120; }
+  const ft = box.querySelector(".ft"); if (ft) ft.textContent = pName(p);
+  const fd = box.querySelector(".fd"); if (fd) fd.textContent = LANG === "en" ? (p.de || p.d) : p.d;
+}
 const rail = document.getElementById("rail");
 function buildRail(){
 rail.textContent = "";
-LIVE.filter(isNew).sort((a, b) => (b.added || "").localeCompare(a.added || "") || b.n - a.n).forEach(p => {
+LIVE.filter(isNew).sort((a, b) => pop(b.n) - pop(a.n) || (b.added || "").localeCompare(a.added || "") || b.n - a.n).forEach(p => {
   const a = el("a", "mini"); a.href = "#p" + p.n;
-  const img = el("img"); img.src = p.img; img.alt = pName(p); img.loading = "lazy"; a.appendChild(img);
+  const img = el("img"); img.src = p.img; img.alt = pName(p); img.loading = "lazy"; img.width = 140; img.height = 110; img.decoding = "async"; a.appendChild(img);
+  a.appendChild(el("span", "np", t("num") + " " + (LANG === "en" ? p.n : toAr(p.n))));
   a.appendChild(el("b", "", pName(p)));
   if (p.price) a.appendChild(el("span", "", LANG === "en" ? "$" + usd(p.price) : p.price + t("sar")));
   a.onclick = e => { e.preventDefault(); cat = "ALL"; tabsEl.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-pressed", x.dataset.k === cat)); document.getElementById("q").value = ""; render(); const tg = document.getElementById("p" + p.n); if (tg) tg.scrollIntoView({behavior:"smooth", block:"center"}); };
@@ -592,17 +643,18 @@ function render(){
   shown.forEach(p => {
     const li = el("li", "card"); li.id = "p" + p.n;
     const media = el("div", "media");
-    if (p.img) { const img = el("img"); img.src = p.img; img.alt = pName(p); img.loading = "lazy"; media.appendChild(img); }
+    if (p.img) { const img = el("img"); img.src = p.img; img.alt = pName(p); img.loading = "lazy"; img.width = 400; img.height = 400; img.decoding = "async"; media.appendChild(img); }
     else { const ph = el("div", "ph"); ph.appendChild(el("span", "ph-k", "RHINOKEY")); ph.appendChild(el("span", "ph-t", p.en)); ph.appendChild(el("span", "ph-s", t("soon"))); media.appendChild(ph); }
     const code = el("span", "code"); code.innerHTML = "<small>" + t("num") + "</small>" + (LANG === "en" ? p.n : toAr(p.n)); media.appendChild(code);
     if (isNew(p)) media.appendChild(el("span", "flag new", t("isnew")));
     else if (p.deal) media.appendChild(el("span", "flag deal", t("top")));
     const body = el("div", "body");
+    body.appendChild(el("div", "pnum", t("num") + " " + (LANG === "en" ? p.n : toAr(p.n))));
     body.appendChild(el("div", "cat", catLabel(p.cat) + " · " + storeLabel(p.store)));
     const ht = el("h3", "title"); const ha = el("a", "", pName(p)); ha.href = "/p/" + p.n + "/"; ht.appendChild(ha); body.appendChild(ht);
     body.appendChild(el("div", "en", LANG === "en" ? p.ar : p.en));
     body.appendChild(el("p", "desc", LANG === "en" ? (p.de || p.d) : p.d));
-    if (showRating(p)) { const s = el("div", "stars"); s.appendChild(el("b", "", stars(p.rating))); s.appendChild(el("span", "", p.rating.toFixed(1) + t("rateOf"))); body.appendChild(s); }
+    if (showRating(p)) { const s = el("div", "stars"); s.appendChild(el("b", "", stars(p.rating))); s.appendChild(el("span", "", p.rating.toFixed(1) + t("rateOf") + (p.ratingCount ? " (" + p.ratingCount + t("rateCount") + ")" : ""))); body.appendChild(s); }
     const pr = el("div", "pricerow");
     if (p.price) { const pe = el("span", "price"); pe.innerHTML = "<small>" + t("approx") + "</small>" + (LANG === "en" ? "$" + usd(p.price) : p.price + t("sar")); pr.appendChild(pe); body.appendChild(pr); body.appendChild(el("span", "ship", t("shipNote"))); }
     else body.appendChild(pr);
@@ -614,6 +666,7 @@ function render(){
     if (p.link) btns.appendChild(mk(p.link, "", t("buyFrom") + storeLabel(p.store)));
     if (p.yt || p.mp4) { const va = el("a", "btn alt", t("watchVid")); va.href = "/p/" + p.n + "/#video"; btns.appendChild(va); }
     body.appendChild(btns);
+    body.appendChild(el("p", "aff", t("affCard")));
     li.append(media, body);
     list.appendChild(li);
   });
@@ -627,7 +680,7 @@ function setLang(l){
   try { localStorage.setItem("laqta-lang", l); } catch (e) {}
   const u = new URL(location.href); if (l === "en") u.searchParams.set("lang", "en"); else u.searchParams.delete("lang");
   try { history.replaceState(null, "", u); } catch (e) {}
-  applyStatic(); buildTabs(); buildRail(); render(); buildSites();
+  applyStatic(); applyFeature(); buildTabs(); buildRail(); render(); buildSites();
 }
 document.getElementById("langbtn").addEventListener("click", () => setLang(LANG === "en" ? "ar" : "en"));
 function buildSites(){
@@ -637,11 +690,11 @@ function buildSites(){
     const isStore = x.tag.en === "Store";
     const li = el("li", isStore ? "site store" : "site");
     if (isStore && x.img) {
-      const im = el("img", "tile"); im.src = x.img; im.alt = x.name; im.loading = "lazy";
+      const im = el("img", "tile"); im.src = x.img; im.alt = x.name; im.loading = "lazy"; im.width = 168; im.height = 44; im.decoding = "async";
       li.appendChild(im);
     } else if (x.yt) {
       const vb = el("button", "svid"); vb.type = "button"; vb.setAttribute("aria-label", t("watchVid") + " " + x.name);
-      const im = el("img"); im.src = "https://i.ytimg.com/vi/" + x.yt + "/hqdefault.jpg"; im.alt = x.name; im.loading = "lazy";
+      const im = el("img"); im.src = "https://i.ytimg.com/vi/" + x.yt + "/hqdefault.jpg"; im.alt = x.name; im.loading = "lazy"; im.width = 480; im.height = 360; im.decoding = "async";
       vb.appendChild(im); vb.appendChild(el("span", "play", "▶"));
       vb.addEventListener("click", () => {
         const f = document.createElement("iframe");
@@ -658,7 +711,7 @@ function buildSites(){
     li.appendChild(a); (isStore ? stores : ai).appendChild(li);
   });
 }
-applyStatic(); buildTabs(); buildRail(); render(); buildSites();
+applyStatic(); applyFeature(); buildTabs(); buildRail(); render(); buildSites();
 const GOOGLE_ADS_STORE_SEND_TO = "";
 document.addEventListener("click", function (e) {
   const a = e.target.closest && e.target.closest("a[data-store-click]");
