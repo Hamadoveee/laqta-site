@@ -13,7 +13,6 @@ SOCIAL = [
     ("يوتيوب", "https://www.youtube.com/@laqta.odd1"),
     ("انستقرام", "https://www.instagram.com/laqta.odd"),
     ("سناب شات", "https://www.snapchat.com/add/laqta.odd"),
-    ("فيسبوك", "https://www.facebook.com/profile.php?id=61597214606297"),
     ("ميديم", "https://medium.com/@laqta.odd"),
 ]
 STORE_BTN = {"amazon": "اشتر من أمازون السعودية",
