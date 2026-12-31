@@ -28,10 +28,7 @@ DEAD = [
     {"n": 15, "ar": "بيانو PLIAVO القابل للطي", "en": "PLIAVO Folding Piano", "cat": "ترفيه وهوايات", "img": "img/laqta-15.jpg", "yt": "OtUwXpxDM7Y"},
     {"n": 33, "ar": "شاشات TobenONE الثلاث اللاسلكية", "en": "TobenONE Triple-Screen Display", "cat": "تقنية وذكية", "img": "img/laqta-33.jpg"},
     {"n": 39, "ar": "الولاعة الكهربائية بدون لهب", "en": "Arc Lighter", "cat": "عدة وأدوات", "img": "img/laqta-39.jpg", "yt": "bjP2dYBPfZA"},
-    {"n": 52, "ar": "لمبة الإعصار", "en": "Tornado Lamp", "cat": "ديكور وإضاءة", "img": "img/laqta-52.jpg", "yt": "jFBO1zahEM8"},
-    {"n": 53, "ar": "كرة البلازما", "en": "Plasma Ball Lamp", "cat": "ديكور وإضاءة", "img": "img/laqta-53.jpg", "yt": "jgAGfrR1Hrc"},
     {"n": 64, "ar": "مكعب الثلج اللي ينعصر", "en": "NeeDoh Nice Cube", "cat": "ترفيه وهوايات", "img": "https://m.media-amazon.com/images/I/51xTKz9g3+L._AC_SL400_.jpg", "yt": "8LUEBVvjLfg"},
-    {"n": 74, "ar": "زر بلا بلا", "en": "Blah Blah! Button", "cat": "ترفيه وهوايات", "img": "img/laqta-74.jpg", "yt": "ZjPDUMCKW2E"},
     {"n": 78, "ar": "مبخرة الجيب", "en": "Green Lion Pocket Bakhour Burner", "cat": "البيت والمطبخ", "img": "https://m.media-amazon.com/images/I/71Vkg4TShIL._AC_SL400_.jpg", "yt": "MB-vx46Z0Bs"},
 ]
 E = html.escape
