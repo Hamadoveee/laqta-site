@@ -192,6 +192,9 @@ footer .inner{padding-block:22px 36px;display:flex;flex-direction:column;gap:8px
 footer .brandline{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600;font-size:14px}
 footer .links{display:flex;flex-wrap:wrap;gap:8px}
 footer .links a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--surface);color:var(--ink)}
+.disclose-foot{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;line-height:1.7;color:#243330}
+.disclose-foot p{margin:0}
+.disclose-foot .assoc{direction:ltr;text-align:start;margin-top:4px}
 
 @media (min-width:721px){
   .rail{grid-template-columns:repeat(6,minmax(0,1fr))}
@@ -376,6 +379,10 @@ html[lang=en] .code-hint{direction:ltr}
       <div><span data-t="f3">لقطة Laqta، متجر عمولة سعودي، صاحبه حمد الجبرين، الخبر، المملكة العربية السعودية</span></div>
       <div style="direction:ltr;text-align:left;display:inline-block">Laqta laqtaodd.com &middot; Owner: Hamad Al Jebreen &middot; Al Khobar, Saudi Arabia &middot; <a href="mailto:info@laqtaodd.com">info@laqtaodd.com</a> &middot; <a href="https://wa.me/966508250801">+966 50 825 0801</a></div>
     </div>
+    <div class="disclose-foot" id="disclose-foot">
+      <p data-t="affFoot1">بعض الروابط في الموقع روابط عموله، وممكن ناخذ عموله من مشترياتك بدون اي زياده عليك.</p>
+      <p class="assoc">As an Amazon Associate we earn from qualifying purchases.</p>
+    </div>
   </div>
 </footer>
 
@@ -480,6 +487,7 @@ f3:{ar:"لقطة Laqta، متجر عمولة سعودي، صاحبه حمد ال
   rateOf:{ar:" من 5 على أمازون", en:" out of 5 on Amazon"},
   rateCount:{ar:" تقييم", en:" ratings"},
   affCard:{ar:"رابط عمولة: نكسب نسبة بسيطة من المتجر لو اشتريت، وانت تدفع نفس السعر.", en:"Affiliate link: we earn a small commission if you buy, and you pay the same price."},
+  affFoot1:{ar:"بعض الروابط في الموقع روابط عموله، وممكن ناخذ عموله من مشترياتك بدون اي زياده عليك.", en:"Some links on this site are affiliate links, and we may earn a commission from your purchases at no extra cost to you."},
   approx:{ar:"تقريبا", en:"about"}, sar:{ar:" ر.س", en:" SAR"},
   shipNote:{ar:"الشحن يحسبه المتجر", en:"The store calculates shipping"},
   shipAz:{ar:"توصيل داخل السعودية", en:"Ships within Saudi Arabia"},
