@@ -19,6 +19,7 @@ STORE_BTN = {"amazon": "اشتر من أمازون السعودية",
              "gd": "اشتر من getDigital", "rhino": "اشتر من Rhinokey"}
 SHIP = {"amazon": "توصيل داخل السعودية",
         "gd": "الشحن يحسبه getDigital في السلة",
+        "getDigital": "الشحن يحسبه getDigital في السلة",
         "rhino": "الشحن والتوصيل يحددها Rhinokey عند الطلب",
         "MaviGadget": "الشحن والتوفر يحددها MaviGadget عند الطلب"}
 DEAD = [
@@ -85,7 +86,7 @@ if ".title a{" not in src:
 
 # 5. فهرس ثابت لكل المنتجات قبل الفوتر، مقروء بدون جافاسكربت
 links = "".join(f'<li><a href="/p/{p["n"]}/">{E(p["ar"])}</a></li>' for p in sorted(LIVE, key=lambda x: x["n"]))
-block = f'<!--pindex--><nav class="pindex gutter" aria-label="فهرس المنتجات"><div class="inner"><h2>فهرس منتجات لقطة</h2><ul>{links}</ul></div></nav><!--/pindex-->\n'
+block = f'<!--pindex--><nav class="pindex gutter" aria-label="فهرس المنتجات"><div class="inner"><h2 data-t="pindex">فهرس منتجات لقطة</h2><ul>{links}</ul></div></nav><!--/pindex-->\n'
 src = re.sub(r"<!--pindex-->.*?<!--/pindex-->\n?", "", src, flags=re.S)
 src = src.replace('<footer class="gutter">', block + '<footer class="gutter">', 1)
 open(idx_path, "w", encoding="utf8").write(src)
