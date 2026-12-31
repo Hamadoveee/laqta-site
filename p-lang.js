@@ -1,7 +1,7 @@
 /* English switch for product pages. Same choice as the home page: ?lang=en or localStorage "laqta-lang". */
 (function () {
   var CAT_EN = {"البيت والمطبخ":"Home and kitchen","تقنية وذكية":"Smart tech","ديكور وإضاءة":"Decor and lighting","ميداليات وتتبع":"Keychains and trackers","صحة وعناية":"Health and care","عدة وأدوات":"Tools","السيارة والمكتب":"Car and desk","إكسسوارات":"Accessories","ترفيه وهوايات":"Fun and hobbies"};
-  var STORE_EN = {"أمازون السعودية":"Amazon Saudi Arabia","MaviGadget":"MaviGadget","getDigital":"getDigital","Rhinokey":"Rhinokey"};
+  var STORE_EN = {"أمازون السعودية":"Amazon Saudi Arabia","MaviGadget":"MaviGadget","getDigital":"getDigital","Rhinokey":"Rhinokey","REXO":"REXO"};
   var UI = {
     all: {ar:"كل المنتجات", en:"All products"},
     services: {ar:"الخدمات الرقمية", en:"Digital Services"},
@@ -48,7 +48,7 @@
   function t(k, lang) { return UI[k][lang]; }
   function catLabel(c, lang) { return lang === "en" ? (CAT_EN[c] || c) : c; }
   function storeLabel(s, lang) { return lang === "en" ? (STORE_EN[s] || s) : s; }
-  function usd(sar) { return Math.round(sar / 3.75); }
+  function usd(sar) { var v = sar / 3.75; var r = Math.round(v); return r === 0 ? v.toFixed(2) : r; }
 
   function buyLabel(store, lang) {
     if (store === "أمازون السعودية") return t("buyAz", lang);
