@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-31T14:51:11.638Z",
-  "count": 55,
+  "updated_at": "2026-12-31T15:05:36.896Z",
+  "count": 50,
   "products": [
     {
       "id": 5,
@@ -1355,126 +1355,6 @@
       "product_url": "https://laqtaodd.com/p/114/",
       "store": "REXO",
       "category": "إكسسوارات",
-      "is_new": true
-    },
-    {
-      "id": 115,
-      "name": {
-        "ar": "ساوند ريسر إكس لصوت المحرك",
-        "en": "SoundRacer X"
-      },
-      "description": {
-        "ar": "تشبكه في ولاعة السيارة ويطلع صوت محرك رياضي من سماعات السيارة كل ما تضغط الدواسة. ما يناسب السيارات الهايبرد ولا الكهربائية، للبنزين والديزل بس.",
-        "en": "Plug it into the car lighter socket and it plays a sporty engine sound through the car speakers as you press the pedal. Not suitable for hybrid or electric cars, petrol and diesel only."
-      },
-      "price": {
-        "amount": 217.84,
-        "currency": "SAR"
-      },
-      "images": [
-        "https://laqtaodd.com/img/laqta-115.jpg"
-      ],
-      "videos": [],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fsoundracer-x",
-      "product_url": "https://laqtaodd.com/p/115/",
-      "store": "getDigital",
-      "category": "السيارة والمكتب",
-      "is_new": true
-    },
-    {
-      "id": 116,
-      "name": {
-        "ar": "مشبك شعر كليبا بلاكفين مع أداة صغيرة",
-        "en": "Clippa Blackfin Hair Clip with Mini Tool"
-      },
-      "description": {
-        "ar": "مشبك شعر أسود، وهو بعد فتاحة علب ومفك ومبرد ومسطرة. أطرافه حادة، خلّه بعيد عن الأطفال.",
-        "en": "A hair clip that is also a bottle opener, screwdriver, file and ruler. Sharp edges, keep away from children."
-      },
-      "price": {
-        "amount": 27.55,
-        "currency": "SAR"
-      },
-      "images": [
-        "https://laqtaodd.com/img/laqta-116.jpg"
-      ],
-      "videos": [],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fclippa-blackfin-haarspange-mit-mini-werkzeug",
-      "product_url": "https://laqtaodd.com/p/116/",
-      "store": "getDigital",
-      "category": "إكسسوارات",
-      "is_new": true
-    },
-    {
-      "id": 117,
-      "name": {
-        "ar": "لوح طي التيشيرت",
-        "en": "T-shirt Folding Board"
-      },
-      "description": {
-        "ar": "لوح تطوي عليه التيشيرت بثلاث قلبات ويطلع مرتب مثل المحلات.",
-        "en": "A folding board that folds shirts neatly like a shop in three flips."
-      },
-      "price": {
-        "amount": 43.41,
-        "currency": "SAR"
-      },
-      "images": [
-        "https://laqtaodd.com/img/laqta-117.jpg"
-      ],
-      "videos": [],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fwaeschefalter-aus-the-big-bang-theory",
-      "product_url": "https://laqtaodd.com/p/117/",
-      "store": "getDigital",
-      "category": "البيت والمطبخ",
-      "is_new": true
-    },
-    {
-      "id": 118,
-      "name": {
-        "ar": "لمبة تنبيهات USB بلينك 1",
-        "en": "blink(1) mk3 USB Notification Light"
-      },
-      "description": {
-        "ar": "لمبة USB صغيرة للكمبيوتر، تعطي كل تنبيه لون خاص فيه.",
-        "en": "A small USB light for the computer. Give each alert its own colour."
-      },
-      "price": {
-        "amount": 142.52,
-        "currency": "SAR"
-      },
-      "images": [
-        "https://laqtaodd.com/img/laqta-118.jpg"
-      ],
-      "videos": [],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Fblink1-mk3",
-      "product_url": "https://laqtaodd.com/p/118/",
-      "store": "getDigital",
-      "category": "تقنية وذكية",
-      "is_new": true
-    },
-    {
-      "id": 119,
-      "name": {
-        "ar": "مجسات أخطبوط لأصيص الزرع",
-        "en": "Octopus Tentacles Flower Pot Decoration"
-      },
-      "description": {
-        "ar": "سبع مجسات تغرزها في التراب ويصير الأصيص كأنه مخلوق طالع منه. الأصيص والنبتة مو مشمولة.",
-        "en": "Seven tentacles you push into the soil so the pot looks like a creature is climbing out. Pot and plant not included."
-      },
-      "price": {
-        "amount": 79.09,
-        "currency": "SAR"
-      },
-      "images": [
-        "https://laqtaodd.com/img/laqta-119.jpg"
-      ],
-      "videos": [],
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=14854&awinaffid=1092819&ued=https%3A%2F%2Fwww.getdigital.de%2Fen%2Fproducts%2Ftentakel-blumentopf-deko",
-      "product_url": "https://laqtaodd.com/p/119/",
-      "store": "getDigital",
-      "category": "ديكور وإضاءة",
       "is_new": true
     }
   ]
