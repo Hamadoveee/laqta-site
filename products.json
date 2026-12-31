@@ -1,8 +1,8 @@
 {
   "site": "https://laqtaodd.com",
   "name": "Laqta لقطة",
-  "updated_at": "2026-12-30T17:48:59.846Z",
-  "count": 40,
+  "updated_at": "2026-12-31T07:32:08.829Z",
+  "count": 50,
   "products": [
     {
       "id": 5,
@@ -1115,6 +1115,246 @@
       "store": "أمازون السعودية",
       "category": "البيت والمطبخ",
       "rating": 3.8,
+      "is_new": true
+    },
+    {
+      "id": 105,
+      "name": {
+        "ar": "قطاعة خضروات بشفرات متعددة",
+        "en": "Multi-Blade Vegetable Slicer"
+      },
+      "description": {
+        "ar": "قطاعة يدوية للخضار والفواكه فيها 4 شفرات ستانلس ستيل تغيّرها حسب التقطيع، شرائح أو أصابع. معها واقي لليد وحافظة ترتب فيها الشفرات.",
+        "en": "A manual vegetable and fruit slicer with four interchangeable stainless steel blades for slices and strips. Comes with a hand guard and a blade storage case."
+      },
+      "price": {
+        "amount": 15,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-105.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%82%D8%B7%D8%A7%D8%B9%D8%A9-%D8%AE%D8%B6%D8%B1%D9%88%D8%A7%D8%AA-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/105/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 106,
+      "name": {
+        "ar": "ممسحة أرضيات مع بخاخ مدمج",
+        "en": "Integrated Spray Floor Mop"
+      },
+      "description": {
+        "ar": "ممسحة فيها بخاخ تعبيه موية أو منظف، ترش وتمسح بنفس الأداة بدون سطل. قطعة المايكروفايبر تنفك وتنغسل.",
+        "en": "A floor mop with a refillable sprayer for water or cleaner, so you spray and wipe with one tool and no bucket. The microfiber pad is removable and washable."
+      },
+      "price": {
+        "amount": 79,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-106.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%85%D9%85%D8%B3%D8%AD%D8%A9-3-%D9%81%D9%8A-1-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D9%81%D8%A7%D9%8A%D8%A8%D8%B1-%D8%A8%D8%A8%D8%AE%D8%A7%D8%AE-%D9%85%D8%AF%D9%85%D8%AC-%D8%A8%D9%85%D9%83%D9%86%D8%B3%D8%A9?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/106/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 107,
+      "name": {
+        "ar": "طقم قوالب سمبوسة ومعجنات",
+        "en": "Three-Piece Pastry and Samosa Molds"
+      },
+      "description": {
+        "ar": "3 قوالب بلاستيك تساعدك تشكّل السمبوسة والمعجنات بسرعة، وتقفل أطراف العجين عشان تبقى الحشوة داخله. سهلة التنظيف.",
+        "en": "Three plastic molds that help shape samosas and other pastries quickly and seal the edges to keep the filling inside. Easy to clean."
+      },
+      "price": {
+        "amount": 1.8,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-107.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D8%B5%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D9%86%D8%A7%D8%AA-%D8%B9%D8%AF%D8%AF-3-%D9%82%D8%B7%D8%B9?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/107/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 108,
+      "name": {
+        "ar": "مصفاة شعر لبالوعة الدش",
+        "en": "Shower Drain Hair Catcher"
+      },
+      "description": {
+        "ar": "حطها فوق بالوعة الدش بدون تركيب، تمسك الشعر وتخلي الموية تمر. بعدها ارفعها وشيل الشعر واشطفها.",
+        "en": "Place it over the shower drain without any installation. It catches hair while letting water through. Lift it off afterward to remove the hair and rinse it."
+      },
+      "price": {
+        "amount": 1.8,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-108.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%85%D8%B5%D9%81%D8%A7%D8%A9-%D8%A8%D8%A7%D9%84%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85-%D9%84%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%85%D8%A7%D9%85?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/108/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 109,
+      "name": {
+        "ar": "لاصق وجهين لتثبيت السجاد",
+        "en": "Double-Sided Carpet Grip Tape"
+      },
+      "description": {
+        "ar": "شريط لاصق من الوجهين يثبت السجادة ويقلل انزلاقها على الأرض. عرضه 25 مم وطوله 15 متر، وتقص منه على المقاس اللي تبيه.",
+        "en": "Double-sided adhesive tape that holds rugs in place and reduces slipping. It is 25 mm wide and 15 meters long, and you can cut it to size."
+      },
+      "price": {
+        "amount": 5,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-109.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%84%D8%B5%D9%82-%D8%A8%D9%88%D8%AC%D9%87%D9%8A%D9%86-%D9%84%D9%84%D8%B3%D8%AC%D8%A7%D8%AF%D8%A7%D8%AA-25-%D9%85%D9%85-15-%D9%85%D8%AA%D8%B1?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/109/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 110,
+      "name": {
+        "ar": "كيس حماية الأحذية للغسالة",
+        "en": "Washing Machine Shoe Laundry Bag"
+      },
+      "description": {
+        "ar": "حط فيه الأحذية أو الملابس الحساسة قبل تدخلها الغسالة. قماشه مقاوم للتمزق ويحميها من الخدوش أثناء الغسيل.",
+        "en": "Put shoes or delicate clothing in this bag before putting them in the washing machine. Its tear-resistant fabric protects them from scratches during the wash."
+      },
+      "price": {
+        "amount": 15,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-110.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%83%D9%8A%D8%B3-%D8%BA%D8%B3%D9%8A%D9%84-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%B0%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D9%8A?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/110/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 111,
+      "name": {
+        "ar": "فرشاة أرضيات وسحّابة موية",
+        "en": "2-in-1 Floor Scrub Brush and Squeegee"
+      },
+      "description": {
+        "ar": "جهة للفرك وجهة سيليكون تسحب فيها الموية، ورأسها يتحرك عشان توصل تحت الأسرّة والكنب. شعيراتها مصممة توصل للزوايا وفواصل البلاط.",
+        "en": "One side scrubs and the silicone side pulls away water. The movable head reaches under beds and sofas, and the bristles are designed for corners and tile grout."
+      },
+      "price": {
+        "amount": 22.08,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-111.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B5%D9%84-2-%D9%81%D9%8A-1-%D8%A8%D8%B1%D8%A3%D8%B3-%D9%85%D8%AA%D8%AD%D8%B1%D9%83-180?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/111/",
+      "store": "REXO",
+      "category": "البيت والمطبخ",
+      "is_new": true
+    },
+    {
+      "id": 112,
+      "name": {
+        "ar": "مثبتات أسلاك لاصقة، 4 قطع",
+        "en": "Adhesive Wall Cable Clips, 4 Pack"
+      },
+      "description": {
+        "ar": "4 مثبتات تلصقها على الجدار وتمسك أسلاك الشواحن والأجهزة، وترتبها بدون ما تثقب الجدار.",
+        "en": "Four clips that stick to the wall and hold charger and device cables, keeping wires tidy without drilling."
+      },
+      "price": {
+        "amount": 1.8,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-112.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%85%D8%AB%D8%A8%D8%AA%D8%A7%D8%AA-%D8%A3%D8%B3%D9%84%D8%A7%D9%83-%D8%AC%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D8%A7%D8%B5%D9%82%D8%A9-%D8%B1%D8%AA%D8%A8-%D8%A3%D8%B3%D9%84%D8%A7%D9%83%D9%83-%D8%A8%D8%AF%D9%88%D9%86-%D8%AD%D9%81%D8%B1-4-%D9%82%D8%B7%D8%B9?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/112/",
+      "store": "REXO",
+      "category": "السيارة والمكتب",
+      "is_new": true
+    },
+    {
+      "id": 113,
+      "name": {
+        "ar": "منظم طاولة للريموتات والجوال",
+        "en": "Stepped Desk and Remote Organizer"
+      },
+      "description": {
+        "ar": "منظم فيه 4 خانات متدرجة للريموتات والجوال والنظارة والأقلام، تحطه في الصالة أو على المكتب وكل غرض يبقى قدامك.",
+        "en": "An organizer with four stepped compartments for remotes, phones, glasses, and pens. Use it in the living room or on a desk to keep everything visible."
+      },
+      "price": {
+        "amount": 5,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-113.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%85%D9%86%D8%B8%D9%85-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D9%85%D8%AF%D8%B1%D8%AC-%D8%A8%D9%80%D9%A4-%D8%AE%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D9%84%D8%B1%D9%8A%D9%85%D9%88%D8%AA%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A3%D9%82%D9%84%D8%A7%D9%85?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/113/",
+      "store": "REXO",
+      "category": "السيارة والمكتب",
+      "is_new": true
+    },
+    {
+      "id": 114,
+      "name": {
+        "ar": "رول إزالة الوبر من الملابس",
+        "en": "Clothing Lint Roller with Handle"
+      },
+      "description": {
+        "ar": "مقبض معه 3 رولات لاصقة تشيل الوبر والغبار وشعر الحيوانات من الملابس والكنب، وتجهز ثيابك قبل تطلع.",
+        "en": "A handled roller with three adhesive rolls that removes lint, dust, and pet hair from clothes and sofas, getting your outfit ready before you go out."
+      },
+      "price": {
+        "amount": 6.44,
+        "currency": "SAR"
+      },
+      "images": [
+        "https://laqtaodd.com/img/laqta-114.jpg"
+      ],
+      "videos": [],
+      "affiliate_url": "https://rexo.sa/products/%D9%81%D8%B1%D8%B4%D8%A7%D8%A9-%D9%84%D8%A7%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%A8%D8%B1-%D9%85%D9%86-%D8%B4%D8%B9%D8%B1-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%84%D9%8A%D9%81%D8%A9?utm_campaign=aff&utm_source=GbVVw",
+      "product_url": "https://laqtaodd.com/p/114/",
+      "store": "REXO",
+      "category": "إكسسوارات",
       "is_new": true
     }
   ]
