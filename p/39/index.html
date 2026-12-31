@@ -12,7 +12,8 @@
 <style>:root{--bg:#FAF7F1;--surface:#fff;--ink:#14211F;--muted:#6B7572;--line:#E8E3D8;--brand:#0B6E5C;--brand-dark:#084F43;--gold:#F5C542;--font-display:"Changa","IBM Plex Sans Arabic",Tahoma,sans-serif;--font-body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.8;direction:rtl;text-align:right}
 a{color:inherit}.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:10px}
+header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:10px;flex-wrap:wrap}
+.navs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.mark{width:40px;height:40px;border-radius:12px;background:var(--brand);color:var(--gold);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:22px}
 .logo b{font-family:var(--font-display);font-size:24px;color:var(--brand-dark)}.home{font-size:14px;color:var(--muted)}
 .crumbs{font-size:13px;color:var(--muted);margin:16px 0 8px}.crumbs a{text-decoration:none}
@@ -20,24 +21,25 @@ h1{font-family:var(--font-display);font-size:30px;line-height:1.35;margin:0}.en{
 .media{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}.media img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain}
 .code{position:absolute;top:12px;right:12px;background:var(--brand);color:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;font-size:14px}.meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
-.price{font-family:var(--font-display);font-size:26px;font-weight:800;color:var(--brand-dark)}.price small{font-size:14px;color:var(--muted);font-weight:500;margin-left:6px}
+.price{font-family:var(--font-display);font-size:26px;font-weight:800;color:var(--brand-dark)}.price small{font-size:14px;color:var(--muted);font-weight:500;margin-inline-end:6px}
 .btn{display:block;text-align:center;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:14px;margin:12px 0 6px;font-size:17px}
 .note{font-size:13px;color:var(--muted)}h2{font-family:var(--font-display);font-size:20px;margin:28px 0 10px}
 .rel{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.rel a{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;text-decoration:none;font-size:14px}.rel img{width:100%;aspect-ratio:1;object-fit:contain;display:block;margin-bottom:6px}
 .vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden}.vid iframe,.vid video{position:absolute;inset:0;width:100%;height:100%;border:0}
 footer{margin-top:36px;padding:22px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}footer .s{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}</style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><a class="home" href="/">كل المنتجات</a></div></header>
+<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><div class="navs"><a class="home" href="/">كل المنتجات</a><a id="svc-link" href="/services/">الخدمات الرقمية</a></div></div></header>
 <main class="wrap">
 <nav class="crumbs"><a href="/">لقطة</a> · رقم 39</nav>
 <h1>الولاعة الكهربائية بدون لهب</h1>
 <div class="en">Arc Lighter</div>
-<div class="media"><img src="/img/laqta-39.jpg" alt="الولاعة الكهربائية بدون لهب" width="400" height="400"><span class="code">رقم 39</span></div>
+<div class="media"><img src="/img/laqta-39.jpg" alt="الولاعة الكهربائية بدون لهب" width="400" height="400" decoding="async"><span class="code">رقم 39</span></div>
 <p class="note"><b>هذا المنتج ما عاد متوفر</b>. شوف منتجات ثانية تحت، أو ارجع للصفحة الرئيسية.</p>
 <p><a class="btn" href="/">ارجع للصفحة الرئيسية</a></p>
 <section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/bjP2dYBPfZA" title="فيديو الولاعة الكهربائية بدون لهب" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">فيديو من يوتيوب يعرض المنتج، والقناة اللي نشرته مو تابعة للقطة.</p></section>
 <h2>منتجات ثانية</h2>
-<ul class="rel"><li><a href="/p/57/"><img src="/img/laqta-57.jpg" alt="صندوق الختم الذكي" loading="lazy">صندوق الختم الذكي</a></li><li><a href="/p/71/"><img src="https://m.media-amazon.com/images/I/61E7srM2xUL._AC_SL400_.jpg" alt="ناسخ الأشكال" loading="lazy">ناسخ الأشكال</a></li><li><a href="/p/72/"><img src="https://m.media-amazon.com/images/I/61ZD4K42jkL._AC_SL400_.jpg" alt="المسطرة اللي تقيس المعوج" loading="lazy">المسطرة اللي تقيس المعوج</a></li><li><a href="/p/73/"><img src="https://m.media-amazon.com/images/I/61kRsNqlt7L._AC_SL400_.jpg" alt="المتر الرقمي بالليزر" loading="lazy">المتر الرقمي بالليزر</a></li><li><a href="/p/85/"><img src="https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg" alt="منفاخ هواء WOLFBOX MF50 اللاسلكي" loading="lazy">منفاخ هواء WOLFBOX MF50 اللاسلكي</a></li><li><a href="/p/90/"><img src="https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg" alt="قفازات بكشاف LED" loading="lazy">قفازات بكشاف LED</a></li></ul>
+<ul class="rel"><li><a href="/p/57/"><img src="/img/laqta-57.jpg" alt="صندوق الختم الذكي" loading="lazy" width="150" height="150">صندوق الختم الذكي</a></li><li><a href="/p/71/"><img src="https://m.media-amazon.com/images/I/61E7srM2xUL._AC_SL400_.jpg" alt="ناسخ الأشكال" loading="lazy" width="150" height="150">ناسخ الأشكال</a></li><li><a href="/p/72/"><img src="https://m.media-amazon.com/images/I/61ZD4K42jkL._AC_SL400_.jpg" alt="المسطرة اللي تقيس المعوج" loading="lazy" width="150" height="150">المسطرة اللي تقيس المعوج</a></li><li><a href="/p/73/"><img src="https://m.media-amazon.com/images/I/61kRsNqlt7L._AC_SL400_.jpg" alt="المتر الرقمي بالليزر" loading="lazy" width="150" height="150">المتر الرقمي بالليزر</a></li><li><a href="/p/85/"><img src="https://m.media-amazon.com/images/I/71p7YzbMVIL._AC_SL1500_.jpg" alt="منفاخ هواء WOLFBOX MF50 اللاسلكي" loading="lazy" width="150" height="150">منفاخ هواء WOLFBOX MF50 اللاسلكي</a></li><li><a href="/p/90/"><img src="https://m.media-amazon.com/images/I/61PyUUi97vL._AC_SL1500_.jpg" alt="قفازات بكشاف LED" loading="lazy" width="150" height="150">قفازات بكشاف LED</a></li></ul>
 </main>
 <footer><div class="wrap"><div class="s"><a href="https://www.tiktok.com/@laqta.store30" target="_blank" rel="noopener">تيك توك</a><a href="https://www.youtube.com/@laqta.odd1" target="_blank" rel="noopener">يوتيوب</a><a href="https://www.instagram.com/laqta.odd" target="_blank" rel="noopener">انستقرام</a><a href="https://www.snapchat.com/add/laqta.odd" target="_blank" rel="noopener">سناب شات</a><a href="https://www.facebook.com/profile.php?id=61597214606297" target="_blank" rel="noopener">فيسبوك</a><a href="https://medium.com/@laqta.odd" target="_blank" rel="noopener">ميديم</a></div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/privacy/">الخصوصية</a> · <a href="/">لقطة laqtaodd.com</a></div></footer>
+<script src="/p-lang.js" defer></script>
 </body></html>

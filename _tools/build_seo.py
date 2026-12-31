@@ -95,7 +95,8 @@ open(idx_path, "w", encoding="utf8").write(src)
 CSS = """:root{--bg:#FAF7F1;--surface:#fff;--ink:#14211F;--muted:#6B7572;--line:#E8E3D8;--brand:#0B6E5C;--brand-dark:#084F43;--gold:#F5C542;--font-display:"Changa","IBM Plex Sans Arabic",Tahoma,sans-serif;--font-body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.8;direction:rtl;text-align:right}
 a{color:inherit}.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:10px}
+header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:10px;flex-wrap:wrap}
+.navs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.mark{width:40px;height:40px;border-radius:12px;background:var(--brand);color:var(--gold);display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:22px}
 .logo b{font-family:var(--font-display);font-size:24px;color:var(--brand-dark)}.home{font-size:14px;color:var(--muted)}
 .crumbs{font-size:13px;color:var(--muted);margin:16px 0 8px}.crumbs a{text-decoration:none}
@@ -103,7 +104,7 @@ h1{font-family:var(--font-display);font-size:30px;line-height:1.35;margin:0}.en{
 .media{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}.media img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain}
 .code{position:absolute;top:12px;right:12px;background:var(--brand);color:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;font-size:14px}.meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
-.price{font-family:var(--font-display);font-size:26px;font-weight:800;color:var(--brand-dark)}.price small{font-size:14px;color:var(--muted);font-weight:500;margin-left:6px}
+.price{font-family:var(--font-display);font-size:26px;font-weight:800;color:var(--brand-dark)}.price small{font-size:14px;color:var(--muted);font-weight:500;margin-inline-end:6px}
 .btn{display:block;text-align:center;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:14px;margin:12px 0 6px;font-size:17px}
 .note{font-size:13px;color:var(--muted)}h2{font-family:var(--font-display);font-size:20px;margin:28px 0 10px}
 .rel{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.rel a{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;text-decoration:none;font-size:14px}.rel img{width:100%;aspect-ratio:1;object-fit:contain;display:block;margin-bottom:6px}
@@ -152,7 +153,7 @@ for p in PAGES:
     if len(rel) < 4:
         rel += [q for q in LIVE if q["n"] != n and q not in rel][: 6 - len(rel)]
     rel_html = "".join(
-        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="{src_of(q)}" alt="{E(q["ar"])}" loading="lazy">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
+        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="{src_of(q)}" alt="{E(q["ar"])}" loading="lazy" width="150" height="150">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
         for q in rel)
     if p.get("yt"):
         video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/{p["yt"]}" title="فيديو {E(ar)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">فيديو من يوتيوب يعرض المنتج، والقناة اللي نشرته مو تابعة للقطة.</p></section>'
@@ -171,7 +172,7 @@ for p in PAGES:
         if p.get("price"):
             product_ld["offers"]["price"] = str(p["price"])
     social = "".join(f'<a href="{u}" target="_blank" rel="noopener">{nm}</a>' for nm, u in SOCIAL)
-    imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400">' if p.get("img") else ""
+    imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400" decoding="async">' if p.get("img") else ""
     page = f"""<!doctype html>
 <html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -189,7 +190,7 @@ for p in PAGES:
 <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(product_ld, ensure_ascii=False)}</script>
 </head><body>
-<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><a class="home" href="/">كل المنتجات</a></div></header>
+<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><div class="navs"><a class="home" href="/">كل المنتجات</a><a id="svc-link" href="/services/">الخدمات الرقمية</a></div></div></header>
 <main class="wrap">
 <nav class="crumbs"><a href="/">لقطة</a> · {E(p["cat"])} · رقم {n}</nav>
 <h1>{E(ar)}</h1>
@@ -203,10 +204,11 @@ for p in PAGES:
 {video}
 <div class="note">{"" if hidden else ship_note(p, k)}</div>
 <p class="note">شفت هالمنتج في فيديو لقطة؟ رقمه {n}. {"هذا المنتج غير متوفر حاليا." if hidden else "الرابط رابط عمولة، نكسب نسبة بسيطة من المتجر لو اشتريت وأنت تدفع نفس السعر. السعر والتوفر يحددها المتجر وتتغير بدون إشعار."}</p>
-<h2>منتجات قريبة منه</h2>
+<h2 data-k="related">منتجات قريبة منه</h2>
 <ul class="rel">{rel_html}</ul>
 </main>
 <footer><div class="wrap"><div class="s">{social}</div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/privacy/">الخصوصية</a> · <a href="/">لقطة laqtaodd.com</a>، أغرب المنتجات وأنفعها في مكان واحد</div></footer>
+<script src="/p-lang.js" defer></script>
 <script>
 const GOOGLE_ADS_STORE_SEND_TO = "";
 document.addEventListener("click", function (e) {{
@@ -235,13 +237,13 @@ for p in DEAD:
     if len(rel) < 4:
         rel += [q for q in LIVE if q not in rel][: 6 - len(rel)]
     rel_html = "".join(
-        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="{src_of(q)}" alt="{E(q["ar"])}" loading="lazy">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
+        f'<li><a href="/p/{q["n"]}/">' + (f'<img src="{src_of(q)}" alt="{E(q["ar"])}" loading="lazy" width="150" height="150">' if q.get("img") else "") + f'{E(q["ar"])}</a></li>'
         for q in rel)
     if p.get("yt"):
         video = f'<section id="video"><h2>شوف المنتج وهو شغال</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/{p["yt"]}" title="فيديو {E(ar)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">فيديو من يوتيوب يعرض المنتج، والقناة اللي نشرته مو تابعة للقطة.</p></section>'
     else:
         video = ""
-    imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400">' if p.get("img") else ""
+    imgtag = f'<img src="{src_of(p)}" alt="{E(ar)}" width="400" height="400" decoding="async">' if p.get("img") else ""
     social = "".join(f'<a href="{u}" target="_blank" rel="noopener">{nm}</a>' for nm, u in SOCIAL)
     page = f"""<!doctype html>
 <html lang="ar" dir="rtl"><head>
@@ -256,19 +258,20 @@ for p in DEAD:
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Changa:wght@700;800&display=swap">
 <style>{CSS}</style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><a class="home" href="/">كل المنتجات</a></div></header>
+<header><div class="wrap"><a class="logo" href="/"><span class="mark">ل</span><b>لقطة</b></a><div class="navs"><a class="home" href="/">كل المنتجات</a><a id="svc-link" href="/services/">الخدمات الرقمية</a></div></div></header>
 <main class="wrap">
 <nav class="crumbs"><a href="/">لقطة</a> · رقم {n}</nav>
-<h1>{E(ar)}</h1>
+<h1 data-ar="{E(ar)}" data-en="{E(p.get("en", ar))}">{E(ar)}</h1>
 <div class="en">{E(p.get("en", ""))}</div>
 <div class="media">{imgtag}<span class="code">رقم {n}</span></div>
-<p class="note"><b>هذا المنتج ما عاد متوفر</b>. شوف منتجات ثانية تحت، أو ارجع للصفحة الرئيسية.</p>
-<p><a class="btn" href="/">ارجع للصفحة الرئيسية</a></p>
+<p class="note" data-ar="هذا المنتج ما عاد متوفر. شوف منتجات ثانية تحت، أو ارجع للصفحة الرئيسية." data-en="This product is no longer available. See other products below, or go back to the home page."><b>هذا المنتج ما عاد متوفر</b>. شوف منتجات ثانية تحت، أو ارجع للصفحة الرئيسية.</p>
+<p><a class="btn" href="/" data-ar="ارجع للصفحة الرئيسية" data-en="Back to the home page">ارجع للصفحة الرئيسية</a></p>
 {video}
-<h2>منتجات ثانية</h2>
+<h2 data-k="other">منتجات ثانية</h2>
 <ul class="rel">{rel_html}</ul>
 </main>
 <footer><div class="wrap"><div class="s">{social}</div><a href="/services/">منتجات وخدمات لقطة الرقمية</a> · <a href="/privacy/">الخصوصية</a> · <a href="/">لقطة laqtaodd.com</a></div></footer>
+<script src="/p-lang.js" defer></script>
 </body></html>
 """
     os.makedirs(os.path.join(pdir, str(n)), exist_ok=True)

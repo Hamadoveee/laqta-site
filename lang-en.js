@@ -225,7 +225,8 @@
     "تقدر تمنع الكوكيز او تمسحها من اعدادات المتصفح. ولاقاف قياس قوقل تقدر تستخدم اضافة Google Analytics Opt-out. ولاعداد اعلانات قوقل تقدر تفتح اعدادات الاعلانات في حساب قوقل او صفحة adssettings.google.com.": "You can block or delete cookies in your browser settings. To stop Google Analytics measurement you can use the Google Analytics Opt-out add-on. For Google ad settings you can open the ads settings in your Google account or adssettings.google.com.",
     "تواصل": "Contact",
     "للاستفسار عن هالصفحة:": "For questions about this page:",
-    "كل المنتجات": "All products"
+    "كل المنتجات": "All products",
+    "شوف المنتجات": "See the products"
   };
 
   var ATTRS = ["alt", "placeholder", "aria-label", "title"];
